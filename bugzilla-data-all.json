@@ -15036,7 +15036,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-27T10:52:17Z",
+        "last_change_time": "2026-11-28T02:44:25Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "S3",
@@ -15150,7 +15150,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-24T14:01:52Z",
+        "last_change_time": "2026-11-28T08:05:32Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15435,21 +15435,6 @@
         "summary": "14.25 - 4.59% google-slides LastVisualChange + 4 more (Linux, Windows) regression on Tue November 24 2026"
       },
       {
-        "component": "Toolchains",
-        "creation_time": "2026-11-27T13:52:11Z",
-        "id": 2098589,
-        "keywords": [
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-27T14:04:37Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "62.5 - 50% compiler_metrics num_static_constructors + 1 more (Windows) regression on Thu November 26 2026"
-      },
-      {
         "component": "JavaScript Engine: JIT",
         "creation_time": "2026-11-27T15:42:27Z",
         "id": 2098628,
@@ -15458,7 +15443,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-27T20:52:31Z",
+        "last_change_time": "2026-11-28T18:19:13Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
