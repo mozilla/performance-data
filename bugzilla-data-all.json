@@ -120,7 +120,7 @@
           "perf",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-11-26T06:26:34Z",
+        "last_change_time": "2026-11-29T19:29:45Z",
         "op_sys": "All",
         "priority": "P3",
         "severity": "S3",
@@ -427,20 +427,6 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Consider using FramePropertyTable less in layout"
-      },
-      {
-        "component": "Bookmarks & History",
-        "creation_time": "2017-05-08T18:35:31Z",
-        "id": 1363131,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2024-04-03T13:53:20Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "Showing the bookmarks panel is too slow the first time"
       },
       {
         "component": "XPCOM",
