@@ -13359,6 +13359,18 @@
         "summary": "Quota Manager performance degradation after clicking shield icon in the address bar"
       },
       {
+        "component": "Reader Mode",
+        "creation_time": "2026-10-31T10:00:36Z",
+        "id": 2087757,
+        "keywords": [],
+        "last_change_time": "2026-11-30T14:01:16Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "Reader View detection stalls on nested closed details"
+      },
+      {
         "component": "Top Sites",
         "creation_time": "2026-11-09T21:12:19Z",
         "id": 2091117,
@@ -14840,28 +14852,12 @@
           "webcompat:site-report",
           "webcompat:sitepatch-applied"
         ],
-        "last_change_time": "2026-11-27T10:07:05Z",
+        "last_change_time": "2026-11-30T16:17:46Z",
         "op_sys": "Unspecified",
         "priority": "P1",
         "severity": "S2",
         "status": "REOPENED",
         "summary": "Pictures and scrollbar flashing repeatedly on product page at  knixteen.ca"
-      },
-      {
-        "component": "Storage: Quota Manager",
-        "creation_time": "2026-07-22T13:18:10Z",
-        "id": 2056884,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-25T17:14:03Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "544.58 - 8.14% idb-open-many-seq delete_duration + 5 more (Linux) regression on Thu July 16 2026"
       },
       {
         "component": "Talos",
@@ -14925,7 +14921,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-27T12:09:39Z",
+        "last_change_time": "2026-11-30T12:35:05Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "S3",
@@ -14998,22 +14994,6 @@
         "summary": "20.56 - 3.88% reddit-billgates-post-2.top fcp + 16 more (Android, Linux, Windows) regression on Thu October 15 2026"
       },
       {
-        "component": "Security: PSM",
-        "creation_time": "2026-10-27T14:26:44Z",
-        "id": 2086114,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-27T10:11:27Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "2.49 - 2.38% browser_translations_perf_tiny.js post-gc-parent-process-memory-usage + 3 more (OSX) regression on Thu October 22 2026"
-      },
-      {
         "component": "DOM: Navigation",
         "creation_time": "2026-10-28T10:06:37Z",
         "id": 2086522,
@@ -15080,21 +15060,6 @@
         "summary": "11.02 - 2.16% damp custom.jsdebugger.stepOut.DAMP + 6 more (OSX) regression on Wed November 4 2026"
       },
       {
-        "component": "PDF Viewer",
-        "creation_time": "2026-11-10T13:27:31Z",
-        "id": 2091391,
-        "keywords": [
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-20T19:05:36Z",
-        "op_sys": "Unspecified",
-        "priority": "P1",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "0.18% installer size (Windows) regression on Fri November 6 2026"
-      },
-      {
         "component": "Graphics: WebRender",
         "creation_time": "2026-11-14T05:58:05Z",
         "id": 2092830,
@@ -15111,23 +15076,6 @@
         "summary": "7.79% stackoverflow SpeedIndex (Android) regression on Sat November 7 2026"
       },
       {
-        "component": "Performance",
-        "creation_time": "2026-11-16T08:36:24Z",
-        "id": 2093258,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-11-26T13:39:03Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "87.15 - 86.01% tp5n nonmain_normal_fileio + 1 more (Windows) regression on Mon November 9 2026"
-      },
-      {
         "component": "Graphics: WebRender",
         "creation_time": "2026-11-16T13:21:52Z",
         "id": 2093345,
@@ -15136,7 +15084,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-28T08:05:32Z",
+        "last_change_time": "2026-11-30T10:19:43Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15185,77 +15133,12 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-11-27T20:27:25Z",
+        "last_change_time": "2026-11-30T22:35:25Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "ASSIGNED",
         "summary": "18.2 - 8.43% pdfpaint_main_hwa perf_transparency_groups.pdf + 3 more (Linux, OSX) regression on Thu November 19 2026"
-      },
-      {
-        "component": "Performance",
-        "creation_time": "2026-11-25T07:33:11Z",
-        "id": 2097524,
-        "keywords": [
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-25T07:43:52Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "0.15% installer size (Windows) regression on Thu November 19 2026"
-      },
-      {
-        "component": "Nimbus Desktop Client",
-        "creation_time": "2026-11-25T08:38:26Z",
-        "id": 2097545,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-11-25T21:02:19Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "91.26 - 2.13% tp5n main_startup_fileio + 14 more (Linux, Windows) regression on Fri November 20 2026"
-      },
-      {
-        "component": "Performance",
-        "creation_time": "2026-11-25T09:52:21Z",
-        "id": 2097574,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-11-25T10:44:30Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "13.91 - 12.16% motionmark_webgl 3DGraphics-WebGL + 1 more (Windows) regression on Thu November 19 2026"
-      },
-      {
-        "component": "Privacy: Anti-Tracking",
-        "creation_time": "2026-11-25T12:43:38Z",
-        "id": 2097640,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-25T12:44:05Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "19.06% vpl-vp9 estimatedFirstFrameLatency + 1 more (Linux) regression on Mon November 23 2026"
       },
       {
         "component": "Graphics: WebGPU",
@@ -15284,28 +15167,12 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-11-27T09:38:20Z",
+        "last_change_time": "2026-11-30T16:27:54Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
         "status": "NEW",
         "summary": "36.84 - 6.07% pdfpaint perf_text_cid_truetype.pdf + 49 more (Linux, OSX, Windows) regression on Mon November 23 2026"
-      },
-      {
-        "component": "Performance",
-        "creation_time": "2026-11-26T09:06:22Z",
-        "id": 2098007,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-26T09:43:41Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "3.27% speedometer3 Charts-chartjs/total (Windows) regression on Thu November 19 2026"
       },
       {
         "component": "Debugger",
@@ -15317,28 +15184,12 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-26T10:44:21Z",
+        "last_change_time": "2026-11-30T16:28:53Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "76.13 - 2.14% damp source-map.simple.DAMP + 28 more (Linux, OSX, Windows) regression on Tue November 24 2026"
-      },
-      {
-        "component": "Audio/Video",
-        "creation_time": "2026-11-26T12:20:17Z",
-        "id": 2098075,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-26T16:08:39Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "72.68 - 46.73% ve-vp9-rt vp09.00.10.08 RGBX canvas realtime encode - frame-to-frame cv (key) + 1 more (OSX) regression on Fri November 20 2026"
       },
       {
         "component": "UI Tests",
@@ -15349,7 +15200,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-26T13:44:27Z",
+        "last_change_time": "2026-11-30T22:19:53Z",
         "op_sys": "Android",
         "priority": "--",
         "severity": "--",
@@ -15366,9 +15217,9 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-27T00:30:46Z",
+        "last_change_time": "2026-11-30T17:43:09Z",
         "op_sys": "Unspecified",
-        "priority": "--",
+        "priority": "P1",
         "severity": "S3",
         "status": "NEW",
         "summary": "4.63% damp browser-toolbox.connect.DAMP (Linux) regression on Fri November 20 2026"
@@ -15397,10 +15248,10 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-27T00:05:48Z",
+        "last_change_time": "2026-11-30T23:26:13Z",
         "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
+        "priority": "P1",
+        "severity": "S4",
         "status": "NEW",
         "summary": "40.79 - 7.41% youtube FirstVisualChange + 9 more (Windows) regression on Tue November 24 2026"
       },
@@ -15429,12 +15280,62 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-28T18:19:13Z",
+        "last_change_time": "2026-11-30T16:07:19Z",
+        "op_sys": "Unspecified",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "1.27 - 0.79% speedometer3 TodoMVC-Vue/total + 2 more (Linux) regression on Wed November 25 2026"
+      },
+      {
+        "component": "PDF Viewer",
+        "creation_time": "2026-11-30T08:20:21Z",
+        "id": 2099114,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression",
+          "talos-regression"
+        ],
+        "last_change_time": "2026-11-30T09:04:19Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
-        "status": "REOPENED",
-        "summary": "1.27 - 0.79% speedometer3 TodoMVC-Vue/total + 2 more (Linux) regression on Wed November 25 2026"
+        "status": "NEW",
+        "summary": "15.62 - 9.74% pdfpaint_main_hwa perf_paths_map.pdf + 1 more (Linux, OSX) regression on Tue November 24 2026"
+      },
+      {
+        "component": "JavaScript Engine: JIT",
+        "creation_time": "2026-11-30T09:54:46Z",
+        "id": 2099140,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression",
+          "talos-regression"
+        ],
+        "last_change_time": "2026-11-30T10:25:57Z",
+        "op_sys": "Unspecified",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "2.41% kraken (Windows) regression on Wed November 25 2026"
+      },
+      {
+        "component": "Performance",
+        "creation_time": "2026-11-30T14:05:08Z",
+        "id": 2099213,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-11-30T20:58:17Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "ASSIGNED",
+        "summary": "2.93 - 0.91% speedometer3 NewsSite-Next/total + 12 more (OSX) regression on Sat November 28 2026"
       }
     ]
   },
@@ -16290,6 +16191,18 @@
         "summary": "Quota Manager performance degradation after clicking shield icon in the address bar"
       },
       {
+        "component": "Reader Mode",
+        "creation_time": "2026-10-31T10:00:36Z",
+        "id": 2087757,
+        "keywords": [],
+        "last_change_time": "2026-11-30T14:01:16Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "Reader View detection stalls on nested closed details"
+      },
+      {
         "component": "Performance: General",
         "creation_time": "2026-11-04T08:22:54Z",
         "id": 2088781,
@@ -16535,6 +16448,18 @@
         "severity": "--",
         "status": "NEW",
         "summary": "ccd.gdgcloudkochi.com - Scrolling performance is noticeably slower when using a laptop touchpad compared"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2026-11-27T09:33:07Z",
+        "id": 2098485,
+        "keywords": [],
+        "last_change_time": "2026-11-30T16:17:45Z",
+        "op_sys": "Windows 10",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "managementdapodikdiy.taplink.id - The background animation is not smooth"
       }
     ]
   },
@@ -18115,6 +18040,18 @@
         "severity": "--",
         "status": "NEW",
         "summary": "Memory Pressure Stall Information is gathered only in some locales"
+      },
+      {
+        "component": "Performance: Memory",
+        "creation_time": "2026-11-30T15:08:06Z",
+        "id": 2099286,
+        "keywords": [],
+        "last_change_time": "2026-11-30T16:05:48Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "[Regression] Severe kernel memory leak (kmalloc) exhausting 100% RAM in Firefox 161 Flatpak on SteamOS (AMD GPU)"
       }
     ]
   },
