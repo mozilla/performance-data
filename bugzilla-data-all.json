@@ -185,7 +185,7 @@
         "keywords": [
           "perf:startup"
         ],
-        "last_change_time": "2026-08-24T17:24:50Z",
+        "last_change_time": "2026-12-01T22:58:29Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S2",
@@ -2322,7 +2322,7 @@
         "keywords": [
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-03-24T19:51:58Z",
+        "last_change_time": "2026-12-01T17:30:47Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -3357,7 +3357,7 @@
         "creation_time": "2024-08-19T23:25:36Z",
         "id": 1913842,
         "keywords": [],
-        "last_change_time": "2026-06-30T15:58:54Z",
+        "last_change_time": "2026-12-01T17:46:06Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S4",
@@ -15116,7 +15116,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-11-25T12:32:47Z",
+        "last_change_time": "2026-12-01T19:05:13Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15150,7 +15150,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-11-25T13:44:32Z",
+        "last_change_time": "2026-12-01T19:05:05Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15175,23 +15175,6 @@
         "summary": "36.84 - 6.07% pdfpaint perf_text_cid_truetype.pdf + 49 more (Linux, OSX, Windows) regression on Mon November 23 2026"
       },
       {
-        "component": "Debugger",
-        "creation_time": "2026-11-26T10:35:41Z",
-        "id": 2098041,
-        "keywords": [
-          "devtools-perf-regression",
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-30T16:28:53Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "76.13 - 2.14% damp source-map.simple.DAMP + 28 more (Linux, OSX, Windows) regression on Tue November 24 2026"
-      },
-      {
         "component": "UI Tests",
         "creation_time": "2026-11-26T12:44:50Z",
         "id": 2098080,
@@ -15206,23 +15189,6 @@
         "severity": "--",
         "status": "NEW",
         "summary": "4.2% foreground-resource pss-crashhelper-start (Android) regression on Tue November 10 2026"
-      },
-      {
-        "component": "Normandy Client",
-        "creation_time": "2026-11-26T12:48:49Z",
-        "id": 2098083,
-        "keywords": [
-          "devtools-perf-regression",
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-30T17:43:09Z",
-        "op_sys": "Unspecified",
-        "priority": "P1",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "4.63% damp browser-toolbox.connect.DAMP (Linux) regression on Fri November 20 2026"
       },
       {
         "component": "Source Documentation",
@@ -15248,7 +15214,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-30T23:26:13Z",
+        "last_change_time": "2026-12-01T10:55:24Z",
         "op_sys": "Unspecified",
         "priority": "P1",
         "severity": "S4",
@@ -15297,45 +15263,12 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-11-30T09:04:19Z",
+        "last_change_time": "2026-12-01T19:09:43Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "15.62 - 9.74% pdfpaint_main_hwa perf_paths_map.pdf + 1 more (Linux, OSX) regression on Tue November 24 2026"
-      },
-      {
-        "component": "JavaScript Engine: JIT",
-        "creation_time": "2026-11-30T09:54:46Z",
-        "id": 2099140,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-11-30T10:25:57Z",
-        "op_sys": "Unspecified",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "2.41% kraken (Windows) regression on Wed November 25 2026"
-      },
-      {
-        "component": "Performance",
-        "creation_time": "2026-11-30T14:05:08Z",
-        "id": 2099213,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-30T20:58:17Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "ASSIGNED",
-        "summary": "2.93 - 0.91% speedometer3 NewsSite-Next/total + 12 more (OSX) regression on Sat November 28 2026"
       }
     ]
   },
@@ -16482,7 +16415,7 @@
         "creation_time": "2024-04-28T15:18:21Z",
         "id": 1893881,
         "keywords": [],
-        "last_change_time": "2025-04-15T12:10:31Z",
+        "last_change_time": "2026-12-01T15:53:25Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -17854,10 +17787,10 @@
         "creation_time": "2026-10-06T18:01:57Z",
         "id": 2078852,
         "keywords": [],
-        "last_change_time": "2026-11-21T14:44:41Z",
+        "last_change_time": "2026-12-01T16:55:54Z",
         "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
+        "priority": "P3",
+        "severity": "S2",
         "status": "UNCONFIRMED",
         "summary": "Lagging, high CPU, RAM usage sometimes, out of nowhere, with fresh startup and 5 Tabs"
       },
@@ -17902,10 +17835,10 @@
         "creation_time": "2026-10-13T21:56:39Z",
         "id": 2081492,
         "keywords": [],
-        "last_change_time": "2026-11-16T12:20:50Z",
+        "last_change_time": "2026-12-01T19:21:20Z",
         "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
+        "priority": "P3",
+        "severity": "S2",
         "status": "UNCONFIRMED",
         "summary": "Firefox on Ubuntu runs out of memory on a ChatGPT conversation with an interactive map."
       },
@@ -18040,18 +17973,6 @@
         "severity": "--",
         "status": "NEW",
         "summary": "Memory Pressure Stall Information is gathered only in some locales"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2026-11-30T15:08:06Z",
-        "id": 2099286,
-        "keywords": [],
-        "last_change_time": "2026-11-30T16:05:48Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "[Regression] Severe kernel memory leak (kmalloc) exhausting 100% RAM in Firefox 161 Flatpak on SteamOS (AMD GPU)"
       }
     ]
   },
