@@ -14953,7 +14953,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-25T00:29:21Z",
+        "last_change_time": "2026-12-02T17:53:41Z",
         "op_sys": "Android",
         "priority": "--",
         "severity": "S2",
@@ -15099,7 +15099,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-27T08:02:36Z",
+        "last_change_time": "2026-12-02T05:00:00Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15116,11 +15116,11 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-01T19:05:13Z",
+        "last_change_time": "2026-12-03T00:22:05Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
-        "status": "NEW",
+        "status": "ASSIGNED",
         "summary": "9.82 - 6.17% pdfpaint_main_hwa perf_images_scan_bilevel.pdf + 4 more (OSX, Windows) regression on Thu November 19 2026"
       },
       {
@@ -15230,10 +15230,10 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-27T12:20:27Z",
+        "last_change_time": "2026-12-02T19:35:52Z",
         "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
+        "priority": "P2",
+        "severity": "S3",
         "status": "NEW",
         "summary": "14.25 - 4.59% google-slides LastVisualChange + 4 more (Linux, Windows) regression on Tue November 24 2026"
       },
@@ -15269,6 +15269,38 @@
         "severity": "--",
         "status": "NEW",
         "summary": "15.62 - 9.74% pdfpaint_main_hwa perf_paths_map.pdf + 1 more (Linux, OSX) regression on Tue November 24 2026"
+      },
+      {
+        "component": "Toolchains",
+        "creation_time": "2026-12-02T15:22:14Z",
+        "id": 2100516,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-02T18:46:35Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "5.78 - 5.25% jetstream3 first-inspector-code-load-Average + 1 more (OSX, Windows) regression on Thu November 26 2026"
+      },
+      {
+        "component": "Glean: SDK",
+        "creation_time": "2026-12-02T21:08:22Z",
+        "id": 2100685,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-02T21:57:50Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "2% Base Content Heap Unclassified (OSX) regression on Wed November 25 2026"
       }
     ]
   },
@@ -16387,7 +16419,7 @@
         "creation_time": "2026-11-27T09:33:07Z",
         "id": 2098485,
         "keywords": [],
-        "last_change_time": "2026-11-30T16:17:45Z",
+        "last_change_time": "2026-12-02T12:23:19Z",
         "op_sys": "Windows 10",
         "priority": "--",
         "severity": "--",
@@ -17655,7 +17687,7 @@
         "keywords": [
           "memory-leak"
         ],
-        "last_change_time": "2026-11-03T10:08:49Z",
+        "last_change_time": "2026-12-02T09:24:06Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -17787,7 +17819,7 @@
         "creation_time": "2026-10-06T18:01:57Z",
         "id": 2078852,
         "keywords": [],
-        "last_change_time": "2026-12-01T16:55:54Z",
+        "last_change_time": "2026-12-02T18:33:10Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S2",
@@ -17829,18 +17861,6 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "High use of ram"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2026-10-13T21:56:39Z",
-        "id": 2081492,
-        "keywords": [],
-        "last_change_time": "2026-12-01T19:21:20Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S2",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox on Ubuntu runs out of memory on a ChatGPT conversation with an interactive map."
       },
       {
         "component": "Performance: Memory",
