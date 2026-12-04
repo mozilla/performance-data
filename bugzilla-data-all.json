@@ -120,7 +120,7 @@
           "perf",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-11-29T19:29:45Z",
+        "last_change_time": "2026-12-03T17:35:25Z",
         "op_sys": "All",
         "priority": "P3",
         "severity": "S3",
@@ -153,18 +153,6 @@
         "severity": "S2",
         "status": "NEW",
         "summary": "vizzy.io - The browser is slowed down and eventually stops responding"
-      },
-      {
-        "component": "JavaScript Engine",
-        "creation_time": "2025-04-30T12:23:32Z",
-        "id": 1963578,
-        "keywords": [],
-        "last_change_time": "2026-10-25T20:34:50Z",
-        "op_sys": "Unspecified",
-        "priority": "P1",
-        "severity": "S2",
-        "status": "NEW",
-        "summary": "ChatGPT on clean Firefox install - \"This page is slowing down Firefox.\""
       },
       {
         "component": "Graphics: WebRender",
@@ -275,6 +263,18 @@
         "severity": "S3",
         "status": "ASSIGNED",
         "summary": "AddToRecentDocs causes hangs due to main thread I/O"
+      },
+      {
+        "component": "Session Restore",
+        "creation_time": "2024-04-28T15:18:21Z",
+        "id": 1893881,
+        "keywords": [],
+        "last_change_time": "2026-12-03T21:10:04Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "ASSIGNED",
+        "summary": "randomly massive memory usage with browser freeze"
       },
       {
         "component": "XML",
@@ -2568,6 +2568,23 @@
         "summary": "RenderCompositorNativeOGL::WaitForGPU causes scroll jank on google docs"
       },
       {
+        "component": "Layout: Images, Video, and HTML Frames",
+        "creation_time": "2022-05-31T12:05:20Z",
+        "id": 1771902,
+        "keywords": [
+          "perf:resource-use",
+          "power",
+          "reproducible",
+          "top50"
+        ],
+        "last_change_time": "2026-12-03T23:05:55Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "Compositor CSS animations are not paused in fully occluded windows"
+      },
+      {
         "component": "Widget: Win32",
         "creation_time": "2022-06-02T22:18:18Z",
         "id": 1772422,
@@ -3335,6 +3352,21 @@
         "severity": "S4",
         "status": "NEW",
         "summary": "msn.com - Gallery slideshow is laggy"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2024-08-04T02:59:11Z",
+        "id": 1911450,
+        "keywords": [
+          "perf:responsiveness",
+          "top50"
+        ],
+        "last_change_time": "2026-12-04T00:03:40Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "Opening reddit posts spends a lot of time on the parent process Part2 (Followup to bug 1907701)"
       },
       {
         "component": "DOM: Core & HTML",
@@ -11045,6 +11077,20 @@
         "summary": "controld.com - Blank section for a few seconds when scrolling past \"Standard Configurations\""
       },
       {
+        "component": "Performance: General",
+        "creation_time": "2024-10-02T14:07:03Z",
+        "id": 1922272,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2026-12-04T00:07:37Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "Investigate if the libxul binary size can be reduced"
+      },
+      {
         "component": "Graphics: Canvas2D",
         "creation_time": "2024-10-04T10:45:32Z",
         "id": 1922769,
@@ -12816,6 +12862,20 @@
         "summary": "Constant CPU usage while idling on an ElevenLabs.io page with no animations"
       },
       {
+        "component": "Performance: Memory",
+        "creation_time": "2025-01-23T18:28:55Z",
+        "id": 1943419,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2026-12-04T00:15:08Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "Fluidd memory leak"
+      },
+      {
         "component": "Graphics: WebRender",
         "creation_time": "2025-01-24T01:48:26Z",
         "id": 1943503,
@@ -13006,34 +13066,6 @@
   "untriaged": {
     "bugs": [
       {
-        "component": "Layout: Images, Video, and HTML Frames",
-        "creation_time": "2022-05-31T12:05:20Z",
-        "id": 1771902,
-        "keywords": [
-          "perf:resource-use",
-          "power",
-          "top50"
-        ],
-        "last_change_time": "2026-05-05T06:26:46Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "Compositor CSS animations are not paused in fully occluded windows"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2024-08-04T02:59:11Z",
-        "id": 1911450,
-        "keywords": [],
-        "last_change_time": "2026-08-23T02:31:35Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "Opening reddit posts spends a lot of time on the parent process Part2 (Followup to bug 1907701)"
-      },
-      {
         "component": "Performance: Memory",
         "creation_time": "2024-11-16T19:12:14Z",
         "id": 1931717,
@@ -13049,18 +13081,6 @@
         "severity": "--",
         "status": "NEW",
         "summary": "[meta] High OOM rate and CC time in YouTube"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2025-01-23T18:28:55Z",
-        "id": 1943419,
-        "keywords": [],
-        "last_change_time": "2025-04-14T12:19:24Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Fluidd memory leak"
       },
       {
         "component": "Performance: Memory",
@@ -13085,6 +13105,18 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "openstreetmap iD editor - slow zooming"
+      },
+      {
+        "component": "Performance: Responsiveness",
+        "creation_time": "2025-04-30T12:23:32Z",
+        "id": 1963578,
+        "keywords": [],
+        "last_change_time": "2026-12-03T15:36:38Z",
+        "op_sys": "Unspecified",
+        "priority": "P1",
+        "severity": "S2",
+        "status": "NEW",
+        "summary": "ChatGPT on clean Firefox install - \"This page is slowing down Firefox.\""
       },
       {
         "component": "Performance: Memory",
@@ -13328,6 +13360,18 @@
         "severity": "S3",
         "status": "UNCONFIRMED",
         "summary": "Browser UI freezes ~40s: GetSystemGeolocationPermissionBehavior makes a blocking COM call on the parent main thread"
+      },
+      {
+        "component": "Accounts and Sync",
+        "creation_time": "2026-10-18T10:02:48Z",
+        "id": 2083441,
+        "keywords": [],
+        "last_change_time": "2026-12-03T14:24:20Z",
+        "op_sys": "Android",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "Constantly crashing after broken synchronization because of dozens of thousands bookmarks from PC."
       },
       {
         "component": "Graphics",
@@ -15061,22 +15105,6 @@
       },
       {
         "component": "Graphics: WebRender",
-        "creation_time": "2026-11-14T05:58:05Z",
-        "id": 2092830,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-27T13:55:25Z",
-        "op_sys": "Unspecified",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "7.79% stackoverflow SpeedIndex (Android) regression on Sat November 7 2026"
-      },
-      {
-        "component": "Graphics: WebRender",
         "creation_time": "2026-11-16T13:21:52Z",
         "id": 2093345,
         "keywords": [
@@ -15084,7 +15112,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-30T10:19:43Z",
+        "last_change_time": "2026-12-03T20:42:51Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15099,7 +15127,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-02T05:00:00Z",
+        "last_change_time": "2026-12-03T10:14:16Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15116,7 +15144,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-03T00:22:05Z",
+        "last_change_time": "2026-12-03T14:05:41Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15191,21 +15219,6 @@
         "summary": "4.2% foreground-resource pss-crashhelper-start (Android) regression on Tue November 10 2026"
       },
       {
-        "component": "Source Documentation",
-        "creation_time": "2026-11-26T13:07:15Z",
-        "id": 2098093,
-        "keywords": [
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-27T07:50:29Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "0.2 - 0.18% installer size + 1 more (OSX) regression on Tue November 17 2026"
-      },
-      {
         "component": "Address Bar",
         "creation_time": "2026-11-26T18:25:18Z",
         "id": 2098248,
@@ -15220,22 +15233,6 @@
         "severity": "S4",
         "status": "NEW",
         "summary": "40.79 - 7.41% youtube FirstVisualChange + 9 more (Windows) regression on Tue November 24 2026"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2026-11-26T18:26:44Z",
-        "id": 2098250,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-02T19:35:52Z",
-        "op_sys": "Unspecified",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "14.25 - 4.59% google-slides LastVisualChange + 4 more (Linux, Windows) regression on Tue November 24 2026"
       },
       {
         "component": "JavaScript Engine: JIT",
@@ -15301,51 +15298,93 @@
         "severity": "--",
         "status": "NEW",
         "summary": "2% Base Content Heap Unclassified (OSX) regression on Wed November 25 2026"
+      },
+      {
+        "component": "Toolchains",
+        "creation_time": "2026-12-03T06:29:35Z",
+        "id": 2100842,
+        "keywords": [
+          "devtools-perf-regression",
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-03T16:05:00Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "27.75% damp console.log-in-loop-content-process-promise (Windows) regression on Thu November 26 2026"
+      },
+      {
+        "component": "Performance",
+        "creation_time": "2026-12-03T13:30:50Z",
+        "id": 2101016,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-03T17:46:26Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "128.62 - 11.93% buzzfeed SpeedIndex + 4 more (OSX) regression on Tue December 1 2026"
+      },
+      {
+        "component": "Toolchains",
+        "creation_time": "2026-12-03T15:03:28Z",
+        "id": 2101071,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression",
+          "talos-regression"
+        ],
+        "last_change_time": "2026-12-03T16:05:08Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "13.94 - 3.63% perf_reftest_singletons link-style-cache-1.html + 1 more (OSX) regression on Thu November 26 2026"
+      },
+      {
+        "component": "Performance",
+        "creation_time": "2026-12-03T16:12:33Z",
+        "id": 2101104,
+        "keywords": [
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-03T17:04:55Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "0.17% installer size (OSX) regression on Tue December 1 2026"
+      },
+      {
+        "component": "Form Autofill",
+        "creation_time": "2026-12-03T16:48:01Z",
+        "id": 2101127,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression",
+          "talos-regression"
+        ],
+        "last_change_time": "2026-12-03T17:04:52Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "5.69% perf_reftest_singletons thai-reflow.html (OSX) regression on Thu November 26 2026"
       }
     ]
   },
   "triageGeneral": {
     "bugs": [
-      {
-        "component": "Layout: Images, Video, and HTML Frames",
-        "creation_time": "2022-05-31T12:05:20Z",
-        "id": 1771902,
-        "keywords": [
-          "perf:resource-use",
-          "power",
-          "top50"
-        ],
-        "last_change_time": "2026-05-05T06:26:46Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "Compositor CSS animations are not paused in fully occluded windows"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2024-08-04T02:59:11Z",
-        "id": 1911450,
-        "keywords": [],
-        "last_change_time": "2026-08-23T02:31:35Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "Opening reddit posts spends a lot of time on the parent process Part2 (Followup to bug 1907701)"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2024-10-02T14:07:03Z",
-        "id": 1922272,
-        "keywords": [],
-        "last_change_time": "2026-07-28T16:32:55Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "Investigate if the libxul binary size can be reduced"
-      },
       {
         "component": "Performance: Memory",
         "creation_time": "2024-11-16T19:12:14Z",
@@ -15362,18 +15401,6 @@
         "severity": "--",
         "status": "NEW",
         "summary": "[meta] High OOM rate and CC time in YouTube"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2025-01-23T18:28:55Z",
-        "id": 1943419,
-        "keywords": [],
-        "last_change_time": "2025-04-14T12:19:24Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Fluidd memory leak"
       },
       {
         "component": "Performance: Memory",
@@ -15422,6 +15449,18 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "openstreetmap iD editor - slow zooming"
+      },
+      {
+        "component": "Performance: Responsiveness",
+        "creation_time": "2025-04-30T12:23:32Z",
+        "id": 1963578,
+        "keywords": [],
+        "last_change_time": "2026-12-03T15:36:38Z",
+        "op_sys": "Unspecified",
+        "priority": "P1",
+        "severity": "S2",
+        "status": "NEW",
+        "summary": "ChatGPT on clean Firefox install - \"This page is slowing down Firefox.\""
       },
       {
         "component": "Performance: General",
@@ -16032,7 +16071,7 @@
         "creation_time": "2026-10-08T18:24:59Z",
         "id": 2079867,
         "keywords": [],
-        "last_change_time": "2026-11-26T15:07:05Z",
+        "last_change_time": "2026-12-03T18:37:23Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -16077,6 +16116,18 @@
         "severity": "--",
         "status": "NEW",
         "summary": "live.bilibili.com - Streams lag/freeze with \"Use hardware acceleration when available\" enabled"
+      },
+      {
+        "component": "Accounts and Sync",
+        "creation_time": "2026-10-18T10:02:48Z",
+        "id": 2083441,
+        "keywords": [],
+        "last_change_time": "2026-12-03T14:24:20Z",
+        "op_sys": "Android",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "Constantly crashing after broken synchronization because of dozens of thousands bookmarks from PC."
       },
       {
         "component": "Performance: General",
@@ -16441,18 +16492,6 @@
         "severity": "normal",
         "status": "UNCONFIRMED",
         "summary": "memory leak from Gmail tabs"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2024-04-28T15:18:21Z",
-        "id": 1893881,
-        "keywords": [],
-        "last_change_time": "2026-12-01T15:53:25Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "randomly massive memory usage with browser freeze"
       },
       {
         "component": "Performance: Memory",
@@ -17121,7 +17160,7 @@
         "creation_time": "2025-08-11T18:18:16Z",
         "id": 1982423,
         "keywords": [],
-        "last_change_time": "2026-09-16T12:56:15Z",
+        "last_change_time": "2026-12-03T12:31:02Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -17469,7 +17508,7 @@
         "creation_time": "2026-02-27T14:03:15Z",
         "id": 2019929,
         "keywords": [],
-        "last_change_time": "2026-06-25T23:58:27Z",
+        "last_change_time": "2026-12-03T17:03:47Z",
         "op_sys": "All",
         "priority": "--",
         "severity": "S3",
@@ -17499,18 +17538,6 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "Memory consumption is too high"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2026-04-09T19:33:21Z",
-        "id": 2030795,
-        "keywords": [],
-        "last_change_time": "2026-05-06T19:33:25Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Memory overflow on specific website using FF 140.9.1 (ESR)"
       },
       {
         "component": "Performance: Memory",
@@ -18117,7 +18144,7 @@
         "creation_time": "2026-08-07T22:14:43Z",
         "id": 2061877,
         "keywords": [],
-        "last_change_time": "2026-08-27T18:51:00Z",
+        "last_change_time": "2026-12-03T16:10:42Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
