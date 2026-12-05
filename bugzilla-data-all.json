@@ -269,10 +269,10 @@
         "creation_time": "2024-04-28T15:18:21Z",
         "id": 1893881,
         "keywords": [],
-        "last_change_time": "2026-12-03T21:10:04Z",
+        "last_change_time": "2026-12-04T12:26:33Z",
         "op_sys": "Unspecified",
         "priority": "--",
-        "severity": "--",
+        "severity": "S3",
         "status": "ASSIGNED",
         "summary": "randomly massive memory usage with browser freeze"
       },
@@ -3434,9 +3434,10 @@
         "keywords": [
           "perf:pageload",
           "reproducible",
+          "webcompat:platform-bug",
           "webcompat:site-report"
         ],
-        "last_change_time": "2026-09-13T02:05:37Z",
+        "last_change_time": "2026-12-04T22:21:09Z",
         "op_sys": "Windows 10",
         "priority": "P3",
         "severity": "S3",
@@ -5231,7 +5232,7 @@
         "keywords": [
           "perf"
         ],
-        "last_change_time": "2025-05-05T12:26:28Z",
+        "last_change_time": "2026-12-04T02:25:44Z",
         "op_sys": "All",
         "priority": "--",
         "severity": "S3",
@@ -7211,13 +7212,13 @@
         "summary": "A lot of time spent in query_selector"
       },
       {
-        "component": "Performance: Navigation",
+        "component": "Graphics: ImageLib",
         "creation_time": "2018-10-30T19:11:27Z",
         "id": 1503371,
         "keywords": [
           "perf:pageload"
         ],
-        "last_change_time": "2025-03-21T02:42:42Z",
+        "last_change_time": "2026-12-04T20:42:00Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -8418,20 +8419,6 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "For large json payloads, convert to UTF16 off the main thread"
-      },
-      {
-        "component": "Performance: Navigation",
-        "creation_time": "2019-11-26T17:27:49Z",
-        "id": 1599508,
-        "keywords": [
-          "perf:pageload"
-        ],
-        "last_change_time": "2026-01-02T14:19:34Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "Enabling Safebrowsing is introducing significant noise in network throttled pageload tests"
       },
       {
         "component": "New Tab Page",
@@ -12611,7 +12598,7 @@
           "perf:pageload",
           "top50"
         ],
-        "last_change_time": "2025-04-28T16:18:05Z",
+        "last_change_time": "2026-12-04T15:33:02Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -12868,7 +12855,7 @@
         "keywords": [
           "perf:resource-use"
         ],
-        "last_change_time": "2026-12-04T00:15:08Z",
+        "last_change_time": "2026-12-04T06:45:07Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -13407,7 +13394,7 @@
         "creation_time": "2026-10-31T10:00:36Z",
         "id": 2087757,
         "keywords": [],
-        "last_change_time": "2026-11-30T14:01:16Z",
+        "last_change_time": "2026-12-04T11:44:23Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -14896,7 +14883,7 @@
           "webcompat:site-report",
           "webcompat:sitepatch-applied"
         ],
-        "last_change_time": "2026-11-30T16:17:46Z",
+        "last_change_time": "2026-12-04T17:02:39Z",
         "op_sys": "Unspecified",
         "priority": "P1",
         "severity": "S2",
@@ -15046,7 +15033,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-11-28T02:44:25Z",
+        "last_change_time": "2026-12-04T08:03:38Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "S3",
@@ -15104,22 +15091,6 @@
         "summary": "11.02 - 2.16% damp custom.jsdebugger.stepOut.DAMP + 6 more (OSX) regression on Wed November 4 2026"
       },
       {
-        "component": "Graphics: WebRender",
-        "creation_time": "2026-11-16T13:21:52Z",
-        "id": 2093345,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-03T20:42:51Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "4.24 - 1.21% speedometer3 Charts-observable-plot/total + 12 more (Android, Linux, OSX, Windows) regression on Thu November 12 2026"
-      },
-      {
         "component": "Networking",
         "creation_time": "2026-11-23T13:28:11Z",
         "id": 2096496,
@@ -15127,7 +15098,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-03T10:14:16Z",
+        "last_change_time": "2026-12-04T18:02:30Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15195,28 +15166,12 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-11-30T16:27:54Z",
+        "last_change_time": "2026-12-04T08:03:40Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
         "status": "NEW",
         "summary": "36.84 - 6.07% pdfpaint perf_text_cid_truetype.pdf + 49 more (Linux, OSX, Windows) regression on Mon November 23 2026"
-      },
-      {
-        "component": "UI Tests",
-        "creation_time": "2026-11-26T12:44:50Z",
-        "id": 2098080,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-30T22:19:53Z",
-        "op_sys": "Android",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "4.2% foreground-resource pss-crashhelper-start (Android) regression on Tue November 10 2026"
       },
       {
         "component": "Address Bar",
@@ -15233,22 +15188,6 @@
         "severity": "S4",
         "status": "NEW",
         "summary": "40.79 - 7.41% youtube FirstVisualChange + 9 more (Windows) regression on Tue November 24 2026"
-      },
-      {
-        "component": "JavaScript Engine: JIT",
-        "creation_time": "2026-11-27T15:42:27Z",
-        "id": 2098628,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-11-30T16:07:19Z",
-        "op_sys": "Unspecified",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "1.27 - 0.79% speedometer3 TodoMVC-Vue/total + 2 more (Linux) regression on Wed November 25 2026"
       },
       {
         "component": "PDF Viewer",
@@ -15276,7 +15215,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-02T18:46:35Z",
+        "last_change_time": "2026-12-05T00:01:01Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15309,28 +15248,12 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-03T16:05:00Z",
+        "last_change_time": "2026-12-04T19:03:17Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "27.75% damp console.log-in-loop-content-process-promise (Windows) regression on Thu November 26 2026"
-      },
-      {
-        "component": "Performance",
-        "creation_time": "2026-12-03T13:30:50Z",
-        "id": 2101016,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-03T17:46:26Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "128.62 - 11.93% buzzfeed SpeedIndex + 4 more (OSX) regression on Tue December 1 2026"
       },
       {
         "component": "Toolchains",
@@ -15342,7 +15265,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-03T16:05:08Z",
+        "last_change_time": "2026-12-04T19:03:07Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15357,7 +15280,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-03T17:04:55Z",
+        "last_change_time": "2026-12-04T19:01:29Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15374,12 +15297,156 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-03T17:04:52Z",
+        "last_change_time": "2026-12-04T19:02:54Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "5.69% perf_reftest_singletons thai-reflow.html (OSX) regression on Thu November 26 2026"
+      },
+      {
+        "component": "Request Handling",
+        "creation_time": "2026-12-04T06:14:55Z",
+        "id": 2101354,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-04T07:04:14Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "0.78% Base Content JS (OSX) regression on Wed November 25 2026"
+      },
+      {
+        "component": "Widget: Gtk",
+        "creation_time": "2026-12-04T08:28:00Z",
+        "id": 2101373,
+        "keywords": [
+          "devtools-perf-regression",
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-04T19:52:29Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "ASSIGNED",
+        "summary": "301.01% damp browser-toolbox.close-process.DAMP (Linux) regression on Fri November 27 2026"
+      },
+      {
+        "component": "New Tab Page",
+        "creation_time": "2026-12-04T08:47:30Z",
+        "id": 2101377,
+        "keywords": [
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-04T18:57:57Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "0.16 - 0.12% installer size + 1 more (Linux, OSX) regression on Wed December 2 2026"
+      },
+      {
+        "component": "Graphics: WebGPU",
+        "creation_time": "2026-12-04T08:56:10Z",
+        "id": 2101382,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression",
+          "talos-regression"
+        ],
+        "last_change_time": "2026-12-04T18:58:16Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "19.14 - 6.08% pdfpaint_main_hwa perf_shadings_function_based.pdf + 6 more (Linux) regression on Wed December 2 2026"
+      },
+      {
+        "component": "Memory Allocator",
+        "creation_time": "2026-12-04T14:28:08Z",
+        "id": 2101517,
+        "keywords": [
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-04T18:57:25Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "0.13% installer size (Windows) regression on Thu December 3 2026"
+      },
+      {
+        "component": "General",
+        "creation_time": "2026-12-04T14:43:02Z",
+        "id": 2101525,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-04T15:04:23Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "0.61% Base Content JS + 1 more (Linux, Windows) regression on Thu December 3 2026"
+      },
+      {
+        "component": "General",
+        "creation_time": "2026-12-04T17:26:56Z",
+        "id": 2101591,
+        "keywords": [
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-04T17:26:56Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "16.5 - 15.05% build times + 1 more (Linux) regression on Thu December 3 2026"
+      },
+      {
+        "component": "JavaScript Engine",
+        "creation_time": "2026-12-04T17:28:44Z",
+        "id": 2101593,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-04T19:14:09Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "4.47 - 2.78% addkBLN time_duration + 1 more (Windows) regression on Fri November 20 2026"
+      },
+      {
+        "component": "PDF Viewer",
+        "creation_time": "2026-12-04T20:55:28Z",
+        "id": 2101690,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression",
+          "talos-regression"
+        ],
+        "last_change_time": "2026-12-04T21:04:21Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "10.13% pdfpaint_main_hwa perf_shadings_mesh_triangles.pdf (Windows) regression on Wed December 2 2026"
       }
     ]
   },
@@ -16211,7 +16278,7 @@
         "creation_time": "2026-10-31T10:00:36Z",
         "id": 2087757,
         "keywords": [],
-        "last_change_time": "2026-11-30T14:01:16Z",
+        "last_change_time": "2026-12-04T11:44:23Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -16470,7 +16537,7 @@
         "creation_time": "2026-11-27T09:33:07Z",
         "id": 2098485,
         "keywords": [],
-        "last_change_time": "2026-12-02T12:23:19Z",
+        "last_change_time": "2026-12-04T12:50:16Z",
         "op_sys": "Windows 10",
         "priority": "--",
         "severity": "--",
@@ -16674,18 +16741,6 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "Memory leaks with WebExtensions"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2024-12-01T09:11:53Z",
-        "id": 1934426,
-        "keywords": [],
-        "last_change_time": "2025-03-31T14:06:00Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Memory Leak When Rendering Large Data Tables in Firefox"
       },
       {
         "component": "Performance: Memory",
