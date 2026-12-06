@@ -15149,7 +15149,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-01T19:05:05Z",
+        "last_change_time": "2026-12-05T08:05:20Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15182,7 +15182,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-01T10:55:24Z",
+        "last_change_time": "2026-12-05T11:49:39Z",
         "op_sys": "Unspecified",
         "priority": "P1",
         "severity": "S4",
@@ -15199,28 +15199,12 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-01T19:09:43Z",
+        "last_change_time": "2026-12-05T08:05:23Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "15.62 - 9.74% pdfpaint_main_hwa perf_paths_map.pdf + 1 more (Linux, OSX) regression on Tue November 24 2026"
-      },
-      {
-        "component": "Toolchains",
-        "creation_time": "2026-12-02T15:22:14Z",
-        "id": 2100516,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-05T00:01:01Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "5.78 - 5.25% jetstream3 first-inspector-code-load-Average + 1 more (OSX, Windows) regression on Thu November 26 2026"
       },
       {
         "component": "Glean: SDK",
@@ -15248,11 +15232,11 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-04T19:03:17Z",
+        "last_change_time": "2026-12-05T01:16:00Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
-        "status": "NEW",
+        "status": "ASSIGNED",
         "summary": "27.75% damp console.log-in-loop-content-process-promise (Windows) regression on Thu November 26 2026"
       },
       {
@@ -15265,7 +15249,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-04T19:03:07Z",
+        "last_change_time": "2026-12-06T00:13:26Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15441,7 +15425,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-04T21:04:21Z",
+        "last_change_time": "2026-12-05T17:40:23Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
