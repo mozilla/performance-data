@@ -3784,7 +3784,7 @@
         "keywords": [
           "access"
         ],
-        "last_change_time": "2026-08-04T19:38:27Z",
+        "last_change_time": "2026-12-06T04:20:05Z",
         "op_sys": "All",
         "priority": "P3",
         "severity": "S3",
@@ -13017,7 +13017,7 @@
         "creation_time": "2026-03-09T14:11:27Z",
         "id": 2021898,
         "keywords": [],
-        "last_change_time": "2026-07-23T01:39:37Z",
+        "last_change_time": "2026-12-06T04:20:05Z",
         "op_sys": "Linux",
         "priority": "--",
         "severity": "S3",
@@ -15033,7 +15033,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-04T08:03:38Z",
+        "last_change_time": "2026-12-06T21:19:46Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "S3",
@@ -16301,7 +16301,7 @@
           "webcompat:needs-diagnosis",
           "webcompat:site-report"
         ],
-        "last_change_time": "2026-11-10T17:49:55Z",
+        "last_change_time": "2026-12-06T15:04:31Z",
         "op_sys": "macOS",
         "priority": "--",
         "severity": "--",
@@ -16629,18 +16629,6 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "Firefox is using too much memory - 4GB. 4 Add-ons"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2024-10-02T11:52:28Z",
-        "id": 1922234,
-        "keywords": [],
-        "last_change_time": "2025-03-31T14:05:36Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "High shared memory usage on lagosjumpradio.com"
       },
       {
         "component": "Performance: Memory",
@@ -17999,18 +17987,6 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "Firefox using too much RAM lately"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2026-11-02T21:18:19Z",
-        "id": 2088262,
-        "keywords": [],
-        "last_change_time": "2026-11-16T19:07:28Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Memory leak in smart-shortcuts-rv3"
       },
       {
         "component": "Performance: Memory",
