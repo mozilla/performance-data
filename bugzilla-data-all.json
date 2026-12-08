@@ -3428,7 +3428,7 @@
         "summary": "Opening the WebGPU conformonce test suite page spends 2seconds on the parent process"
       },
       {
-        "component": "Performance: Navigation",
+        "component": "DOM: Service Workers",
         "creation_time": "2024-09-30T09:50:02Z",
         "id": 1921737,
         "keywords": [
@@ -3437,7 +3437,7 @@
           "webcompat:platform-bug",
           "webcompat:site-report"
         ],
-        "last_change_time": "2026-12-04T22:21:09Z",
+        "last_change_time": "2026-12-07T15:50:09Z",
         "op_sys": "Windows 10",
         "priority": "P3",
         "severity": "S3",
@@ -13098,7 +13098,7 @@
         "creation_time": "2025-04-30T12:23:32Z",
         "id": 1963578,
         "keywords": [],
-        "last_change_time": "2026-12-03T15:36:38Z",
+        "last_change_time": "2026-12-07T12:29:01Z",
         "op_sys": "Unspecified",
         "priority": "P1",
         "severity": "S2",
@@ -15098,10 +15098,10 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-04T18:02:30Z",
+        "last_change_time": "2026-12-07T11:19:08Z",
         "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
+        "priority": "P2",
+        "severity": "S3",
         "status": "NEW",
         "summary": "0.2 - 0.14% installer size + 1 more (Linux) regression on Tue November 17 2026"
       },
@@ -15115,7 +15115,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-03T14:05:41Z",
+        "last_change_time": "2026-12-07T06:31:19Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15138,23 +15138,6 @@
         "severity": "--",
         "status": "ASSIGNED",
         "summary": "18.2 - 8.43% pdfpaint_main_hwa perf_transparency_groups.pdf + 3 more (Linux, OSX) regression on Thu November 19 2026"
-      },
-      {
-        "component": "Graphics: WebGPU",
-        "creation_time": "2026-11-25T13:14:32Z",
-        "id": 2097658,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-12-05T08:05:20Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "14 - 6.07% pdfpaint perf_codecs_ccitt.pdf + 18 more (OSX, Windows) regression on Fri November 20 2026"
       },
       {
         "component": "PDF Viewer",
@@ -15249,7 +15232,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-06T00:13:26Z",
+        "last_change_time": "2026-12-07T21:24:14Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15346,27 +15329,12 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-04T18:58:16Z",
+        "last_change_time": "2026-12-07T22:47:45Z",
         "op_sys": "Unspecified",
         "priority": "--",
-        "severity": "--",
+        "severity": "S2",
         "status": "NEW",
         "summary": "19.14 - 6.08% pdfpaint_main_hwa perf_shadings_function_based.pdf + 6 more (Linux) regression on Wed December 2 2026"
-      },
-      {
-        "component": "Memory Allocator",
-        "creation_time": "2026-12-04T14:28:08Z",
-        "id": 2101517,
-        "keywords": [
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-04T18:57:25Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "0.13% installer size (Windows) regression on Thu December 3 2026"
       },
       {
         "component": "General",
@@ -15385,21 +15353,6 @@
         "summary": "0.61% Base Content JS + 1 more (Linux, Windows) regression on Thu December 3 2026"
       },
       {
-        "component": "General",
-        "creation_time": "2026-12-04T17:26:56Z",
-        "id": 2101591,
-        "keywords": [
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-04T17:26:56Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "16.5 - 15.05% build times + 1 more (Linux) regression on Thu December 3 2026"
-      },
-      {
         "component": "JavaScript Engine",
         "creation_time": "2026-12-04T17:28:44Z",
         "id": 2101593,
@@ -15408,7 +15361,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-04T19:14:09Z",
+        "last_change_time": "2026-12-07T10:29:27Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15431,6 +15384,87 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "10.13% pdfpaint_main_hwa perf_shadings_mesh_triangles.pdf (Windows) regression on Wed December 2 2026"
+      },
+      {
+        "component": "Remote Settings Client",
+        "creation_time": "2026-12-07T09:03:33Z",
+        "id": 2102179,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-07T10:38:36Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "29.44 - 10.93% newssite_applink_startup_submetrics org.mozilla.fenix-cpu-time + 3 more (Android) regression on Wed December 2 2026"
+      },
+      {
+        "component": "AI for Development",
+        "creation_time": "2026-12-07T12:30:26Z",
+        "id": 2102264,
+        "keywords": [
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-07T12:50:08Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "0.13% installer size (OSX) regression on Fri December 4 2026"
+      },
+      {
+        "component": "General",
+        "creation_time": "2026-12-07T12:46:30Z",
+        "id": 2102277,
+        "keywords": [
+          "devtools-perf-regression",
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-07T20:46:29Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "6.84 - 6.02% damp console.log-in-loop-content-process-undefined + 1 more (Linux) regression on Thu December 3 2026"
+      },
+      {
+        "component": "Console",
+        "creation_time": "2026-12-07T17:59:20Z",
+        "id": 2102435,
+        "keywords": [
+          "devtools-perf-regression",
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-07T20:46:09Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "20.19 - 18.97% damp console.objectexpanded.close.DAMP + 1 more (OSX) regression on Thu November 26 2026"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2026-12-07T18:08:03Z",
+        "id": 2102440,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-07T21:22:09Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "36.01 - 0.76% twitter FirstVisualChange + 42 more (Linux, OSX, Windows) regression on Fri December 4 2026"
       }
     ]
   },
@@ -15506,7 +15540,7 @@
         "creation_time": "2025-04-30T12:23:32Z",
         "id": 1963578,
         "keywords": [],
-        "last_change_time": "2026-12-03T15:36:38Z",
+        "last_change_time": "2026-12-07T12:29:01Z",
         "op_sys": "Unspecified",
         "priority": "P1",
         "severity": "S2",
@@ -15727,6 +15761,18 @@
         "summary": "Choppy/stuttering scrolling with touchpad"
       },
       {
+        "component": "Performance: General",
+        "creation_time": "2026-03-05T05:21:53Z",
+        "id": 2021214,
+        "keywords": [],
+        "last_change_time": "2026-12-07T12:58:10Z",
+        "op_sys": "All",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "https://www.instagram.com/reels/ - Tab freezes when scroll the reels if \"Animate controls and elements inside windows\" is disabled"
+      },
+      {
         "component": "Audio/Video",
         "creation_time": "2026-03-15T19:27:01Z",
         "id": 2023446,
@@ -15749,18 +15795,6 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "Firefox CPU usage increases enormously when the Goggle AI search Results are being displayed on the screen"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2026-05-04T17:12:09Z",
-        "id": 2036861,
-        "keywords": [],
-        "last_change_time": "2026-06-16T10:48:39Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "firefox keeps running crash reporter which uses excessive CPU"
       },
       {
         "component": "Performance: General",
@@ -15799,18 +15833,6 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "After running some testcase, the browser was busy for 24seconds on the sqlDB:Places thread."
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2026-05-23T06:39:37Z",
-        "id": 2041880,
-        "keywords": [],
-        "last_change_time": "2026-06-16T10:59:39Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox uses too much cpu"
       },
       {
         "component": "Performance: General",
@@ -16313,7 +16335,7 @@
         "creation_time": "2026-11-06T18:41:24Z",
         "id": 2090267,
         "keywords": [],
-        "last_change_time": "2026-11-23T06:29:38Z",
+        "last_change_time": "2026-12-07T06:28:30Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -16527,6 +16549,30 @@
         "severity": "--",
         "status": "NEW",
         "summary": "managementdapodikdiy.taplink.id - The background animation is not smooth"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2026-12-07T08:08:31Z",
+        "id": 2102168,
+        "keywords": [],
+        "last_change_time": "2026-12-07T16:11:31Z",
+        "op_sys": "Windows 10",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "donate.wilderness-international.org - The animation is laggy when moving the slider"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2026-12-07T18:20:09Z",
+        "id": 2102447,
+        "keywords": [],
+        "last_change_time": "2026-12-07T18:20:23Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "Update perfetto to new version v59.2 from 2026-12-07 15:51:37 UTC"
       }
     ]
   },
@@ -17640,18 +17686,6 @@
       },
       {
         "component": "Performance: Memory",
-        "creation_time": "2026-06-06T18:29:43Z",
-        "id": 2045481,
-        "keywords": [],
-        "last_change_time": "2026-08-05T09:57:26Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Huge increasing memory consumption even on inactivity"
-      },
-      {
-        "component": "Performance: Memory",
         "creation_time": "2026-06-10T09:29:55Z",
         "id": 2046361,
         "keywords": [],
@@ -17741,7 +17775,7 @@
         "keywords": [
           "memory-leak"
         ],
-        "last_change_time": "2026-12-02T09:24:06Z",
+        "last_change_time": "2026-12-07T16:02:19Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -18035,6 +18069,18 @@
         "severity": "--",
         "status": "NEW",
         "summary": "Memory Pressure Stall Information is gathered only in some locales"
+      },
+      {
+        "component": "Performance: Memory",
+        "creation_time": "2026-12-07T23:14:17Z",
+        "id": 2102566,
+        "keywords": [],
+        "last_change_time": "2026-12-08T00:03:46Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "memory leak and high cpu usage"
       }
     ]
   },
