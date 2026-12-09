@@ -132,7 +132,7 @@
         "creation_time": "2024-06-19T11:50:31Z",
         "id": 1903530,
         "keywords": [],
-        "last_change_time": "2026-11-24T16:12:57Z",
+        "last_change_time": "2026-12-08T19:44:55Z",
         "op_sys": "Unspecified",
         "priority": "P2",
         "severity": "S2",
@@ -2851,7 +2851,7 @@
           "perf:resource-use",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-10-06T09:16:38Z",
+        "last_change_time": "2026-12-08T14:37:51Z",
         "op_sys": "Unspecified",
         "priority": "P2",
         "severity": "S3",
@@ -4063,6 +4063,21 @@
         "severity": "S3",
         "status": "UNCONFIRMED",
         "summary": "Download speeds limited on gigabit internet connection"
+      },
+      {
+        "component": "Performance: Memory",
+        "creation_time": "2018-10-24T04:43:19Z",
+        "id": 1501546,
+        "keywords": [
+          "perf:resource-use",
+          "top50"
+        ],
+        "last_change_time": "2026-12-08T21:42:17Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "normal",
+        "status": "UNCONFIRMED",
+        "summary": "memory leak from Gmail tabs"
       },
       {
         "component": "Graphics: WebRender",
@@ -7699,20 +7714,6 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Schedule nursery GC and slices around requestAnimationFrame"
-      },
-      {
-        "component": "Performance: Navigation",
-        "creation_time": "2019-04-01T12:08:05Z",
-        "id": 1540683,
-        "keywords": [
-          "perf:pageload"
-        ],
-        "last_change_time": "2025-03-21T02:42:35Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "Investigate performance impact of tuning the number of SSL Cert threads on low-end hardware"
       },
       {
         "component": "DOM: Core & HTML",
@@ -13310,7 +13311,7 @@
           "perf",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-10-02T12:05:52Z",
+        "last_change_time": "2026-12-08T01:18:44Z",
         "op_sys": "Windows 11",
         "priority": "--",
         "severity": "S3",
@@ -15115,7 +15116,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-07T06:31:19Z",
+        "last_change_time": "2026-12-08T06:31:36Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15140,23 +15141,6 @@
         "summary": "18.2 - 8.43% pdfpaint_main_hwa perf_transparency_groups.pdf + 3 more (Linux, OSX) regression on Thu November 19 2026"
       },
       {
-        "component": "PDF Viewer",
-        "creation_time": "2026-11-25T15:45:48Z",
-        "id": 2097727,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-12-04T08:03:40Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "36.84 - 6.07% pdfpaint perf_text_cid_truetype.pdf + 49 more (Linux, OSX, Windows) regression on Mon November 23 2026"
-      },
-      {
         "component": "Address Bar",
         "creation_time": "2026-11-26T18:25:18Z",
         "id": 2098248,
@@ -15171,23 +15155,6 @@
         "severity": "S4",
         "status": "NEW",
         "summary": "40.79 - 7.41% youtube FirstVisualChange + 9 more (Windows) regression on Tue November 24 2026"
-      },
-      {
-        "component": "PDF Viewer",
-        "creation_time": "2026-11-30T08:20:21Z",
-        "id": 2099114,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-12-05T08:05:23Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "15.62 - 9.74% pdfpaint_main_hwa perf_paths_map.pdf + 1 more (Linux, OSX) regression on Tue November 24 2026"
       },
       {
         "component": "Glean: SDK",
@@ -15223,23 +15190,6 @@
         "summary": "27.75% damp console.log-in-loop-content-process-promise (Windows) regression on Thu November 26 2026"
       },
       {
-        "component": "Toolchains",
-        "creation_time": "2026-12-03T15:03:28Z",
-        "id": 2101071,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-12-07T21:24:14Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "13.94 - 3.63% perf_reftest_singletons link-style-cache-1.html + 1 more (OSX) regression on Thu November 26 2026"
-      },
-      {
         "component": "Performance",
         "creation_time": "2026-12-03T16:12:33Z",
         "id": 2101104,
@@ -15264,28 +15214,12 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-04T19:02:54Z",
+        "last_change_time": "2026-12-08T23:05:03Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
-        "status": "NEW",
+        "status": "ASSIGNED",
         "summary": "5.69% perf_reftest_singletons thai-reflow.html (OSX) regression on Thu November 26 2026"
-      },
-      {
-        "component": "Request Handling",
-        "creation_time": "2026-12-04T06:14:55Z",
-        "id": 2101354,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-04T07:04:14Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "0.78% Base Content JS (OSX) regression on Wed November 25 2026"
       },
       {
         "component": "Widget: Gtk",
@@ -15329,7 +15263,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-07T22:47:45Z",
+        "last_change_time": "2026-12-08T18:12:45Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "S2",
@@ -15345,28 +15279,12 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-04T15:04:23Z",
+        "last_change_time": "2026-12-08T21:57:21Z",
         "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
+        "priority": "P2",
+        "severity": "S4",
         "status": "NEW",
         "summary": "0.61% Base Content JS + 1 more (Linux, Windows) regression on Thu December 3 2026"
-      },
-      {
-        "component": "JavaScript Engine",
-        "creation_time": "2026-12-04T17:28:44Z",
-        "id": 2101593,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-07T10:29:27Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "4.47 - 2.78% addkBLN time_duration + 1 more (Windows) regression on Fri November 20 2026"
       },
       {
         "component": "PDF Viewer",
@@ -15394,27 +15312,12 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-07T10:38:36Z",
+        "last_change_time": "2026-12-08T17:47:03Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "29.44 - 10.93% newssite_applink_startup_submetrics org.mozilla.fenix-cpu-time + 3 more (Android) regression on Wed December 2 2026"
-      },
-      {
-        "component": "AI for Development",
-        "creation_time": "2026-12-07T12:30:26Z",
-        "id": 2102264,
-        "keywords": [
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-07T12:50:08Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "0.13% installer size (OSX) regression on Fri December 4 2026"
       },
       {
         "component": "General",
@@ -15426,29 +15329,12 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-07T20:46:29Z",
+        "last_change_time": "2026-12-09T00:15:22Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "6.84 - 6.02% damp console.log-in-loop-content-process-undefined + 1 more (Linux) regression on Thu December 3 2026"
-      },
-      {
-        "component": "Console",
-        "creation_time": "2026-12-07T17:59:20Z",
-        "id": 2102435,
-        "keywords": [
-          "devtools-perf-regression",
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-07T20:46:09Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "20.19 - 18.97% damp console.objectexpanded.close.DAMP + 1 more (OSX) regression on Thu November 26 2026"
       },
       {
         "component": "Graphics: WebRender",
@@ -15459,12 +15345,29 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-07T21:22:09Z",
+        "last_change_time": "2026-12-08T08:41:14Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "36.01 - 0.76% twitter FirstVisualChange + 42 more (Linux, OSX, Windows) regression on Fri December 4 2026"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2026-12-08T15:20:23Z",
+        "id": 2102836,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression",
+          "talos-regression"
+        ],
+        "last_change_time": "2026-12-08T16:49:45Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S2",
+        "status": "NEW",
+        "summary": "74% tsvgx regression on 4 December 2026"
       }
     ]
   },
@@ -15761,18 +15664,6 @@
         "summary": "Choppy/stuttering scrolling with touchpad"
       },
       {
-        "component": "Performance: General",
-        "creation_time": "2026-03-05T05:21:53Z",
-        "id": 2021214,
-        "keywords": [],
-        "last_change_time": "2026-12-07T12:58:10Z",
-        "op_sys": "All",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "https://www.instagram.com/reels/ - Tab freezes when scroll the reels if \"Animate controls and elements inside windows\" is disabled"
-      },
-      {
         "component": "Audio/Video",
         "creation_time": "2026-03-15T19:27:01Z",
         "id": 2023446,
@@ -16008,7 +15899,7 @@
           "perf",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-10-02T12:05:52Z",
+        "last_change_time": "2026-12-08T01:18:44Z",
         "op_sys": "Windows 11",
         "priority": "--",
         "severity": "S3",
@@ -16578,18 +16469,6 @@
   },
   "triageMemory": {
     "bugs": [
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2018-10-24T04:43:19Z",
-        "id": 1501546,
-        "keywords": [],
-        "last_change_time": "2026-03-20T08:41:53Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "normal",
-        "status": "UNCONFIRMED",
-        "summary": "memory leak from Gmail tabs"
-      },
       {
         "component": "Performance: Memory",
         "creation_time": "2024-04-30T16:32:14Z",
@@ -17575,18 +17454,6 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "Quitting Firefox results in a memory spike.  If already OOM due to memory leaks --- results in severe thrashing.  Repeatable.  Takes minutes to hours to resolve.  Win 10/11.  Long standing over various updates."
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2026-02-27T14:03:15Z",
-        "id": 2019929,
-        "keywords": [],
-        "last_change_time": "2026-12-03T17:03:47Z",
-        "op_sys": "All",
-        "priority": "--",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "www.investing.com - Application crashes due to memory leak (ESR)"
       },
       {
         "component": "Performance: Memory",
