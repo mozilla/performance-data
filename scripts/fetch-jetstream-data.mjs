@@ -193,17 +193,13 @@ async function fetchDatums(signatures, startDate) {
 
     for (const rows of Object.values(response)) {
       for (const row of rows) {
-        // INNER JOIN job in the source query drops datums with no linked job.
-        if (row.job_id === null || row.job_id === undefined) {
-          continue;
-        }
         const sig = byId.get(row.signature_id);
         if (!sig) {
           continue;
         }
         datums.push({
           signature_id: row.signature_id,
-          job_id: row.job_id,
+          job_id: row.job_id ?? null,
           revision: row.revision,
           push_timestamp: row.push_timestamp,
           value: row.value,
@@ -229,8 +225,8 @@ async function fetchJobMetadata(jobIds) {
     const response = await fetchJson(url);
     for (const job of response.results || []) {
       jobs.set(job.id, {
-        task_id: job.task_id,
-        retry_id: job.retry_id,
+        task_id: job.task_id ?? null,
+        retry_id: job.retry_id ?? null,
         worker_id: job.machine_name ?? null
       });
     }
@@ -243,11 +239,9 @@ function buildRows(datums, jobs) {
   const rows = [];
 
   for (const datum of datums) {
-    const job = jobs.get(datum.job_id);
-    // INNER JOIN taskcluster_metadata: skip datums whose job/task metadata is gone.
-    if (!job || job.task_id === null || job.task_id === undefined) {
-      continue;
-    }
+    // Keep datums whose job has expired: Treeherder sets their job_id to NULL
+    // after a few months, and dropping them would cut the score history short.
+    const job = (datum.job_id !== null && jobs.get(datum.job_id)) || {};
 
     rows.push({
       date: toIsoDate(datum.push_timestamp),
@@ -259,10 +253,10 @@ function buildRows(datums, jobs) {
       framework_id: FRAMEWORK_ID,
       repository_id: REPOSITORY_ID,
       value: datum.value,
-      task_id: job.task_id,
-      retry_id: job.retry_id,
+      task_id: job.task_id ?? null,
+      retry_id: job.retry_id ?? null,
       revision: datum.revision,
-      worker_id: job.worker_id
+      worker_id: job.worker_id ?? null
     });
   }
 
@@ -284,7 +278,7 @@ async function main() {
   const datums = [...scoreDatums, ...subtestDatums];
   console.log(`Collected ${scoreDatums.length} score datums and ${subtestDatums.length} -Geometric datums`);
 
-  const jobIds = new Set(datums.map(datum => datum.job_id));
+  const jobIds = new Set(datums.map(datum => datum.job_id).filter(jobId => jobId !== null));
   console.log(`Resolving metadata for ${jobIds.size} jobs`);
   const jobs = await fetchJobMetadata(jobIds);
 
