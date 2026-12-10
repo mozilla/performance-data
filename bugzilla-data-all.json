@@ -2,18 +2,6 @@
   "high": {
     "bugs": [
       {
-        "component": "Password Manager",
-        "creation_time": "2025-05-01T13:52:50Z",
-        "id": 1963814,
-        "keywords": [],
-        "last_change_time": "2026-03-07T06:21:30Z",
-        "op_sys": "All",
-        "priority": "--",
-        "severity": "--",
-        "status": "ASSIGNED",
-        "summary": "Browser UI hang in sqlite3PagerSharedLock during LoginManagerCrypto decryption (via sqlite usage during NSC_DecryptInit for SDR crypto)"
-      },
-      {
         "component": "JavaScript Engine",
         "creation_time": "2018-09-04T14:10:08Z",
         "id": 1488435,
@@ -26,18 +14,20 @@
         "summary": "Significant key input delay when typing on large Google Docs"
       },
       {
-        "component": "Widget: Cocoa",
-        "creation_time": "2019-12-10T17:22:25Z",
-        "id": 1602842,
+        "component": "Crash Reporting",
+        "creation_time": "2019-05-10T14:52:25Z",
+        "id": 1550754,
         "keywords": [
-          "perf:responsiveness"
+          "perf:responsiveness",
+          "perf:startup",
+          "reproducible"
         ],
-        "last_change_time": "2025-07-01T19:28:26Z",
+        "last_change_time": "2026-04-28T09:36:23Z",
         "op_sys": "Unspecified",
-        "priority": "P3",
+        "priority": "--",
         "severity": "S3",
-        "status": "NEW",
-        "summary": "OSXDisplay::EnableVsync hangs in CVDisplayLinkCreateWithActiveCGDisplays"
+        "status": "REOPENED",
+        "summary": "ContentParent::KillHard janks the main thread"
       },
       {
         "component": "Panning and Zooming",
@@ -140,26 +130,39 @@
         "summary": "Frequent long janks on Android on loading certain pages"
       },
       {
-        "component": "Site Reports",
-        "creation_time": "2024-11-04T09:34:27Z",
-        "id": 1928948,
+        "component": "Password Manager",
+        "creation_time": "2025-05-01T13:52:50Z",
+        "id": 1963814,
+        "keywords": [],
+        "last_change_time": "2026-03-07T06:21:30Z",
+        "op_sys": "All",
+        "priority": "--",
+        "severity": "--",
+        "status": "ASSIGNED",
+        "summary": "Browser UI hang in sqlite3PagerSharedLock during LoginManagerCrypto decryption (via sqlite usage during NSC_DecryptInit for SDR crypto)"
+      },
+      {
+        "component": "JavaScript: GC",
+        "creation_time": "2025-08-29T15:49:46Z",
+        "id": 1986038,
         "keywords": [
-          "webcompat:needs-contact",
-          "webcompat:site-report"
+          "perf:resource-use",
+          "perf:responsiveness",
+          "top50"
         ],
-        "last_change_time": "2026-08-27T21:48:12Z",
-        "op_sys": "Windows 10",
-        "priority": "P2",
-        "severity": "S2",
+        "last_change_time": "2026-12-09T01:04:00Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "N/A",
         "status": "NEW",
-        "summary": "vizzy.io - The browser is slowed down and eventually stops responding"
+        "summary": "Almost 30s GC on Google Docs"
       },
       {
         "component": "Graphics: WebRender",
         "creation_time": "2025-09-16T14:51:59Z",
         "id": 1988762,
         "keywords": [],
-        "last_change_time": "2026-03-23T19:01:32Z",
+        "last_change_time": "2026-12-09T23:56:54Z",
         "op_sys": "Android",
         "priority": "P2",
         "severity": "S2",
@@ -179,127 +182,11 @@
         "severity": "S2",
         "status": "NEW",
         "summary": "Fenix cold start applink navigation performance ~800-1100ms slower than warm, hot scenarios, p75 (fcp, lcp)"
-      },
-      {
-        "component": "Site Reports",
-        "creation_time": "2026-01-27T17:26:37Z",
-        "id": 2012760,
-        "keywords": [
-          "leave-open",
-          "webcompat:platform-bug",
-          "webcompat:site-report",
-          "webcompat:sitepatch-applied"
-        ],
-        "last_change_time": "2026-05-13T14:31:19Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "Jank and freezing on snowplowmap.a2gov.org"
-      },
-      {
-        "component": "Crash Reporting",
-        "creation_time": "2019-05-10T14:52:25Z",
-        "id": 1550754,
-        "keywords": [
-          "perf:responsiveness",
-          "perf:startup",
-          "reproducible"
-        ],
-        "last_change_time": "2026-04-28T09:36:23Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "ContentParent::KillHard janks the main thread"
       }
     ]
   },
   "medium": {
     "bugs": [
-      {
-        "component": "Application Update",
-        "creation_time": "2017-03-23T02:16:50Z",
-        "id": 1349809,
-        "keywords": [
-          "perf",
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2026-11-02T10:28:06Z",
-        "op_sys": "macOS",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "getElevationRequired janks the parent process by doing IO on the main thread"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2020-04-02T00:26:08Z",
-        "id": 1626816,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2025-10-06T13:53:06Z",
-        "op_sys": "All",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "WebRender program cache / shader initialization blocks the main thread via the sync IPC message PWebRenderBridge::EnsureConnected (25ms-40ms startup penalty)"
-      },
-      {
-        "component": "Downloads API",
-        "creation_time": "2021-06-04T07:01:34Z",
-        "id": 1714504,
-        "keywords": [
-          "hang",
-          "main-thread-io",
-          "perf",
-          "perf:responsiveness",
-          "regression"
-        ],
-        "last_change_time": "2026-09-07T11:18:36Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "AddToRecentDocs causes hangs due to main thread I/O"
-      },
-      {
-        "component": "Session Restore",
-        "creation_time": "2024-04-28T15:18:21Z",
-        "id": 1893881,
-        "keywords": [],
-        "last_change_time": "2026-12-04T12:26:33Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "randomly massive memory usage with browser freeze"
-      },
-      {
-        "component": "XML",
-        "creation_time": "2024-10-01T10:22:36Z",
-        "id": 1921956,
-        "keywords": [],
-        "last_change_time": "2026-11-25T22:22:57Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "Loading big XML file makes Firefox and even the windows system unusable"
-      },
-      {
-        "component": "JavaScript Engine: JIT",
-        "creation_time": "2024-10-01T18:43:40Z",
-        "id": 1922073,
-        "keywords": [],
-        "last_change_time": "2025-01-06T15:03:33Z",
-        "op_sys": "Android",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "js::jit::GenerateCode spends a lot of time in malloc lock contention"
-      },
       {
         "component": "Layout",
         "creation_time": "2003-08-17T03:26:28Z",
@@ -363,7 +250,7 @@
         "summary": "Make ImageLib share cached imgRequests for the same SVG document even if the URI has a different ref/hash"
       },
       {
-        "component": "New Tab Page",
+        "component": "Networking: HTTP",
         "creation_time": "2014-07-13T16:33:17Z",
         "id": 1037984,
         "keywords": [
@@ -374,7 +261,7 @@
           "reproducible",
           "testcase"
         ],
-        "last_change_time": "2026-06-01T12:32:59Z",
+        "last_change_time": "2026-12-09T18:12:37Z",
         "op_sys": "All",
         "priority": "P2",
         "severity": "S3",
@@ -396,6 +283,20 @@
         "summary": "Evaluate aggregating timers to reduce the number of times we wake up the CPU for serving them"
       },
       {
+        "component": "PDF Viewer",
+        "creation_time": "2015-02-20T23:16:42Z",
+        "id": 1135277,
+        "keywords": [
+          "perf:pageload"
+        ],
+        "last_change_time": "2023-05-29T18:03:42Z",
+        "op_sys": "All",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Pathologically slow pdf rendering"
+      },
+      {
         "component": "Session Restore",
         "creation_time": "2016-09-21T13:54:15Z",
         "id": 1304389,
@@ -414,6 +315,20 @@
         "summary": "Session Restore generates sustained large disk traffic [meta]"
       },
       {
+        "component": "Networking",
+        "creation_time": "2016-11-28T18:57:11Z",
+        "id": 1320745,
+        "keywords": [
+          "perf"
+        ],
+        "last_change_time": "2024-11-27T10:42:35Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Download speeds limited on gigabit internet connection"
+      },
+      {
         "component": "Layout",
         "creation_time": "2017-03-18T03:14:39Z",
         "id": 1348469,
@@ -427,6 +342,21 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Consider using FramePropertyTable less in layout"
+      },
+      {
+        "component": "Application Update",
+        "creation_time": "2017-03-23T02:16:50Z",
+        "id": 1349809,
+        "keywords": [
+          "perf",
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2026-11-02T10:28:06Z",
+        "op_sys": "macOS",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "ASSIGNED",
+        "summary": "getElevationRequired janks the parent process by doing IO on the main thread"
       },
       {
         "component": "XPCOM",
@@ -838,6 +768,21 @@
         "summary": "hubs.mozilla.com frame rate with an empty scene is too slow in FxR on Oculus Go"
       },
       {
+        "component": "Performance: Memory",
+        "creation_time": "2018-10-24T04:43:19Z",
+        "id": 1501546,
+        "keywords": [
+          "perf:resource-use",
+          "top50"
+        ],
+        "last_change_time": "2026-12-08T21:42:17Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "normal",
+        "status": "UNCONFIRMED",
+        "summary": "memory leak from Gmail tabs"
+      },
+      {
         "component": "CSS Parsing and Computation",
         "creation_time": "2018-10-26T12:54:03Z",
         "id": 1502334,
@@ -853,6 +798,21 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Reddit content is no longer displayed when scrolled (checkerboarding), with long restyles"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2018-10-30T14:03:28Z",
+        "id": 1503259,
+        "keywords": [
+          "perf:resource-use",
+          "power"
+        ],
+        "last_change_time": "2025-01-17T22:09:40Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Animated page load throbber causes a permanent ~9% CPU load for Renderer threads of the main process"
       },
       {
         "component": "JavaScript Engine",
@@ -1024,6 +984,32 @@
         "summary": "Download indicator code should use idle task and/or not load until there are downloads"
       },
       {
+        "component": "JavaScript: GC",
+        "creation_time": "2019-01-09T00:48:44Z",
+        "id": 1518677,
+        "keywords": [
+          "perf:pageload"
+        ],
+        "last_change_time": "2022-10-11T22:22:34Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Avoid collection during page load"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2019-01-12T11:08:04Z",
+        "id": 1519622,
+        "keywords": [],
+        "last_change_time": "2024-11-28T10:23:36Z",
+        "op_sys": "macOS",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Bad performance on https://musicmap.info when zooming with webrender enabled (svg/blob)"
+      },
+      {
         "component": "Layout",
         "creation_time": "2019-01-17T08:50:51Z",
         "id": 1520729,
@@ -1050,6 +1036,20 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "InitOtherFamilyNamesRunnable can slow down first page load and take > 100ms"
+      },
+      {
+        "component": "Audio/Video: GMP",
+        "creation_time": "2019-01-25T19:00:18Z",
+        "id": 1522930,
+        "keywords": [
+          "perf:startup"
+        ],
+        "last_change_time": "2022-05-03T14:29:08Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "--",
+        "status": "REOPENED",
+        "summary": "GMP initialization does main thread I/O at startup"
       },
       {
         "component": "Preferences",
@@ -1262,19 +1262,21 @@
         "summary": "Very very very carefully... remove channel-prefs.js and stop reading it from the main thread early on startup"
       },
       {
-        "component": "Performance: Navigation",
-        "creation_time": "2019-04-11T17:55:48Z",
-        "id": 1543776,
+        "component": "Crash Reporting",
+        "creation_time": "2019-04-03T21:40:42Z",
+        "id": 1541603,
         "keywords": [
-          "meta",
-          "perf:pageload"
+          "main-thread-io",
+          "perf",
+          "perf:responsiveness",
+          "perf:startup"
         ],
-        "last_change_time": "2025-03-21T02:42:28Z",
+        "last_change_time": "2026-10-12T11:16:17Z",
         "op_sys": "Unspecified",
-        "priority": "P2",
+        "priority": "P3",
         "severity": "S3",
-        "status": "NEW",
-        "summary": "[meta] 5+ second delays seen while loading www.allrecipes.com on geckoview_example"
+        "status": "REOPENED",
+        "summary": "MakeOrSetMinidumpPath shouldn't bother doing IO and just set the env var, leaving the crash reporter to create the minidumps folder if necessary"
       },
       {
         "component": "XPCOM",
@@ -1565,6 +1567,21 @@
         "summary": "Add normal-priority event queue delay time to Responsiveness measurements"
       },
       {
+        "component": "Session Restore",
+        "creation_time": "2019-11-05T02:17:38Z",
+        "id": 1593876,
+        "keywords": [
+          "hang",
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2022-10-11T23:32:50Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "hanging + keyboard malfunction"
+      },
+      {
         "component": "Bookmarks & History",
         "creation_time": "2019-11-19T14:50:13Z",
         "id": 1597684,
@@ -1577,6 +1594,20 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Bookmarks & History: extremely slow back/forward navigation"
+      },
+      {
+        "component": "Widget: Cocoa",
+        "creation_time": "2019-12-10T17:22:25Z",
+        "id": 1602842,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2026-12-09T22:22:21Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "OSXDisplay::EnableVsync hangs in CVDisplayLinkCreateWithActiveCGDisplays"
       },
       {
         "component": "DOM: Navigation",
@@ -1622,20 +1653,6 @@
         "summary": "[fission-power] Synchronize periodic background tasks (such as expiration tracker ticks) across content processes"
       },
       {
-        "component": "Performance: Navigation",
-        "creation_time": "2020-02-07T04:18:58Z",
-        "id": 1613824,
-        "keywords": [
-          "perf:pageload"
-        ],
-        "last_change_time": "2025-03-21T02:41:36Z",
-        "op_sys": "Android",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "Apple Newsroom page takes a long time to load (30 seconds)"
-      },
-      {
         "component": "General",
         "creation_time": "2020-02-08T01:20:13Z",
         "id": 1614096,
@@ -1650,20 +1667,6 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "[meta] Move all devtools UI out of the parent process into a privileged content process"
-      },
-      {
-        "component": "Performance: Navigation",
-        "creation_time": "2020-02-10T18:50:35Z",
-        "id": 1614425,
-        "keywords": [
-          "perf:pageload"
-        ],
-        "last_change_time": "2025-09-15T08:00:19Z",
-        "op_sys": "Android",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "https://www.fido.ca/ Pages load on mobile is several seconds slower than chrome"
       },
       {
         "component": "General",
@@ -1681,6 +1684,21 @@
         "summary": "Very slow session restore (profile included)"
       },
       {
+        "component": "Performance: Responsiveness",
+        "creation_time": "2020-03-13T23:15:04Z",
+        "id": 1622455,
+        "keywords": [
+          "hang",
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2025-03-21T01:03:40Z",
+        "op_sys": "Unspecified",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox tab freezes when a huge log is displayed on Github Actions"
+      },
+      {
         "component": "Graphics",
         "creation_time": "2020-03-26T22:16:00Z",
         "id": 1625320,
@@ -1695,6 +1713,34 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "gfxDWriteFontEntry::IsCJKFont() causes main thread I/O to times.ttf while reflowing the hidden window during startup"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2020-04-02T00:26:08Z",
+        "id": 1626816,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2025-10-06T13:53:06Z",
+        "op_sys": "All",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "ASSIGNED",
+        "summary": "WebRender program cache / shader initialization blocks the main thread via the sync IPC message PWebRenderBridge::EnsureConnected (25ms-40ms startup penalty)"
+      },
+      {
+        "component": "CSS Parsing and Computation",
+        "creation_time": "2020-04-15T22:49:40Z",
+        "id": 1630442,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2026-08-22T15:53:50Z",
+        "op_sys": "Android",
+        "priority": "--",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Slow loading and closing of reddit posts on Moto G (XT1031)"
       },
       {
         "component": "New Tab Page",
@@ -1986,19 +2032,32 @@
         "summary": "browser and content hangs when zooming map at https://mrosd.maps.arcgis.com/apps/webappviewer/index.html"
       },
       {
-        "component": "Performance: Navigation",
-        "creation_time": "2020-09-08T20:28:35Z",
-        "id": 1663768,
+        "component": "Performance: Responsiveness",
+        "creation_time": "2020-08-27T22:50:59Z",
+        "id": 1661594,
         "keywords": [
-          "perf:pageload",
-          "reproducible"
+          "perf:responsiveness"
         ],
-        "last_change_time": "2025-03-21T02:41:27Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
+        "last_change_time": "2025-04-24T20:28:11Z",
+        "op_sys": "Android",
+        "priority": "P2",
         "severity": "S3",
-        "status": "NEW",
-        "summary": "9to5google article takes 2x as much time to load as Chrome"
+        "status": "REOPENED",
+        "summary": "Firefox 79.0.5 struggles with reddit videos."
+      },
+      {
+        "component": "Graphics: CanvasWebGL",
+        "creation_time": "2020-09-02T16:22:49Z",
+        "id": 1662811,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2026-11-10T21:03:57Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Inconsistent & fluctuating FPS on webgl based sites"
       },
       {
         "component": "General",
@@ -2084,6 +2143,20 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "PDF.js in Firefox slower than Chrome to load first page of large presentation"
+      },
+      {
+        "component": "Performance: Responsiveness",
+        "creation_time": "2020-11-20T03:36:45Z",
+        "id": 1678512,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2025-04-24T20:34:07Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox slowing down to a crawl when using Whatsapp Web for several days"
       },
       {
         "component": "Graphics: WebRender",
@@ -2216,6 +2289,20 @@
         "summary": "Firefox parent process has very high memory usage and a large number of \"ports\""
       },
       {
+        "component": "Performance: Responsiveness",
+        "creation_time": "2021-02-22T11:25:53Z",
+        "id": 1694126,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2025-03-21T01:04:32Z",
+        "op_sys": "Windows 10",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Drafting longer e-mails in outlook.office.com frequently freezes / slowdowns, due to spell check / ProofingPlugin.js?"
+      },
+      {
         "component": "Layout: Text and Fonts",
         "creation_time": "2021-02-23T15:30:09Z",
         "id": 1694417,
@@ -2330,6 +2417,24 @@
         "summary": "Opening a ticket in JIRA from a kanban board is slow"
       },
       {
+        "component": "Downloads API",
+        "creation_time": "2021-06-04T07:01:34Z",
+        "id": 1714504,
+        "keywords": [
+          "hang",
+          "main-thread-io",
+          "perf",
+          "perf:responsiveness",
+          "regression"
+        ],
+        "last_change_time": "2026-09-07T11:18:36Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "ASSIGNED",
+        "summary": "AddToRecentDocs causes hangs due to main thread I/O"
+      },
+      {
         "component": "Tabbed Browser",
         "creation_time": "2021-06-12T15:39:00Z",
         "id": 1716149,
@@ -2360,6 +2465,20 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Big tables jank the browser hard [with dark-background-light-text addon]"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2021-06-17T14:00:43Z",
+        "id": 1717016,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2026-08-04T15:14:19Z",
+        "op_sys": "Unspecified",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "High CPU usage on youtube"
       },
       {
         "component": "Performance: Responsiveness",
@@ -2420,6 +2539,21 @@
         "summary": "Broken Links in Performance Documentation"
       },
       {
+        "component": "CSS Transitions and Animations",
+        "creation_time": "2021-08-25T16:03:34Z",
+        "id": 1727584,
+        "keywords": [
+          "perf:resource-use",
+          "power"
+        ],
+        "last_change_time": "2022-03-02T16:44:56Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "CSS animation causing 60Hz restyles despite the current and next animation steps being identical"
+      },
+      {
         "component": "PDF Viewer",
         "creation_time": "2021-09-20T00:00:53Z",
         "id": 1731514,
@@ -2437,6 +2571,21 @@
         "summary": "Extreme memory surge when opening a certain pdf-file"
       },
       {
+        "component": "Networking: HTTP",
+        "creation_time": "2021-11-02T16:37:39Z",
+        "id": 1738939,
+        "keywords": [
+          "parity-chrome",
+          "perf"
+        ],
+        "last_change_time": "2025-11-18T17:10:35Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox 94 Download Speed Less Than Half Of Google Chrome"
+      },
+      {
         "component": "Form Autofill",
         "creation_time": "2021-11-03T17:17:51Z",
         "id": 1739170,
@@ -2449,6 +2598,20 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "300ms jank in _doIdentifyAutofillFields when typing in devtools debugger"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2021-12-08T21:14:00Z",
+        "id": 1745050,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2023-03-30T22:28:37Z",
+        "op_sys": "Unspecified",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "https://acko.net/files/slacko/ is very slow when scrolling, much jank"
       },
       {
         "component": "Graphics: WebRender",
@@ -2479,6 +2642,20 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "mdns_service thread remains active in the parent process"
+      },
+      {
+        "component": "Performance: Memory",
+        "creation_time": "2022-01-14T04:25:05Z",
+        "id": 1750144,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2025-05-23T13:32:14Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Insane memory usage & incorrect reporting on Emscripten website"
       },
       {
         "component": "Graphics: CanvasWebGL",
@@ -2538,6 +2715,22 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Fenix page load is slower when using enhanced tracking protection"
+      },
+      {
+        "component": "Layout",
+        "creation_time": "2022-05-07T10:27:28Z",
+        "id": 1768308,
+        "keywords": [
+          "nightly-community",
+          "perf:responsiveness",
+          "regression"
+        ],
+        "last_change_time": "2023-11-20T22:31:47Z",
+        "op_sys": "Windows 10",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Jank zooming/panning Google Maps due to not running refresh driver often enough"
       },
       {
         "component": "JavaScript Engine",
@@ -2673,6 +2866,22 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Firefox startup extremely slow after reboot (24 seconds wait in Web Extensions process from mozilla::dom::LSObject::EnsureDatabase)"
+      },
+      {
+        "component": "Performance: Responsiveness",
+        "creation_time": "2022-07-09T18:48:52Z",
+        "id": 1778853,
+        "keywords": [
+          "perf:resource-use",
+          "perf:responsiveness",
+          "top50"
+        ],
+        "last_change_time": "2026-06-10T13:40:00Z",
+        "op_sys": "Windows 10",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Excessive memory usage on Twitch and Youtube"
       },
       {
         "component": "Performance: Navigation",
@@ -2940,6 +3149,21 @@
         "summary": "50% slower than Chrome loading this Google Sheet with graphs"
       },
       {
+        "component": "Performance: Responsiveness",
+        "creation_time": "2023-04-30T02:13:08Z",
+        "id": 1830648,
+        "keywords": [
+          "perf:resource-use",
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2025-04-24T22:14:24Z",
+        "op_sys": "Linux",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "High memory and CPU usage with many tabs and no tab unloading"
+      },
+      {
         "component": "Untriaged",
         "creation_time": "2023-05-14T09:34:17Z",
         "id": 1833016,
@@ -2987,6 +3211,21 @@
         "summary": "Page performance on Atlassian products (specifically Confluence) very slow and clunky when editing"
       },
       {
+        "component": "Audio/Video",
+        "creation_time": "2023-06-13T12:38:04Z",
+        "id": 1838205,
+        "keywords": [
+          "perf:resource-use",
+          "top50"
+        ],
+        "last_change_time": "2025-10-22T10:46:27Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox Performance issue"
+      },
+      {
         "component": "Panning and Zooming",
         "creation_time": "2023-06-14T09:46:01Z",
         "id": 1838402,
@@ -3002,6 +3241,21 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Sluggish horizontal scrolling on github.com"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2023-06-16T13:13:12Z",
+        "id": 1838865,
+        "keywords": [
+          "perf:resource-use",
+          "reproducible"
+        ],
+        "last_change_time": "2025-05-14T18:41:15Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Viewing large PDF causes persistent high CPU and makes Firefox UI unresponsive"
       },
       {
         "component": "Graphics: WebRender",
@@ -3036,6 +3290,34 @@
         "summary": "append/appendChild on large table is over 150x slower than Chromium"
       },
       {
+        "component": "Storage: Cache API",
+        "creation_time": "2023-06-27T21:55:16Z",
+        "id": 1840725,
+        "keywords": [],
+        "last_change_time": "2024-11-25T20:29:54Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Ensure Cache API profiler markers allow investigation of problems like: DomCache(?) slowing Youtube loading/browsing"
+      },
+      {
+        "component": "Performance: Responsiveness",
+        "creation_time": "2023-07-04T14:45:31Z",
+        "id": 1841643,
+        "keywords": [
+          "perf:animation",
+          "perf:responsiveness",
+          "top50"
+        ],
+        "last_change_time": "2026-08-26T17:40:40Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "'tup' cookie causes laggy/janky Google Maps performance when dragging"
+      },
+      {
         "component": "JavaScript: GC",
         "creation_time": "2023-08-08T17:55:47Z",
         "id": 1847796,
@@ -3046,6 +3328,21 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "~17 seconds in js::gc::GCRuntime::gcSlice with a large number of tabs, many Confluence"
+      },
+      {
+        "component": "Performance: Memory",
+        "creation_time": "2023-08-08T21:57:22Z",
+        "id": 1847838,
+        "keywords": [
+          "perf:resource-use",
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2025-04-24T22:01:14Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "memory"
       },
       {
         "component": "JavaScript Engine",
@@ -3226,6 +3523,32 @@
         "severity": "S4",
         "status": "NEW",
         "summary": "Navigation for product images slider is not smooth at ebay.com"
+      },
+      {
+        "component": "General",
+        "creation_time": "2024-03-08T16:40:04Z",
+        "id": 1884394,
+        "keywords": [
+          "perf:pageload"
+        ],
+        "last_change_time": "2025-10-06T18:32:45Z",
+        "op_sys": "Android",
+        "priority": "--",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Frequent inability to use 'back'"
+      },
+      {
+        "component": "Session Restore",
+        "creation_time": "2024-04-28T15:18:21Z",
+        "id": 1893881,
+        "keywords": [],
+        "last_change_time": "2026-12-09T14:26:49Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "ASSIGNED",
+        "summary": "randomly massive memory usage with browser freeze"
       },
       {
         "component": "Graphics: Canvas2D",
@@ -3445,6 +3768,42 @@
         "summary": "economia.gov.br - Page takes very long to load"
       },
       {
+        "component": "XML",
+        "creation_time": "2024-10-01T10:22:36Z",
+        "id": 1921956,
+        "keywords": [],
+        "last_change_time": "2026-11-25T22:22:57Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "ASSIGNED",
+        "summary": "Loading big XML file makes Firefox and even the windows system unusable"
+      },
+      {
+        "component": "JavaScript Engine: JIT",
+        "creation_time": "2024-10-01T18:43:40Z",
+        "id": 1922073,
+        "keywords": [],
+        "last_change_time": "2025-01-06T15:03:33Z",
+        "op_sys": "Android",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "ASSIGNED",
+        "summary": "js::jit::GenerateCode spends a lot of time in malloc lock contention"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2024-10-03T13:51:14Z",
+        "id": 1922534,
+        "keywords": [],
+        "last_change_time": "2026-07-23T22:37:23Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox takes 100% of one CPU core for each facebook tab opened"
+      },
+      {
         "component": "Startup and Profile System",
         "creation_time": "2024-10-18T10:15:37Z",
         "id": 1925480,
@@ -3491,6 +3850,18 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "atlassian.net - Performance issues with multiple tabs opened"
+      },
+      {
+        "component": "DOM: Core & HTML",
+        "creation_time": "2024-11-18T17:21:42Z",
+        "id": 1931914,
+        "keywords": [],
+        "last_change_time": "2026-12-10T00:16:03Z",
+        "op_sys": "macOS",
+        "priority": "--",
+        "severity": "--",
+        "status": "ASSIGNED",
+        "summary": "Firefox 133 and 134 betas repeatedly use excessive memory and hang when releasing"
       },
       {
         "component": "Performance: General",
@@ -3560,11 +3931,23 @@
         "summary": "MemoryTelemetry::GatherReports continues to run even if telemetry is disabled"
       },
       {
+        "component": "Performance: General",
+        "creation_time": "2025-01-18T22:30:52Z",
+        "id": 1942478,
+        "keywords": [],
+        "last_change_time": "2026-11-10T10:03:25Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Slow opening of onlyoffice document in nextcloud"
+      },
+      {
         "component": "Performance: Navigation",
         "creation_time": "2025-01-23T16:44:57Z",
         "id": 1943383,
         "keywords": [],
-        "last_change_time": "2026-09-03T16:18:26Z",
+        "last_change_time": "2026-12-09T20:17:49Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -3582,6 +3965,18 @@
         "severity": "--",
         "status": "NEW",
         "summary": "Firefox's \"List all tabs\" menu janks for a long time if you have hundreds of tabs open with large-filesize favicons (e.g. bugzilla)"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2025-01-31T08:41:40Z",
+        "id": 1945048,
+        "keywords": [],
+        "last_change_time": "2025-05-27T18:27:16Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "severe browser lags and high CPU and RAM usage on vk.com"
       },
       {
         "component": "Tabbed Browser",
@@ -3662,6 +4057,18 @@
         "summary": "Severe jank when scrolling and clicking on messages in large message list on Yahoo Mail"
       },
       {
+        "component": "Performance: General",
+        "creation_time": "2025-04-07T23:01:27Z",
+        "id": 1958996,
+        "keywords": [],
+        "last_change_time": "2025-05-12T13:14:19Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "4s of freeze/jank on youtube.com front page after hovering items"
+      },
+      {
         "component": "Performance: Responsiveness",
         "creation_time": "2025-04-29T11:56:11Z",
         "id": 1963322,
@@ -3672,6 +4079,18 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "aeoneshop.com - Delay when interacting with the page elements, such as the search bar"
+      },
+      {
+        "component": "Graphics: CanvasWebGL",
+        "creation_time": "2025-05-11T20:43:26Z",
+        "id": 1965718,
+        "keywords": [],
+        "last_change_time": "2026-01-07T19:55:56Z",
+        "op_sys": "Windows 11",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Google Maps framedrops when I'm panning the map"
       },
       {
         "component": "Telemetry",
@@ -3700,6 +4119,18 @@
         "summary": "zoom.earth - Slow/Laggy map navigation (time spent in canvas2d)"
       },
       {
+        "component": "Performance: Memory",
+        "creation_time": "2025-07-04T10:29:57Z",
+        "id": 1975701,
+        "keywords": [],
+        "last_change_time": "2026-01-05T12:18:08Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "20GB of heap-unclassified in the main process"
+      },
+      {
         "component": "Graphics: WebRender",
         "creation_time": "2025-08-08T12:34:25Z",
         "id": 1982012,
@@ -3714,6 +4145,30 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "alveusgg-website-git-mattipv4-slideshow-blur-alveus.vercel.app - The page and elements are loading slower compared to Chrome"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2025-10-16T19:01:04Z",
+        "id": 1994817,
+        "keywords": [],
+        "last_change_time": "2026-07-15T18:37:44Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox CPU usage spikes to 100%+ on some sites, particularly when opening new tabs"
+      },
+      {
+        "component": "Audio/Video",
+        "creation_time": "2025-10-26T22:16:51Z",
+        "id": 1996484,
+        "keywords": [],
+        "last_change_time": "2026-03-11T13:58:31Z",
+        "op_sys": "Android",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "performance issues on www.rmcbfmplay.com"
       },
       {
         "component": "General",
@@ -3849,535 +4304,6 @@
         "summary": "https://wisprflow.ai is not fully responsive on 4k full screen"
       },
       {
-        "component": "CSS Transitions and Animations",
-        "creation_time": "2026-09-01T13:28:30Z",
-        "id": 2068096,
-        "keywords": [],
-        "last_change_time": "2026-09-29T18:04:57Z",
-        "op_sys": "Windows",
-        "priority": "--",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "www.askpython.com - The page starts stuttering when scrolling past the \"What is a variable?\" section"
-      },
-      {
-        "component": "PDF Viewer",
-        "creation_time": "2015-02-20T23:16:42Z",
-        "id": 1135277,
-        "keywords": [
-          "perf:pageload"
-        ],
-        "last_change_time": "2023-05-29T18:03:42Z",
-        "op_sys": "All",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Pathologically slow pdf rendering"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2018-10-30T14:03:28Z",
-        "id": 1503259,
-        "keywords": [
-          "perf:resource-use",
-          "power"
-        ],
-        "last_change_time": "2025-01-17T22:09:40Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Animated page load throbber causes a permanent ~9% CPU load for Renderer threads of the main process"
-      },
-      {
-        "component": "JavaScript: GC",
-        "creation_time": "2019-01-09T00:48:44Z",
-        "id": 1518677,
-        "keywords": [
-          "perf:pageload"
-        ],
-        "last_change_time": "2022-10-11T22:22:34Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Avoid collection during page load"
-      },
-      {
-        "component": "Audio/Video: GMP",
-        "creation_time": "2019-01-25T19:00:18Z",
-        "id": 1522930,
-        "keywords": [
-          "perf:startup"
-        ],
-        "last_change_time": "2022-05-03T14:29:08Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "--",
-        "status": "REOPENED",
-        "summary": "GMP initialization does main thread I/O at startup"
-      },
-      {
-        "component": "Crash Reporting",
-        "creation_time": "2019-04-03T21:40:42Z",
-        "id": 1541603,
-        "keywords": [
-          "main-thread-io",
-          "perf",
-          "perf:responsiveness",
-          "perf:startup"
-        ],
-        "last_change_time": "2026-10-12T11:16:17Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "MakeOrSetMinidumpPath shouldn't bother doing IO and just set the env var, leaving the crash reporter to create the minidumps folder if necessary"
-      },
-      {
-        "component": "CSS Parsing and Computation",
-        "creation_time": "2020-04-15T22:49:40Z",
-        "id": 1630442,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2026-08-22T15:53:50Z",
-        "op_sys": "Android",
-        "priority": "--",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Slow loading and closing of reddit posts on Moto G (XT1031)"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2020-08-27T22:50:59Z",
-        "id": 1661594,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2025-04-24T20:28:11Z",
-        "op_sys": "Android",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Firefox 79.0.5 struggles with reddit videos."
-      },
-      {
-        "component": "CSS Transitions and Animations",
-        "creation_time": "2021-08-25T16:03:34Z",
-        "id": 1727584,
-        "keywords": [
-          "perf:resource-use",
-          "power"
-        ],
-        "last_change_time": "2022-03-02T16:44:56Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "CSS animation causing 60Hz restyles despite the current and next animation steps being identical"
-      },
-      {
-        "component": "Layout",
-        "creation_time": "2022-05-07T10:27:28Z",
-        "id": 1768308,
-        "keywords": [
-          "nightly-community",
-          "perf:responsiveness",
-          "regression"
-        ],
-        "last_change_time": "2023-11-20T22:31:47Z",
-        "op_sys": "Windows 10",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Jank zooming/panning Google Maps due to not running refresh driver often enough"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2022-07-09T18:48:52Z",
-        "id": 1778853,
-        "keywords": [
-          "perf:resource-use",
-          "perf:responsiveness",
-          "top50"
-        ],
-        "last_change_time": "2026-06-10T13:40:00Z",
-        "op_sys": "Windows 10",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Excessive memory usage on Twitch and Youtube"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2023-06-16T13:13:12Z",
-        "id": 1838865,
-        "keywords": [
-          "perf:resource-use",
-          "reproducible"
-        ],
-        "last_change_time": "2025-05-14T18:41:15Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Viewing large PDF causes persistent high CPU and makes Firefox UI unresponsive"
-      },
-      {
-        "component": "General",
-        "creation_time": "2024-03-08T16:40:04Z",
-        "id": 1884394,
-        "keywords": [
-          "perf:pageload"
-        ],
-        "last_change_time": "2025-10-06T18:32:45Z",
-        "op_sys": "Android",
-        "priority": "--",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Frequent inability to use 'back'"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2025-01-31T08:41:40Z",
-        "id": 1945048,
-        "keywords": [],
-        "last_change_time": "2025-05-27T18:27:16Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "severe browser lags and high CPU and RAM usage on vk.com"
-      },
-      {
-        "component": "Networking",
-        "creation_time": "2016-11-28T18:57:11Z",
-        "id": 1320745,
-        "keywords": [
-          "perf"
-        ],
-        "last_change_time": "2024-11-27T10:42:35Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Download speeds limited on gigabit internet connection"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2018-10-24T04:43:19Z",
-        "id": 1501546,
-        "keywords": [
-          "perf:resource-use",
-          "top50"
-        ],
-        "last_change_time": "2026-12-08T21:42:17Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "normal",
-        "status": "UNCONFIRMED",
-        "summary": "memory leak from Gmail tabs"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2019-01-12T11:08:04Z",
-        "id": 1519622,
-        "keywords": [],
-        "last_change_time": "2024-11-28T10:23:36Z",
-        "op_sys": "macOS",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Bad performance on https://musicmap.info when zooming with webrender enabled (svg/blob)"
-      },
-      {
-        "component": "Session Restore",
-        "creation_time": "2019-11-05T02:17:38Z",
-        "id": 1593876,
-        "keywords": [
-          "hang",
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2022-10-11T23:32:50Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "hanging + keyboard malfunction"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2020-03-13T23:15:04Z",
-        "id": 1622455,
-        "keywords": [
-          "hang",
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2025-03-21T01:03:40Z",
-        "op_sys": "Unspecified",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox tab freezes when a huge log is displayed on Github Actions"
-      },
-      {
-        "component": "Graphics: CanvasWebGL",
-        "creation_time": "2020-09-02T16:22:49Z",
-        "id": 1662811,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2026-11-10T21:03:57Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Inconsistent & fluctuating FPS on webgl based sites"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2020-11-20T03:36:45Z",
-        "id": 1678512,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2025-04-24T20:34:07Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox slowing down to a crawl when using Whatsapp Web for several days"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2021-02-22T11:25:53Z",
-        "id": 1694126,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2025-03-21T01:04:32Z",
-        "op_sys": "Windows 10",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Drafting longer e-mails in outlook.office.com frequently freezes / slowdowns, due to spell check / ProofingPlugin.js?"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2021-06-17T14:00:43Z",
-        "id": 1717016,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2026-08-04T15:14:19Z",
-        "op_sys": "Unspecified",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "High CPU usage on youtube"
-      },
-      {
-        "component": "Networking: HTTP",
-        "creation_time": "2021-11-02T16:37:39Z",
-        "id": 1738939,
-        "keywords": [
-          "parity-chrome",
-          "perf"
-        ],
-        "last_change_time": "2025-11-18T17:10:35Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox 94 Download Speed Less Than Half Of Google Chrome"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2021-12-08T21:14:00Z",
-        "id": 1745050,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2023-03-30T22:28:37Z",
-        "op_sys": "Unspecified",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "https://acko.net/files/slacko/ is very slow when scrolling, much jank"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2022-01-14T04:25:05Z",
-        "id": 1750144,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2025-05-23T13:32:14Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Insane memory usage & incorrect reporting on Emscripten website"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2023-04-30T02:13:08Z",
-        "id": 1830648,
-        "keywords": [
-          "perf:resource-use",
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2025-04-24T22:14:24Z",
-        "op_sys": "Linux",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "High memory and CPU usage with many tabs and no tab unloading"
-      },
-      {
-        "component": "Audio/Video",
-        "creation_time": "2023-06-13T12:38:04Z",
-        "id": 1838205,
-        "keywords": [
-          "perf:resource-use",
-          "top50"
-        ],
-        "last_change_time": "2025-10-22T10:46:27Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox Performance issue"
-      },
-      {
-        "component": "Storage: Cache API",
-        "creation_time": "2023-06-27T21:55:16Z",
-        "id": 1840725,
-        "keywords": [],
-        "last_change_time": "2024-11-25T20:29:54Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Ensure Cache API profiler markers allow investigation of problems like: DomCache(?) slowing Youtube loading/browsing"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2023-07-04T14:45:31Z",
-        "id": 1841643,
-        "keywords": [
-          "perf:animation",
-          "perf:responsiveness",
-          "top50"
-        ],
-        "last_change_time": "2026-08-26T17:40:40Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "'tup' cookie causes laggy/janky Google Maps performance when dragging"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2023-08-08T21:57:22Z",
-        "id": 1847838,
-        "keywords": [
-          "perf:resource-use",
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2025-04-24T22:01:14Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "memory"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2024-10-03T13:51:14Z",
-        "id": 1922534,
-        "keywords": [],
-        "last_change_time": "2026-07-23T22:37:23Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox takes 100% of one CPU core for each facebook tab opened"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2025-01-18T22:30:52Z",
-        "id": 1942478,
-        "keywords": [],
-        "last_change_time": "2026-11-10T10:03:25Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Slow opening of onlyoffice document in nextcloud"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2025-04-07T23:01:27Z",
-        "id": 1958996,
-        "keywords": [],
-        "last_change_time": "2025-05-12T13:14:19Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "4s of freeze/jank on youtube.com front page after hovering items"
-      },
-      {
-        "component": "Graphics: CanvasWebGL",
-        "creation_time": "2025-05-11T20:43:26Z",
-        "id": 1965718,
-        "keywords": [],
-        "last_change_time": "2026-01-07T19:55:56Z",
-        "op_sys": "Windows 11",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Google Maps framedrops when I'm panning the map"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2025-07-04T10:29:57Z",
-        "id": 1975701,
-        "keywords": [],
-        "last_change_time": "2026-01-05T12:18:08Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "20GB of heap-unclassified in the main process"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2025-10-16T19:01:04Z",
-        "id": 1994817,
-        "keywords": [],
-        "last_change_time": "2026-07-15T18:37:44Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox CPU usage spikes to 100%+ on some sites, particularly when opening new tabs"
-      },
-      {
-        "component": "Audio/Video",
-        "creation_time": "2025-10-26T22:16:51Z",
-        "id": 1996484,
-        "keywords": [],
-        "last_change_time": "2026-03-11T13:58:31Z",
-        "op_sys": "Android",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "performance issues on www.rmcbfmplay.com"
-      },
-      {
         "component": "Profile Backup",
         "creation_time": "2026-05-26T19:02:31Z",
         "id": 2042514,
@@ -4391,67 +4317,23 @@
         "severity": "S2",
         "status": "UNCONFIRMED",
         "summary": "Firefox 151 hangs regularly on Windows 11 x64"
+      },
+      {
+        "component": "CSS Transitions and Animations",
+        "creation_time": "2026-09-01T13:28:30Z",
+        "id": 2068096,
+        "keywords": [],
+        "last_change_time": "2026-09-29T18:04:57Z",
+        "op_sys": "Windows",
+        "priority": "--",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "www.askpython.com - The page starts stuttering when scrolling past the \"What is a variable?\" section"
       }
     ]
   },
   "low": {
     "bugs": [
-      {
-        "component": "Graphics",
-        "creation_time": "2017-02-22T23:15:05Z",
-        "id": 1341913,
-        "keywords": [
-          "perf"
-        ],
-        "last_change_time": "2025-04-24T15:29:17Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "Stop looking up GLContext symbols for every new window"
-      },
-      {
-        "component": "Performance: Navigation",
-        "creation_time": "2019-01-23T21:52:44Z",
-        "id": 1522282,
-        "keywords": [
-          "perf:pageload"
-        ],
-        "last_change_time": "2025-03-21T02:42:31Z",
-        "op_sys": "Android",
-        "priority": "P1",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "Delayed image loading on low end ARM devices"
-      },
-      {
-        "component": "Graphics",
-        "creation_time": "2020-04-21T20:52:29Z",
-        "id": 1631949,
-        "keywords": [
-          "perf:startup"
-        ],
-        "last_change_time": "2022-10-12T00:08:45Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "Investigate merging shader cache files"
-      },
-      {
-        "component": "Graphics: Text",
-        "creation_time": "2026-01-05T20:54:42Z",
-        "id": 2008619,
-        "keywords": [
-          "meta"
-        ],
-        "last_change_time": "2026-07-21T18:25:48Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S2",
-        "status": "ASSIGNED",
-        "summary": "[meta] Text shaping word cache affects performance on several SP3 tests (particularly TipTap)"
-      },
       {
         "component": "Bookmarks & History",
         "creation_time": "2009-04-01T20:00:41Z",
@@ -4647,6 +4529,20 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Use IOUtils for gLastOpenDirectory"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2013-02-27T06:06:20Z",
+        "id": 845677,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2024-07-18T15:42:44Z",
+        "op_sys": "Linux",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "high number of events /s reported by powertop when idle"
       },
       {
         "component": "Networking: File",
@@ -4866,6 +4762,20 @@
         "summary": "Low performance of texImage2D with canvas2d and WebGL"
       },
       {
+        "component": "Layout",
+        "creation_time": "2016-03-03T20:31:22Z",
+        "id": 1253394,
+        "keywords": [
+          "perf"
+        ],
+        "last_change_time": "2022-10-11T18:04:53Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "jquery performance increases if the page is displayed in a iframe"
+      },
+      {
         "component": "Graphics: WebRender",
         "creation_time": "2016-03-18T17:34:07Z",
         "id": 1257910,
@@ -4893,6 +4803,18 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Running jasmine is slower than Safari and Chrome"
+      },
+      {
+        "component": "JavaScript Engine",
+        "creation_time": "2016-04-20T17:12:27Z",
+        "id": 1266140,
+        "keywords": [],
+        "last_change_time": "2023-04-11T19:49:42Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Object.keys 50% slower than for...in"
       },
       {
         "component": "JavaScript: GC",
@@ -4938,6 +4860,21 @@
         "summary": "If you set a high Polling Rate USB port of the mouse (1000 Hz), there will be noticeable performance issues while moving tabs"
       },
       {
+        "component": "JavaScript: GC",
+        "creation_time": "2016-10-05T23:40:26Z",
+        "id": 1308039,
+        "keywords": [
+          "perf:responsiveness",
+          "triage-deferred"
+        ],
+        "last_change_time": "2023-08-05T00:12:47Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Yield to painting during GC"
+      },
+      {
         "component": "Layout",
         "creation_time": "2016-10-08T00:18:22Z",
         "id": 1308660,
@@ -4968,6 +4905,21 @@
         "severity": "--",
         "status": "NEW",
         "summary": "[meta] Speed and performance of importing bookmarks from JSON or HTML files is awful"
+      },
+      {
+        "component": "JavaScript Engine: JIT",
+        "creation_time": "2017-01-10T08:53:07Z",
+        "id": 1329923,
+        "keywords": [
+          "perf",
+          "stale-bug"
+        ],
+        "last_change_time": "2025-01-29T16:47:01Z",
+        "op_sys": "All",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Emit profiler markers for discarding Ion code"
       },
       {
         "component": "Layout",
@@ -5025,6 +4977,34 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Slow performance at drawing rectangles on Google Slides"
+      },
+      {
+        "component": "JavaScript Engine",
+        "creation_time": "2017-02-22T22:49:06Z",
+        "id": 1341900,
+        "keywords": [
+          "perf"
+        ],
+        "last_change_time": "2022-10-11T19:02:27Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "WriteStructuredClone can be slow on Google Drive"
+      },
+      {
+        "component": "Graphics",
+        "creation_time": "2017-02-22T23:15:05Z",
+        "id": 1341913,
+        "keywords": [
+          "perf"
+        ],
+        "last_change_time": "2025-04-24T15:29:17Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "ASSIGNED",
+        "summary": "Stop looking up GLContext symbols for every new window"
       },
       {
         "component": "Networking: HTTP",
@@ -5509,6 +5489,33 @@
         "summary": "0.92ms uninterruptible reflow at _animateTabMove@chrome://browser/content/tabbrowser.xml:6165:26"
       },
       {
+        "component": "Add-ons Manager",
+        "creation_time": "2017-04-22T23:30:21Z",
+        "id": 1358829,
+        "keywords": [],
+        "last_change_time": "2022-10-11T19:13:44Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "0.99ms uninterruptible reflow at loadViewInternal@chrome://mozapps/content/extensions/extensions.js:932:5"
+      },
+      {
+        "component": "Graphics",
+        "creation_time": "2017-04-23T21:46:03Z",
+        "id": 1358927,
+        "keywords": [
+          "perf",
+          "perf:startup"
+        ],
+        "last_change_time": "2024-04-16T17:03:09Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Initializing gfxPlatform to get telemetry data is quite slow"
+      },
+      {
         "component": "PopupNotifications and Notification Bars",
         "creation_time": "2017-04-24T23:00:04Z",
         "id": 1359259,
@@ -5775,6 +5782,20 @@
         "summary": "Amazon access book result navigation profile"
       },
       {
+        "component": "JavaScript Engine",
+        "creation_time": "2017-06-09T14:01:35Z",
+        "id": 1371659,
+        "keywords": [
+          "perf"
+        ],
+        "last_change_time": "2022-10-11T19:22:21Z",
+        "op_sys": "Windows 10",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Google Search profile"
+      },
+      {
         "component": "JavaScript: GC",
         "creation_time": "2017-06-09T14:05:55Z",
         "id": 1371661,
@@ -5959,6 +5980,20 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Performance analysis on gmail_ail_compose_new_mail_via_keyboard"
+      },
+      {
+        "component": "JavaScript Engine",
+        "creation_time": "2017-07-17T05:59:34Z",
+        "id": 1381387,
+        "keywords": [
+          "perf"
+        ],
+        "last_change_time": "2022-10-11T19:29:34Z",
+        "op_sys": "Windows 10",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Performance analysis on gmail_ail_reply_mail"
       },
       {
         "component": "CSS Parsing and Computation",
@@ -6264,6 +6299,20 @@
         "summary": "new Promise(resolve => {}) is a performance footgun"
       },
       {
+        "component": "Layout",
+        "creation_time": "2017-11-02T05:56:45Z",
+        "id": 1413810,
+        "keywords": [
+          "perf"
+        ],
+        "last_change_time": "2022-10-11T19:54:16Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Performance is poor on Ebay.ca Watch List"
+      },
+      {
         "component": "XPCOM",
         "creation_time": "2017-11-06T20:13:20Z",
         "id": 1414938,
@@ -6321,6 +6370,20 @@
         "summary": "[meta] Firefox's disk write behaviour is worse than other browsers' in some situations"
       },
       {
+        "component": "PDF Viewer",
+        "creation_time": "2017-11-21T18:29:09Z",
+        "id": 1419502,
+        "keywords": [
+          "perf"
+        ],
+        "last_change_time": "2025-04-16T07:40:27Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Specific PDF  page takes 10s to render (200% cpu)"
+      },
+      {
         "component": "CSS Parsing and Computation",
         "creation_time": "2017-11-24T09:21:58Z",
         "id": 1420369,
@@ -6346,6 +6409,21 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Optimize the Function constructor"
+      },
+      {
+        "component": "General",
+        "creation_time": "2017-11-26T11:01:38Z",
+        "id": 1420699,
+        "keywords": [
+          "perf:resource-use",
+          "power"
+        ],
+        "last_change_time": "2022-11-02T13:09:25Z",
+        "op_sys": "macOS",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox uses a lot of CPU on MacOS"
       },
       {
         "component": "Toolbars and Customization",
@@ -6431,6 +6509,20 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Jupyter Lab very slow in Firefox, with rapid long flex reflows (triggered from JS .offsetTop calls)"
+      },
+      {
+        "component": "Graphics",
+        "creation_time": "2017-12-15T01:56:41Z",
+        "id": 1425389,
+        "keywords": [
+          "perf"
+        ],
+        "last_change_time": "2022-10-11T21:06:19Z",
+        "op_sys": "Windows 10",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Low javascript performance on Firefox Quantum"
       },
       {
         "component": "Layout",
@@ -7241,6 +7333,21 @@
         "summary": "Large local files with many pictures load extremely slow"
       },
       {
+        "component": "Graphics",
+        "creation_time": "2018-10-30T23:19:36Z",
+        "id": 1503425,
+        "keywords": [
+          "perf:responsiveness",
+          "regression"
+        ],
+        "last_change_time": "2022-10-11T22:09:30Z",
+        "op_sys": "Windows 10",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "User reports lag such as when opening several new tabs"
+      },
+      {
         "component": "Performance: Responsiveness",
         "creation_time": "2018-11-01T11:06:02Z",
         "id": 1503830,
@@ -7454,6 +7561,20 @@
         "summary": "Try launching privileged content process asynchronously as soon as possible after main process start"
       },
       {
+        "component": "Performance: Navigation",
+        "creation_time": "2019-01-23T21:52:44Z",
+        "id": 1522282,
+        "keywords": [
+          "perf:pageload"
+        ],
+        "last_change_time": "2025-03-21T02:42:31Z",
+        "op_sys": "Android",
+        "priority": "P1",
+        "severity": "S3",
+        "status": "ASSIGNED",
+        "summary": "Delayed image loading on low end ARM devices"
+      },
+      {
         "component": "Performance: Responsiveness",
         "creation_time": "2019-01-23T22:50:33Z",
         "id": 1522311,
@@ -7466,6 +7587,21 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "On Android, scrolling m.imgur.com displays blank frames for long periods of time and shows images with a delay"
+      },
+      {
+        "component": "Performance: Responsiveness",
+        "creation_time": "2019-01-24T19:01:08Z",
+        "id": 1522612,
+        "keywords": [
+          "perf",
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2025-03-21T01:05:05Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "9gag gets progressively slower to render as user scrolls down page (infinite scroll)"
       },
       {
         "component": "DOM: Content Processes",
@@ -7716,6 +7852,20 @@
         "summary": "Schedule nursery GC and slices around requestAnimationFrame"
       },
       {
+        "component": "Graphics",
+        "creation_time": "2019-03-29T04:39:42Z",
+        "id": 1540026,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2022-10-11T22:40:11Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "RTX On/Off comparison on nvidia.com runs at a drastically lower FPS in Firefox than in Chrome"
+      },
+      {
         "component": "DOM: Core & HTML",
         "creation_time": "2019-04-01T18:41:02Z",
         "id": 1540812,
@@ -7852,6 +8002,20 @@
         "summary": "Investigate optimizing IO for script cache file access"
       },
       {
+        "component": "Performance: General",
+        "creation_time": "2019-04-12T19:19:44Z",
+        "id": 1544091,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2024-09-16T21:16:40Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "my cpu is 10-15 degrees hotter on firefox (55...60C) than on google chrome (45..50C)"
+      },
+      {
         "component": "Graphics: WebRender",
         "creation_time": "2019-04-18T20:38:24Z",
         "id": 1545578,
@@ -7908,6 +8072,32 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Enable JavaScript Startup Bytecode Cache for DevTools code"
+      },
+      {
+        "component": "Performance: Responsiveness",
+        "creation_time": "2019-06-04T18:10:31Z",
+        "id": 1556815,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2025-03-21T01:03:07Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "High CPU usage when browsing LinkedIn on Linux"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2019-06-10T12:35:43Z",
+        "id": 1558170,
+        "keywords": [],
+        "last_change_time": "2023-10-05T13:53:23Z",
+        "op_sys": "Unspecified",
+        "priority": "P5",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox freezes for 10 to 15 seconds every so often while working with Android Studio"
       },
       {
         "component": "CSS Parsing and Computation",
@@ -8482,6 +8672,20 @@
         "summary": "Sync layout flush at the end of page load due to poor interaction between reader mode and add-ons"
       },
       {
+        "component": "DOM: Device Interfaces",
+        "creation_time": "2019-12-15T22:12:58Z",
+        "id": 1604077,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2022-10-11T23:45:06Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox Hangs Repeatedly Loading Some Sites"
+      },
+      {
         "component": "Session Restore",
         "creation_time": "2019-12-20T21:52:09Z",
         "id": 1605486,
@@ -8713,6 +8917,20 @@
         "summary": "Firefox Nightly hangs when displaying a Grafana"
       },
       {
+        "component": "Widget: Gtk",
+        "creation_time": "2020-04-08T07:02:56Z",
+        "id": 1628220,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2023-05-16T18:03:55Z",
+        "op_sys": "Linux",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Middle button actions slow when primary selection belongs to a remote process"
+      },
+      {
         "component": "Privacy: Anti-Tracking",
         "creation_time": "2020-04-17T12:24:08Z",
         "id": 1630939,
@@ -8741,6 +8959,20 @@
         "summary": "UrlClassifierSkipListService started during startup for uninteresting http requests"
       },
       {
+        "component": "Graphics",
+        "creation_time": "2020-04-21T20:52:29Z",
+        "id": 1631949,
+        "keywords": [
+          "perf:startup"
+        ],
+        "last_change_time": "2022-10-12T00:08:45Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "ASSIGNED",
+        "summary": "Investigate merging shader cache files"
+      },
+      {
         "component": "Startup and Profile System",
         "creation_time": "2020-05-05T23:44:09Z",
         "id": 1635620,
@@ -8753,6 +8985,20 @@
         "severity": "--",
         "status": "NEW",
         "summary": "Determine what DLLs should be prefetched from dependentlibs.list"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2020-05-13T13:55:53Z",
+        "id": 1637606,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2025-05-23T13:44:29Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "HTML Based Speed Tests Produce Slower Results or Fail"
       },
       {
         "component": "Graphics: CanvasWebGL",
@@ -8901,6 +9147,20 @@
         "summary": "Firefox taking up CPU (fans going crazy) on realsimple.com"
       },
       {
+        "component": "Performance: General",
+        "creation_time": "2020-07-23T07:37:07Z",
+        "id": 1654738,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2023-01-31T01:56:31Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "High Memory Usage, differs from Task Manager, GC, CC, Minimize Memory"
+      },
+      {
         "component": "about:logins",
         "creation_time": "2020-08-12T16:40:23Z",
         "id": 1658766,
@@ -8944,6 +9204,20 @@
         "summary": "Geektyrant takes 4x as long as Chrome to load"
       },
       {
+        "component": "Performance: Responsiveness",
+        "creation_time": "2020-08-20T08:08:34Z",
+        "id": 1660184,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2025-04-24T20:26:08Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "FireFox 78 x64 and newer on Windows after a while becomes slow"
+      },
+      {
         "component": "DOM: Core & HTML",
         "creation_time": "2020-08-29T22:16:34Z",
         "id": 1661941,
@@ -8959,32 +9233,18 @@
         "summary": "WebBrowserPersistSerialize actor does mainthread IO"
       },
       {
-        "component": "Performance: Navigation",
-        "creation_time": "2020-09-24T22:25:35Z",
-        "id": 1667248,
+        "component": "JavaScript Engine",
+        "creation_time": "2020-09-06T21:27:19Z",
+        "id": 1663360,
         "keywords": [
-          "perf:pageload"
+          "perf:responsiveness"
         ],
-        "last_change_time": "2025-03-21T02:42:47Z",
+        "last_change_time": "2022-03-02T16:40:20Z",
         "op_sys": "Unspecified",
         "priority": "P3",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "Fenix loads cloudflare.com 5 seconds slower than Chrome"
-      },
-      {
-        "component": "Performance: Navigation",
-        "creation_time": "2020-09-24T22:28:02Z",
-        "id": 1667250,
-        "keywords": [
-          "perf:pageload"
-        ],
-        "last_change_time": "2025-03-21T02:41:39Z",
-        "op_sys": "Unspecified",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "Fenix loads adobe.com 4 seconds slower than Chrome"
+        "severity": "S4",
+        "status": "UNCONFIRMED",
+        "summary": "Choppy Animation of Pie and Line chart during page load"
       },
       {
         "component": "Performance: General",
@@ -9059,6 +9319,18 @@
         "summary": "http requests to localhost ports where nothing is listening take longer to fail than in blink"
       },
       {
+        "component": "Graphics: Text",
+        "creation_time": "2020-11-19T10:26:47Z",
+        "id": 1678257,
+        "keywords": [],
+        "last_change_time": "2022-08-31T11:49:30Z",
+        "op_sys": "Unspecified",
+        "priority": "P5",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox leaked RAM consumption on MacOS"
+      },
+      {
         "component": "Performance: Responsiveness",
         "creation_time": "2020-11-25T19:37:06Z",
         "id": 1679309,
@@ -9086,6 +9358,18 @@
         "severity": "--",
         "status": "NEW",
         "summary": "Add improved telemetry for paint responsiveness"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2020-11-30T13:17:08Z",
+        "id": 1679772,
+        "keywords": [],
+        "last_change_time": "2022-08-31T11:50:56Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Two (and more) Firefox instances running at the same time have a bad impact for other applications on systems with 8GB of RAM"
       },
       {
         "component": "Security: Process Sandboxing",
@@ -9247,6 +9531,20 @@
         "summary": "Too many tabs of one site can cause Firefox to lag"
       },
       {
+        "component": "Performance: Responsiveness",
+        "creation_time": "2021-01-11T18:45:20Z",
+        "id": 1686094,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2025-03-21T01:03:23Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "freezing on Facebook website with other tabs in the background"
+      },
+      {
         "component": "General",
         "creation_time": "2021-01-18T20:44:14Z",
         "id": 1687376,
@@ -9350,6 +9648,20 @@
         "summary": "JS/DOM/Layout Jank from telemetry.mozilla.org dashboard"
       },
       {
+        "component": "Performance: Memory",
+        "creation_time": "2021-02-27T16:46:04Z",
+        "id": 1695439,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2025-05-23T13:32:21Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "FireFox using too much RAM"
+      },
+      {
         "component": "Performance: General",
         "creation_time": "2021-03-14T09:11:18Z",
         "id": 1698338,
@@ -9408,6 +9720,20 @@
         "summary": "Switch from select() to poll for MacOS to reduce CPU usage"
       },
       {
+        "component": "Performance: Responsiveness",
+        "creation_time": "2021-05-13T13:39:18Z",
+        "id": 1711037,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2025-03-21T01:05:00Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Twitter in a container freezes computer and drags Firefox to a halt"
+      },
+      {
         "component": "Layout: Text and Fonts",
         "creation_time": "2021-05-27T14:21:23Z",
         "id": 1713129,
@@ -9420,6 +9746,34 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "When restarting after an upgrade Firefox hangs..."
+      },
+      {
+        "component": "Performance: Memory",
+        "creation_time": "2021-07-18T03:09:26Z",
+        "id": 1721034,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2025-10-14T12:36:51Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox Uses Over 12 GB of RAM When Accessing https://www.pch.com/sweepstakes/all-pch-sweeps"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2021-07-18T14:36:09Z",
+        "id": 1721070,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2025-05-23T13:44:33Z",
+        "op_sys": "Windows 10",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox using 12%-30% cpu for no apparent reason (FF 91.0b3)"
       },
       {
         "component": "Graphics",
@@ -9552,6 +9906,20 @@
         "summary": "WebGL shader compilation janks scrolling on this page"
       },
       {
+        "component": "JavaScript Engine",
+        "creation_time": "2021-09-22T12:23:30Z",
+        "id": 1732049,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2024-02-19T10:26:10Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S4",
+        "status": "REOPENED",
+        "summary": "Slow animation when using Mapbox GL"
+      },
+      {
         "component": "Graphics: WebRender",
         "creation_time": "2021-09-22T16:56:32Z",
         "id": 1732144,
@@ -9592,6 +9960,18 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Lichess chess playthrough is a bit slower in Firefox as compared to Chrome"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2021-11-29T08:14:36Z",
+        "id": 1743351,
+        "keywords": [],
+        "last_change_time": "2026-04-19T16:53:00Z",
+        "op_sys": "Linux",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Memory spike when closing 200-300 tabs at once"
       },
       {
         "component": "Graphics",
@@ -9663,6 +10043,21 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Script cache is not used on next process if a page load did not occur in the previous process"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2022-02-06T22:03:48Z",
+        "id": 1753901,
+        "keywords": [
+          "perf",
+          "perf:resource-use"
+        ],
+        "last_change_time": "2022-08-31T12:52:27Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "https://rationalwiki.org/wiki/Logical_fallacy using lots of CPU"
       },
       {
         "component": "Graphics: CanvasWebGL",
@@ -9737,6 +10132,21 @@
         "summary": "SnowWhiteKiller::~SnowWhiteKiller() is very visible in hang reports"
       },
       {
+        "component": "General",
+        "creation_time": "2022-03-25T20:11:57Z",
+        "id": 1761554,
+        "keywords": [
+          "perf:resource-use",
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2022-05-20T19:15:44Z",
+        "op_sys": "Unspecified",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "`ResourceCommand`'s `_cache` can grow indefinitely"
+      },
+      {
         "component": "PDF Viewer",
         "creation_time": "2022-03-28T09:34:21Z",
         "id": 1761734,
@@ -9766,6 +10176,35 @@
         "summary": "FF91 and newer produce *huge* CPU-Load in certain situations"
       },
       {
+        "component": "Graphics: WebRender",
+        "creation_time": "2022-04-21T23:50:49Z",
+        "id": 1765897,
+        "keywords": [
+          "perf:animation",
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2024-03-22T20:20:21Z",
+        "op_sys": "Linux",
+        "priority": "--",
+        "severity": "S4",
+        "status": "UNCONFIRMED",
+        "summary": "Performance on https://dragonflight.blizzard.com is not very good"
+      },
+      {
+        "component": "Widget: Gtk",
+        "creation_time": "2022-04-22T07:19:42Z",
+        "id": 1765945,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2026-10-17T00:39:55Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox freezes saving files to folder containing lots of images with GTK_USE_PORTAL=1 set (Linux, KDE Plasma 5)"
+      },
+      {
         "component": "Web Painting",
         "creation_time": "2022-04-30T04:10:02Z",
         "id": 1767129,
@@ -9778,6 +10217,20 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Jank when scrolling https://www.floatplane.com/channel/linustechtips/home"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2022-05-06T02:06:48Z",
+        "id": 1768112,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2025-03-11T07:17:42Z",
+        "op_sys": "Linux",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "firefox takes 80% CPU time due to invisible \"100 Thank-Yous\""
       },
       {
         "component": "Graphics: Canvas2D",
@@ -9925,6 +10378,20 @@
         "summary": "Viewing source of discourse.mozilla.org hangs indefinitely"
       },
       {
+        "component": "Audio/Video",
+        "creation_time": "2022-07-22T07:59:41Z",
+        "id": 1780732,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2025-03-20T15:52:47Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Memory leak"
+      },
+      {
         "component": "Graphics: ImageLib",
         "creation_time": "2022-08-24T17:23:13Z",
         "id": 1786918,
@@ -9941,6 +10408,48 @@
         "summary": "too much sync decoding of images on https://martyr.shop/products/sealed-bags"
       },
       {
+        "component": "Performance: General",
+        "creation_time": "2022-09-01T00:29:13Z",
+        "id": 1788552,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2024-06-28T12:12:39Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "memory"
+      },
+      {
+        "component": "General",
+        "creation_time": "2022-09-08T14:43:03Z",
+        "id": 1789850,
+        "keywords": [
+          "perf:startup"
+        ],
+        "last_change_time": "2026-11-01T12:15:52Z",
+        "op_sys": "All",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Reduce first-startup.timeout from 30 seconds to something reasonable"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2022-09-11T15:24:54Z",
+        "id": 1790262,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2024-04-03T01:49:26Z",
+        "op_sys": "macOS",
+        "priority": "--",
+        "severity": "S4",
+        "status": "UNCONFIRMED",
+        "summary": "high energy usage on mac m1"
+      },
+      {
         "component": "Toolbars and Customization",
         "creation_time": "2022-09-26T15:12:15Z",
         "id": 1792449,
@@ -9954,6 +10463,20 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "When opening a window, the address bar changes size and moves from right to left, when (Extension) Overflow Button is visible on the Toolbar"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2022-10-06T18:18:54Z",
+        "id": 1794014,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2024-06-28T12:12:31Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "using a lot of ram"
       },
       {
         "component": "XPCOM",
@@ -10222,6 +10745,33 @@
         "summary": "Editing a custom search engine has slow response on Save"
       },
       {
+        "component": "Graphics: WebRender",
+        "creation_time": "2023-01-11T09:42:20Z",
+        "id": 1809608,
+        "keywords": [
+          "perf:pageload",
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2023-08-05T00:20:33Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "specific page leads to 100% cpu with webrender software"
+      },
+      {
+        "component": "JavaScript Engine",
+        "creation_time": "2023-01-11T16:53:34Z",
+        "id": 1809674,
+        "keywords": [],
+        "last_change_time": "2023-12-08T01:59:42Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S4",
+        "status": "UNCONFIRMED",
+        "summary": "myemulator.online too slow (WASM, RTQueryCounter, and fingerprint-resist)"
+      },
+      {
         "component": "General",
         "creation_time": "2023-01-15T17:00:52Z",
         "id": 1810370,
@@ -10235,6 +10785,32 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Focus gives a \"running in the background\" notification in Task Switcher and uses lots of CPU in background"
+      },
+      {
+        "component": "Shell Integration",
+        "creation_time": "2023-01-17T13:37:41Z",
+        "id": 1810733,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2023-07-12T07:24:17Z",
+        "op_sys": "Linux",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox hangs on Linux when connecting to dbus"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2023-01-24T11:34:09Z",
+        "id": 1812018,
+        "keywords": [],
+        "last_change_time": "2026-08-22T15:58:56Z",
+        "op_sys": "Windows 10",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "This reddit page with multiple playing videos causes slow compositing (worse than in Chrome)"
       },
       {
         "component": "Performance",
@@ -10328,6 +10904,18 @@
         "summary": "Enhancement with Huawei and some hardware."
       },
       {
+        "component": "Performance: Memory",
+        "creation_time": "2023-03-04T00:27:34Z",
+        "id": 1820299,
+        "keywords": [],
+        "last_change_time": "2026-05-14T03:03:35Z",
+        "op_sys": "Windows 10",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Sometimes memory usage explodes"
+      },
+      {
         "component": "Performance: General",
         "creation_time": "2023-03-07T18:19:18Z",
         "id": 1820840,
@@ -10354,6 +10942,22 @@
         "severity": "N/A",
         "status": "NEW",
         "summary": "Cancel remaining timers when http connections are all resolved"
+      },
+      {
+        "component": "General",
+        "creation_time": "2023-03-21T16:04:41Z",
+        "id": 1823729,
+        "keywords": [
+          "perf:resource-use",
+          "perf:responsiveness",
+          "top50"
+        ],
+        "last_change_time": "2025-01-04T07:34:21Z",
+        "op_sys": "Unspecified",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "parent process can consume many GB of memory if google document active"
       },
       {
         "component": "Performance: Memory",
@@ -10417,6 +11021,20 @@
       },
       {
         "component": "Performance: Memory",
+        "creation_time": "2023-04-08T18:23:53Z",
+        "id": 1827094,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2025-05-23T13:32:17Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Excessive memory usage... since 112.0 Beta and 113.a1 Nightly"
+      },
+      {
+        "component": "Performance: Memory",
         "creation_time": "2023-05-05T03:49:37Z",
         "id": 1831458,
         "keywords": [
@@ -10443,6 +11061,20 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Canvas drawing outside requestAnimationFrame callbacks leads to overproduction (needs more backpressure) - paints become slower and slower"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2023-05-08T18:00:07Z",
+        "id": 1831928,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2024-07-23T03:17:00Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox is using a large amount of memory for tasks (750MB of gpu-committed)"
       },
       {
         "component": "Graphics: Canvas2D",
@@ -10522,6 +11154,20 @@
         "summary": "Address bar is slow on Android (compared to Chrome)"
       },
       {
+        "component": "Graphics: CanvasWebGL",
+        "creation_time": "2023-06-01T06:11:17Z",
+        "id": 1836199,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2023-08-10T14:22:01Z",
+        "op_sys": "Linux",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Nvidia+Intel dual GPU: PDF rendering freezes the system frequently for several seconds."
+      },
+      {
         "component": "New Tab Page",
         "creation_time": "2023-06-01T15:17:18Z",
         "id": 1836300,
@@ -10582,6 +11228,20 @@
         "summary": "CPU usage in StructuredCloneHolder.deserialize starting version 115 far higher than in 114 with Dashlane extension"
       },
       {
+        "component": "JavaScript: GC",
+        "creation_time": "2023-06-17T20:08:01Z",
+        "id": 1839036,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2024-09-12T14:54:36Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "High CPU use when browser is idle"
+      },
+      {
         "component": "DOM: File",
         "creation_time": "2023-06-20T08:58:55Z",
         "id": 1839322,
@@ -10596,6 +11256,21 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "TransmitPermissionsAndCookiesAndBlobURLsForPrincipalInfo blocks the main thread"
+      },
+      {
+        "component": "Performance: Navigation",
+        "creation_time": "2023-06-24T21:08:25Z",
+        "id": 1840252,
+        "keywords": [
+          "perf:pageload",
+          "top50"
+        ],
+        "last_change_time": "2026-12-09T19:24:26Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "YouTube takes 7 s to show cookie banner"
       },
       {
         "component": "File Handling",
@@ -10626,6 +11301,21 @@
         "summary": "Three seconds of CPU work during startup in mozilla::safebrowsing::ProtocolParserProtobuf::ProcessEncodedAddition and mozilla::safebrowsing::Classifier::UpdateTableV4"
       },
       {
+        "component": "Graphics: ImageLib",
+        "creation_time": "2023-07-08T16:57:29Z",
+        "id": 1842382,
+        "keywords": [
+          "perf:pageload",
+          "reproducible"
+        ],
+        "last_change_time": "2023-10-20T20:36:06Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Memory leak when SVG sprites are loaded (3300 SVGs)"
+      },
+      {
         "component": "Performance: Memory",
         "creation_time": "2023-07-17T03:51:04Z",
         "id": 1843821,
@@ -10638,6 +11328,21 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Huge memory and CPU usage on https://jp.mercari.com/"
+      },
+      {
+        "component": "JavaScript Engine",
+        "creation_time": "2023-07-29T05:28:41Z",
+        "id": 1846115,
+        "keywords": [
+          "perf:animation",
+          "reproducible"
+        ],
+        "last_change_time": "2024-12-03T18:28:56Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Obfuscated JS with huge amounts of function creation performs poorly."
       },
       {
         "component": "Performance: General",
@@ -10654,6 +11359,59 @@
         "summary": "Animated clouds on http://www.wdrmaus.de use around 60% CPU and GPU load"
       },
       {
+        "component": "Data Sanitization",
+        "creation_time": "2023-08-14T07:08:31Z",
+        "id": 1848585,
+        "keywords": [],
+        "last_change_time": "2025-02-20T14:10:18Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "delete cookies on shutdown is very slow"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2023-09-03T19:45:09Z",
+        "id": 1851386,
+        "keywords": [],
+        "last_change_time": "2025-05-23T13:44:26Z",
+        "op_sys": "Linux",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Regression in 117 release"
+      },
+      {
+        "component": "Security: Process Sandboxing",
+        "creation_time": "2023-09-13T10:48:40Z",
+        "id": 1852930,
+        "keywords": [
+          "perf:resource-use",
+          "regression"
+        ],
+        "last_change_time": "2023-12-04T12:42:13Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Runaway process \"plugin-container.app\" is usurping system resources"
+      },
+      {
+        "component": "Graphics: CanvasWebGL",
+        "creation_time": "2023-09-22T13:40:44Z",
+        "id": 1854628,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2025-12-01T12:16:45Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "Huge memory leak, possibly in WebGL (Windows and Linux)"
+      },
+      {
         "component": "Places",
         "creation_time": "2023-09-23T05:17:21Z",
         "id": 1854770,
@@ -10666,6 +11424,35 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Hangs on pages with huge (many thousands) number of links, mostly due to building large IPC messages and HashSets"
+      },
+      {
+        "component": "Performance: Startup",
+        "creation_time": "2023-10-29T10:19:06Z",
+        "id": 1861856,
+        "keywords": [
+          "perf:startup"
+        ],
+        "last_change_time": "2025-03-20T23:08:20Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "[Linux] Native Wayland loads the DOM A LOT slower than XWayland?"
+      },
+      {
+        "component": "Performance: Memory",
+        "creation_time": "2023-10-29T15:50:14Z",
+        "id": 1861870,
+        "keywords": [
+          "memory-footprint",
+          "perf:resource-use"
+        ],
+        "last_change_time": "2025-05-23T13:32:16Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Memory leak in firefox"
       },
       {
         "component": "Audio/Video",
@@ -10694,6 +11481,20 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "60% CPU usage of content process because of memory leak in gc-heap on Amazon product page"
+      },
+      {
+        "component": "Widget: Gtk",
+        "creation_time": "2023-12-06T16:58:13Z",
+        "id": 1868609,
+        "keywords": [
+          "perf:startup"
+        ],
+        "last_change_time": "2026-10-17T01:02:21Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "while gtk3 dev is installed, and exists libgail.so, firefox cannot find it."
       },
       {
         "component": "Performance: Memory",
@@ -10726,6 +11527,20 @@
         "summary": "Infinte recursing when selecting text on cbtnuggets.com"
       },
       {
+        "component": "PDF Viewer",
+        "creation_time": "2023-12-19T05:55:02Z",
+        "id": 1870778,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2024-02-09T14:45:57Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Potential Memory Leak When accessing PDF with User Agent Spoof"
+      },
+      {
         "component": "Graphics: WebRender",
         "creation_time": "2024-01-03T23:54:42Z",
         "id": 1872944,
@@ -10750,6 +11565,18 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Slow (single-threaded) PDF rendering for documents with lots of vector shapes"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2024-01-24T13:28:27Z",
+        "id": 1876284,
+        "keywords": [],
+        "last_change_time": "2024-03-17T20:17:44Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox \"crash\" after a while PC locked"
       },
       {
         "component": "Graphics: Canvas2D",
@@ -10836,6 +11663,21 @@
         "summary": "Demo that takes png snapshots of canvas and saves to disk (using large data URIs), takes considerable amount of time on parent process"
       },
       {
+        "component": "Graphics: Canvas2D",
+        "creation_time": "2024-02-29T15:28:41Z",
+        "id": 1882804,
+        "keywords": [
+          "perf:resource-use",
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2024-03-12T15:29:31Z",
+        "op_sys": "macOS",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "[GPU-canvas] Viewing webcam is slow (due to filters and gpu-canvas not falling back to skia-canvas)"
+      },
+      {
         "component": "Performance",
         "creation_time": "2024-03-22T18:58:09Z",
         "id": 1887129,
@@ -10905,6 +11747,18 @@
         "summary": "Fenix restarts itself soon after getting killed by the user"
       },
       {
+        "component": "Performance: General",
+        "creation_time": "2024-04-16T00:46:27Z",
+        "id": 1891632,
+        "keywords": [],
+        "last_change_time": "2024-12-02T12:33:24Z",
+        "op_sys": "Windows",
+        "priority": "--",
+        "severity": "S4",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox is using significantly more memory than usual."
+      },
+      {
         "component": "Widget: Gtk",
         "creation_time": "2024-04-23T01:05:15Z",
         "id": 1892850,
@@ -10933,6 +11787,18 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Massive jank when scrolling https://frontendmasters.com/blog/the-view-transition-api/"
+      },
+      {
+        "component": "Graphics",
+        "creation_time": "2024-04-30T06:15:07Z",
+        "id": 1894163,
+        "keywords": [],
+        "last_change_time": "2024-06-07T16:45:16Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox takes up more than 1 GB of RAM even with only 7 tabs open"
       },
       {
         "component": "Toolbars and Customization",
@@ -11009,6 +11875,18 @@
         "summary": "Jank when scrolling article"
       },
       {
+        "component": "Networking",
+        "creation_time": "2024-06-24T06:45:35Z",
+        "id": 1904284,
+        "keywords": [],
+        "last_change_time": "2025-11-19T14:08:23Z",
+        "op_sys": "Unspecified",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "Opening https://colorjs.io/ keeps the parent-process very busy for 4+seconds, spending  tons of time in network-y IPC. This results in stutter while scrolling"
+      },
+      {
         "component": "Performance: General",
         "creation_time": "2024-07-12T09:47:06Z",
         "id": 1907530,
@@ -11063,6 +11941,32 @@
         "severity": "S4",
         "status": "NEW",
         "summary": "controld.com - Blank section for a few seconds when scrolling past \"Standard Configurations\""
+      },
+      {
+        "component": "Graphics",
+        "creation_time": "2024-09-14T17:04:25Z",
+        "id": 1918876,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2024-12-18T16:56:29Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S4",
+        "status": "UNCONFIRMED",
+        "summary": "Stuttering when using multiple windows"
+      },
+      {
+        "component": "Widget: Gtk",
+        "creation_time": "2024-09-28T06:28:31Z",
+        "id": 1921589,
+        "keywords": [],
+        "last_change_time": "2026-10-17T01:11:19Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "BHR-detected hang"
       },
       {
         "component": "Performance: General",
@@ -11120,6 +12024,22 @@
       },
       {
         "component": "Graphics: Canvas2D",
+        "creation_time": "2024-10-25T08:16:00Z",
+        "id": 1927053,
+        "keywords": [
+          "leave-open",
+          "webcompat:needs-diagnosis",
+          "webcompat:site-report"
+        ],
+        "last_change_time": "2026-09-21T20:59:10Z",
+        "op_sys": "Windows 10",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "REOPENED",
+        "summary": "e.issuu.com - Magazine pages are not fully loaded and navigation is laggy"
+      },
+      {
+        "component": "Graphics: Canvas2D",
         "creation_time": "2024-10-25T09:55:43Z",
         "id": 1927084,
         "keywords": [],
@@ -11129,6 +12049,21 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "map.epfl.ch - Laggy when trying to navigate on the map"
+      },
+      {
+        "component": "Site Reports",
+        "creation_time": "2024-11-04T09:34:27Z",
+        "id": 1928948,
+        "keywords": [
+          "webcompat:needs-contact",
+          "webcompat:site-report"
+        ],
+        "last_change_time": "2026-12-09T23:51:30Z",
+        "op_sys": "Windows 10",
+        "priority": "P2",
+        "severity": "S2",
+        "status": "NEW",
+        "summary": "vizzy.io - The browser is slowed down and eventually stops responding"
       },
       {
         "component": "Graphics: WebRender",
@@ -11169,6 +12104,18 @@
         "summary": "Stuck WDBA holds profile lock, delays startup by 5s"
       },
       {
+        "component": "Storage: Quota Manager",
+        "creation_time": "2024-11-27T19:17:17Z",
+        "id": 1933799,
+        "keywords": [],
+        "last_change_time": "2025-03-09T17:13:42Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "QuotaManager IO is consuming all CPU, causing websites to not load"
+      },
+      {
         "component": "Places",
         "creation_time": "2024-12-15T13:55:47Z",
         "id": 1937398,
@@ -11205,6 +12152,20 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Page can spend 12 seconds around CC on a page with large number of images/icons/SVGs (Quadratic in cleanup of pref callback,SVG observers, stylesheet)"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2025-01-12T22:22:15Z",
+        "id": 1941238,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2025-05-08T13:24:57Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "Constant CPU usage while idling on an ElevenLabs.io page with no animations"
       },
       {
         "component": "Graphics: Canvas2D",
@@ -11250,6 +12211,32 @@
         "summary": "Nightly became extremely janky after applying updates over the past week"
       },
       {
+        "component": "Performance: Memory",
+        "creation_time": "2025-01-23T18:28:55Z",
+        "id": 1943419,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2026-12-04T06:45:07Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "Fluidd memory leak"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2025-01-24T01:48:26Z",
+        "id": 1943503,
+        "keywords": [],
+        "last_change_time": "2026-01-07T18:43:11Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "High CPU usage on Debian x64 bookworm (VMware player guest)"
+      },
+      {
         "component": "Widget: Cocoa",
         "creation_time": "2025-01-24T16:40:36Z",
         "id": 1943625,
@@ -11260,6 +12247,30 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Noticeable slowdown in opening the \"History\" menu bar after visiting the squig.link site (probably due to the favicon)"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2025-02-06T14:14:45Z",
+        "id": 1946434,
+        "keywords": [],
+        "last_change_time": "2025-05-23T13:44:25Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox 115.20.0 Firefox ESR  freezes"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2025-02-13T11:30:05Z",
+        "id": 1947991,
+        "keywords": [],
+        "last_change_time": "2025-05-23T13:44:26Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "PDF opening sometimes freezes"
       },
       {
         "component": "Performance: General",
@@ -11305,6 +12316,20 @@
         "summary": "High CPU on web.whatsapp.com"
       },
       {
+        "component": "JavaScript Engine",
+        "creation_time": "2025-03-04T17:22:13Z",
+        "id": 1951721,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2025-03-31T12:07:27Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "N/A",
+        "status": "UNCONFIRMED",
+        "summary": "Massively duplicated strings take up unnecessary memory"
+      },
+      {
         "component": "Performance: General",
         "creation_time": "2025-03-13T09:56:39Z",
         "id": 1953717,
@@ -11331,6 +12356,18 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Prevent animated SVGs being stored in Places"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2025-03-21T04:36:35Z",
+        "id": 1955509,
+        "keywords": [],
+        "last_change_time": "2026-01-07T19:43:11Z",
+        "op_sys": "Linux",
+        "priority": "--",
+        "severity": "S4",
+        "status": "UNCONFIRMED",
+        "summary": "Constant CPU usage while idle on the Tiki.org website front page"
       },
       {
         "component": "General",
@@ -11367,6 +12404,18 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "www.cursor.com - High CPU and GPU usage while scrolling the page"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2025-04-20T11:59:18Z",
+        "id": 1961523,
+        "keywords": [],
+        "last_change_time": "2026-09-24T11:06:16Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox constantly freezes"
       },
       {
         "component": "Graphics: WebGPU",
@@ -11415,6 +12464,30 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "openfront.io - The page is laggy when accessing/starting a game"
+      },
+      {
+        "component": "Graphics",
+        "creation_time": "2025-05-20T20:46:05Z",
+        "id": 1967585,
+        "keywords": [],
+        "last_change_time": "2026-01-09T11:44:07Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "Excessive memory allocation when toolbar icons are updated (e.g., during downloads or extension changes) — sometimes triggers OOM killer"
+      },
+      {
+        "component": "JavaScript Engine",
+        "creation_time": "2025-06-05T16:09:00Z",
+        "id": 1970681,
+        "keywords": [],
+        "last_change_time": "2025-06-24T16:32:55Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S4",
+        "status": "UNCONFIRMED",
+        "summary": "Stutter and lag on graphical heavy websites"
       },
       {
         "component": "Downloads API",
@@ -11545,6 +12618,20 @@
         "summary": "getdione.app - Scrolling is laggy"
       },
       {
+        "component": "Performance: General",
+        "creation_time": "2025-10-11T05:46:40Z",
+        "id": 1993778,
+        "keywords": [
+          "power"
+        ],
+        "last_change_time": "2026-08-10T15:22:13Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox causes MacBook battery to drain fast"
+      },
+      {
         "component": "PDF Viewer",
         "creation_time": "2025-10-14T15:40:06Z",
         "id": 1994225,
@@ -11573,6 +12660,58 @@
         "summary": "getblockify.com - 90hz devices are showing performance issues when using Firefox"
       },
       {
+        "component": "Audio/Video",
+        "creation_time": "2025-11-12T03:03:36Z",
+        "id": 1999598,
+        "keywords": [
+          "power"
+        ],
+        "last_change_time": "2026-03-14T22:36:48Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox for macOS is using a lot of battery"
+      },
+      {
+        "component": "Graphics: WebGPU",
+        "creation_time": "2025-11-24T07:12:42Z",
+        "id": 2001924,
+        "keywords": [],
+        "last_change_time": "2025-12-22T17:33:52Z",
+        "op_sys": "Linux",
+        "priority": "P5",
+        "severity": "S4",
+        "status": "UNCONFIRMED",
+        "summary": "sometimes opening a new tab freezes firefox for a little bit"
+      },
+      {
+        "component": "Networking",
+        "creation_time": "2025-12-28T00:30:32Z",
+        "id": 2007827,
+        "keywords": [],
+        "last_change_time": "2026-02-03T20:48:58Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Slow upload speed in Firefox 146.0.1 compared to Microsoft Edge"
+      },
+      {
+        "component": "Graphics: Text",
+        "creation_time": "2026-01-05T20:54:42Z",
+        "id": 2008619,
+        "keywords": [
+          "meta"
+        ],
+        "last_change_time": "2026-07-21T18:25:48Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S2",
+        "status": "ASSIGNED",
+        "summary": "[meta] Text shaping word cache affects performance on several SP3 tests (particularly TipTap)"
+      },
+      {
         "component": "XPCOM",
         "creation_time": "2026-01-27T13:07:12Z",
         "id": 2012705,
@@ -11583,6 +12722,23 @@
         "severity": "--",
         "status": "NEW",
         "summary": "Failed file operation during startup that potentially could be eliminated"
+      },
+      {
+        "component": "Site Reports",
+        "creation_time": "2026-01-27T17:26:37Z",
+        "id": 2012760,
+        "keywords": [
+          "leave-open",
+          "webcompat:platform-bug",
+          "webcompat:site-report",
+          "webcompat:sitepatch-applied"
+        ],
+        "last_change_time": "2026-12-10T00:06:04Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "Jank and freezing on snowplowmap.a2gov.org"
       },
       {
         "component": "Graphics: WebRender",
@@ -11609,6 +12765,18 @@
         "summary": "shellshock.io - Mouse input sensitivity shows performance issues (page states to use Chrome for a better experience)"
       },
       {
+        "component": "Performance: General",
+        "creation_time": "2026-03-09T14:11:27Z",
+        "id": 2021898,
+        "keywords": [],
+        "last_change_time": "2026-12-06T04:20:05Z",
+        "op_sys": "Linux",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Resizing the vertical tabs sidebar is extremely slow and laggy"
+      },
+      {
         "component": "Graphics: Canvas2D",
         "creation_time": "2026-03-18T12:32:42Z",
         "id": 2024172,
@@ -11621,6 +12789,18 @@
         "summary": "www.worldmonitor.app - The page loads and responds with delay"
       },
       {
+        "component": "Performance: General",
+        "creation_time": "2026-03-30T07:24:36Z",
+        "id": 2027619,
+        "keywords": [],
+        "last_change_time": "2026-04-24T14:02:11Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox 140.9.0esr randomly freezes"
+      },
+      {
         "component": "Audio/Video: Playback",
         "creation_time": "2026-03-31T14:00:35Z",
         "id": 2028151,
@@ -11631,6 +12811,18 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "www.douyin.com - Videos buffer for longer when scrolling the video feed"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2026-03-31T18:44:18Z",
+        "id": 2028232,
+        "keywords": [],
+        "last_change_time": "2026-10-02T16:48:34Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Recent versions of Firefox pigging CPU and memory"
       },
       {
         "component": "Layout",
@@ -11800,1254 +12992,19 @@
         "summary": "rathodmax.com - Scrolling is slow and laggy on Android"
       },
       {
-        "component": "JavaScript: GC",
-        "creation_time": "2016-10-05T23:40:26Z",
-        "id": 1308039,
-        "keywords": [
-          "perf:responsiveness",
-          "triage-deferred"
-        ],
-        "last_change_time": "2023-08-05T00:12:47Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Yield to painting during GC"
-      },
-      {
-        "component": "JavaScript Engine: JIT",
-        "creation_time": "2017-01-10T08:53:07Z",
-        "id": 1329923,
-        "keywords": [
-          "perf",
-          "stale-bug"
-        ],
-        "last_change_time": "2025-01-29T16:47:01Z",
-        "op_sys": "All",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Emit profiler markers for discarding Ion code"
-      },
-      {
-        "component": "JavaScript Engine",
-        "creation_time": "2017-02-22T22:49:06Z",
-        "id": 1341900,
-        "keywords": [
-          "perf"
-        ],
-        "last_change_time": "2022-10-11T19:02:27Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "WriteStructuredClone can be slow on Google Drive"
-      },
-      {
-        "component": "Add-ons Manager",
-        "creation_time": "2017-04-22T23:30:21Z",
-        "id": 1358829,
-        "keywords": [],
-        "last_change_time": "2022-10-11T19:13:44Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "0.99ms uninterruptible reflow at loadViewInternal@chrome://mozapps/content/extensions/extensions.js:932:5"
-      },
-      {
-        "component": "Graphics",
-        "creation_time": "2017-04-23T21:46:03Z",
-        "id": 1358927,
-        "keywords": [
-          "perf",
-          "perf:startup"
-        ],
-        "last_change_time": "2024-04-16T17:03:09Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Initializing gfxPlatform to get telemetry data is quite slow"
-      },
-      {
-        "component": "JavaScript Engine",
-        "creation_time": "2017-06-09T14:01:35Z",
-        "id": 1371659,
-        "keywords": [
-          "perf"
-        ],
-        "last_change_time": "2022-10-11T19:22:21Z",
-        "op_sys": "Windows 10",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Google Search profile"
-      },
-      {
-        "component": "JavaScript Engine",
-        "creation_time": "2017-07-17T05:59:34Z",
-        "id": 1381387,
-        "keywords": [
-          "perf"
-        ],
-        "last_change_time": "2022-10-11T19:29:34Z",
-        "op_sys": "Windows 10",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Performance analysis on gmail_ail_reply_mail"
-      },
-      {
-        "component": "PDF Viewer",
-        "creation_time": "2017-11-21T18:29:09Z",
-        "id": 1419502,
-        "keywords": [
-          "perf"
-        ],
-        "last_change_time": "2025-04-16T07:40:27Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Specific PDF  page takes 10s to render (200% cpu)"
-      },
-      {
-        "component": "JavaScript Engine",
-        "creation_time": "2021-09-22T12:23:30Z",
-        "id": 1732049,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2024-02-19T10:26:10Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S4",
-        "status": "REOPENED",
-        "summary": "Slow animation when using Mapbox GL"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2021-11-29T08:14:36Z",
-        "id": 1743351,
-        "keywords": [],
-        "last_change_time": "2026-04-19T16:53:00Z",
-        "op_sys": "Linux",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Memory spike when closing 200-300 tabs at once"
-      },
-      {
-        "component": "General",
-        "creation_time": "2022-03-25T20:11:57Z",
-        "id": 1761554,
-        "keywords": [
-          "perf:resource-use",
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2022-05-20T19:15:44Z",
-        "op_sys": "Unspecified",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "`ResourceCommand`'s `_cache` can grow indefinitely"
-      },
-      {
-        "component": "General",
-        "creation_time": "2022-09-08T14:43:03Z",
-        "id": 1789850,
-        "keywords": [
-          "perf:startup"
-        ],
-        "last_change_time": "2026-11-01T12:15:52Z",
-        "op_sys": "All",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Reduce first-startup.timeout from 30 seconds to something reasonable"
-      },
-      {
-        "component": "General",
-        "creation_time": "2023-03-21T16:04:41Z",
-        "id": 1823729,
-        "keywords": [
-          "perf:resource-use",
-          "perf:responsiveness",
-          "top50"
-        ],
-        "last_change_time": "2025-01-04T07:34:21Z",
-        "op_sys": "Unspecified",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "parent process can consume many GB of memory if google document active"
-      },
-      {
-        "component": "Networking",
-        "creation_time": "2024-06-24T06:45:35Z",
-        "id": 1904284,
-        "keywords": [],
-        "last_change_time": "2025-11-19T14:08:23Z",
-        "op_sys": "Unspecified",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "Opening https://colorjs.io/ keeps the parent-process very busy for 4+seconds, spending  tons of time in network-y IPC. This results in stutter while scrolling"
-      },
-      {
-        "component": "Graphics: Canvas2D",
-        "creation_time": "2024-10-25T08:16:00Z",
-        "id": 1927053,
-        "keywords": [
-          "leave-open",
-          "webcompat:needs-diagnosis",
-          "webcompat:site-report"
-        ],
-        "last_change_time": "2026-09-21T20:59:10Z",
-        "op_sys": "Windows 10",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "REOPENED",
-        "summary": "e.issuu.com - Magazine pages are not fully loaded and navigation is laggy"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2013-02-27T06:06:20Z",
-        "id": 845677,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2024-07-18T15:42:44Z",
-        "op_sys": "Linux",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "high number of events /s reported by powertop when idle"
-      },
-      {
-        "component": "Layout",
-        "creation_time": "2016-03-03T20:31:22Z",
-        "id": 1253394,
-        "keywords": [
-          "perf"
-        ],
-        "last_change_time": "2022-10-11T18:04:53Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "jquery performance increases if the page is displayed in a iframe"
-      },
-      {
-        "component": "JavaScript Engine",
-        "creation_time": "2016-04-20T17:12:27Z",
-        "id": 1266140,
-        "keywords": [],
-        "last_change_time": "2023-04-11T19:49:42Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Object.keys 50% slower than for...in"
-      },
-      {
-        "component": "Layout",
-        "creation_time": "2017-11-02T05:56:45Z",
-        "id": 1413810,
-        "keywords": [
-          "perf"
-        ],
-        "last_change_time": "2022-10-11T19:54:16Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Performance is poor on Ebay.ca Watch List"
-      },
-      {
-        "component": "General",
-        "creation_time": "2017-11-26T11:01:38Z",
-        "id": 1420699,
-        "keywords": [
-          "perf:resource-use",
-          "power"
-        ],
-        "last_change_time": "2022-11-02T13:09:25Z",
-        "op_sys": "macOS",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox uses a lot of CPU on MacOS"
-      },
-      {
-        "component": "Graphics",
-        "creation_time": "2017-12-15T01:56:41Z",
-        "id": 1425389,
-        "keywords": [
-          "perf"
-        ],
-        "last_change_time": "2022-10-11T21:06:19Z",
-        "op_sys": "Windows 10",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Low javascript performance on Firefox Quantum"
-      },
-      {
-        "component": "Graphics",
-        "creation_time": "2018-10-30T23:19:36Z",
-        "id": 1503425,
-        "keywords": [
-          "perf:responsiveness",
-          "regression"
-        ],
-        "last_change_time": "2022-10-11T22:09:30Z",
-        "op_sys": "Windows 10",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "User reports lag such as when opening several new tabs"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2019-01-24T19:01:08Z",
-        "id": 1522612,
-        "keywords": [
-          "perf",
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2025-03-21T01:05:05Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "9gag gets progressively slower to render as user scrolls down page (infinite scroll)"
-      },
-      {
-        "component": "Graphics",
-        "creation_time": "2019-03-29T04:39:42Z",
-        "id": 1540026,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2022-10-11T22:40:11Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "RTX On/Off comparison on nvidia.com runs at a drastically lower FPS in Firefox than in Chrome"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2019-04-12T19:19:44Z",
-        "id": 1544091,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2024-09-16T21:16:40Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "my cpu is 10-15 degrees hotter on firefox (55...60C) than on google chrome (45..50C)"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2019-06-04T18:10:31Z",
-        "id": 1556815,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2025-03-21T01:03:07Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "High CPU usage when browsing LinkedIn on Linux"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2019-06-10T12:35:43Z",
-        "id": 1558170,
-        "keywords": [],
-        "last_change_time": "2023-10-05T13:53:23Z",
-        "op_sys": "Unspecified",
-        "priority": "P5",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox freezes for 10 to 15 seconds every so often while working with Android Studio"
-      },
-      {
-        "component": "DOM: Device Interfaces",
-        "creation_time": "2019-12-15T22:12:58Z",
-        "id": 1604077,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2022-10-11T23:45:06Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox Hangs Repeatedly Loading Some Sites"
-      },
-      {
-        "component": "Widget: Gtk",
-        "creation_time": "2020-04-08T07:02:56Z",
-        "id": 1628220,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2023-05-16T18:03:55Z",
-        "op_sys": "Linux",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Middle button actions slow when primary selection belongs to a remote process"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2020-05-13T13:55:53Z",
-        "id": 1637606,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2025-05-23T13:44:29Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "HTML Based Speed Tests Produce Slower Results or Fail"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2020-07-23T07:37:07Z",
-        "id": 1654738,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2023-01-31T01:56:31Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "High Memory Usage, differs from Task Manager, GC, CC, Minimize Memory"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2020-08-20T08:08:34Z",
-        "id": 1660184,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2025-04-24T20:26:08Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "FireFox 78 x64 and newer on Windows after a while becomes slow"
-      },
-      {
-        "component": "JavaScript Engine",
-        "creation_time": "2020-09-06T21:27:19Z",
-        "id": 1663360,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2022-03-02T16:40:20Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S4",
-        "status": "UNCONFIRMED",
-        "summary": "Choppy Animation of Pie and Line chart during page load"
-      },
-      {
-        "component": "Graphics: Text",
-        "creation_time": "2020-11-19T10:26:47Z",
-        "id": 1678257,
-        "keywords": [],
-        "last_change_time": "2022-08-31T11:49:30Z",
-        "op_sys": "Unspecified",
-        "priority": "P5",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox leaked RAM consumption on MacOS"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2020-11-30T13:17:08Z",
-        "id": 1679772,
-        "keywords": [],
-        "last_change_time": "2022-08-31T11:50:56Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Two (and more) Firefox instances running at the same time have a bad impact for other applications on systems with 8GB of RAM"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2021-01-11T18:45:20Z",
-        "id": 1686094,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2025-03-21T01:03:23Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "freezing on Facebook website with other tabs in the background"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2021-02-27T16:46:04Z",
-        "id": 1695439,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2025-05-23T13:32:21Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "FireFox using too much RAM"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2021-05-13T13:39:18Z",
-        "id": 1711037,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2025-03-21T01:05:00Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Twitter in a container freezes computer and drags Firefox to a halt"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2021-07-18T03:09:26Z",
-        "id": 1721034,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2025-10-14T12:36:51Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox Uses Over 12 GB of RAM When Accessing https://www.pch.com/sweepstakes/all-pch-sweeps"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2021-07-18T14:36:09Z",
-        "id": 1721070,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2025-05-23T13:44:33Z",
-        "op_sys": "Windows 10",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox using 12%-30% cpu for no apparent reason (FF 91.0b3)"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2022-02-06T22:03:48Z",
-        "id": 1753901,
-        "keywords": [
-          "perf",
-          "perf:resource-use"
-        ],
-        "last_change_time": "2022-08-31T12:52:27Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "https://rationalwiki.org/wiki/Logical_fallacy using lots of CPU"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2022-04-21T23:50:49Z",
-        "id": 1765897,
-        "keywords": [
-          "perf:animation",
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2024-03-22T20:20:21Z",
-        "op_sys": "Linux",
-        "priority": "--",
-        "severity": "S4",
-        "status": "UNCONFIRMED",
-        "summary": "Performance on https://dragonflight.blizzard.com is not very good"
-      },
-      {
-        "component": "Widget: Gtk",
-        "creation_time": "2022-04-22T07:19:42Z",
-        "id": 1765945,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2026-10-17T00:39:55Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox freezes saving files to folder containing lots of images with GTK_USE_PORTAL=1 set (Linux, KDE Plasma 5)"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2022-05-06T02:06:48Z",
-        "id": 1768112,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2025-03-11T07:17:42Z",
-        "op_sys": "Linux",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "firefox takes 80% CPU time due to invisible \"100 Thank-Yous\""
-      },
-      {
-        "component": "Audio/Video",
-        "creation_time": "2022-07-22T07:59:41Z",
-        "id": 1780732,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2025-03-20T15:52:47Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Memory leak"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2022-09-01T00:29:13Z",
-        "id": 1788552,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2024-06-28T12:12:39Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "memory"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2022-09-11T15:24:54Z",
-        "id": 1790262,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2024-04-03T01:49:26Z",
-        "op_sys": "macOS",
-        "priority": "--",
-        "severity": "S4",
-        "status": "UNCONFIRMED",
-        "summary": "high energy usage on mac m1"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2022-10-06T18:18:54Z",
-        "id": 1794014,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2024-06-28T12:12:31Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "using a lot of ram"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2023-01-11T09:42:20Z",
-        "id": 1809608,
-        "keywords": [
-          "perf:pageload",
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2023-08-05T00:20:33Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "specific page leads to 100% cpu with webrender software"
-      },
-      {
-        "component": "JavaScript Engine",
-        "creation_time": "2023-01-11T16:53:34Z",
-        "id": 1809674,
-        "keywords": [],
-        "last_change_time": "2023-12-08T01:59:42Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S4",
-        "status": "UNCONFIRMED",
-        "summary": "myemulator.online too slow (WASM, RTQueryCounter, and fingerprint-resist)"
-      },
-      {
-        "component": "Shell Integration",
-        "creation_time": "2023-01-17T13:37:41Z",
-        "id": 1810733,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2023-07-12T07:24:17Z",
-        "op_sys": "Linux",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox hangs on Linux when connecting to dbus"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2023-01-24T11:34:09Z",
-        "id": 1812018,
-        "keywords": [],
-        "last_change_time": "2026-08-22T15:58:56Z",
-        "op_sys": "Windows 10",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "This reddit page with multiple playing videos causes slow compositing (worse than in Chrome)"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2023-03-04T00:27:34Z",
-        "id": 1820299,
-        "keywords": [],
-        "last_change_time": "2026-05-14T03:03:35Z",
-        "op_sys": "Windows 10",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Sometimes memory usage explodes"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2023-04-08T18:23:53Z",
-        "id": 1827094,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2025-05-23T13:32:17Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Excessive memory usage... since 112.0 Beta and 113.a1 Nightly"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2023-05-08T18:00:07Z",
-        "id": 1831928,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2024-07-23T03:17:00Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox is using a large amount of memory for tasks (750MB of gpu-committed)"
-      },
-      {
         "component": "Graphics: CanvasWebGL",
-        "creation_time": "2023-06-01T06:11:17Z",
-        "id": 1836199,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2023-08-10T14:22:01Z",
-        "op_sys": "Linux",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Nvidia+Intel dual GPU: PDF rendering freezes the system frequently for several seconds."
-      },
-      {
-        "component": "JavaScript: GC",
-        "creation_time": "2023-06-17T20:08:01Z",
-        "id": 1839036,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2024-09-12T14:54:36Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "High CPU use when browser is idle"
-      },
-      {
-        "component": "Performance: Navigation",
-        "creation_time": "2023-06-24T21:08:25Z",
-        "id": 1840252,
-        "keywords": [
-          "perf:pageload",
-          "top50"
-        ],
-        "last_change_time": "2026-12-04T15:33:02Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "YouTube takes 7 s to show cookie banner"
-      },
-      {
-        "component": "Graphics: ImageLib",
-        "creation_time": "2023-07-08T16:57:29Z",
-        "id": 1842382,
-        "keywords": [
-          "perf:pageload",
-          "reproducible"
-        ],
-        "last_change_time": "2023-10-20T20:36:06Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Memory leak when SVG sprites are loaded (3300 SVGs)"
-      },
-      {
-        "component": "JavaScript Engine",
-        "creation_time": "2023-07-29T05:28:41Z",
-        "id": 1846115,
-        "keywords": [
-          "perf:animation",
-          "reproducible"
-        ],
-        "last_change_time": "2024-12-03T18:28:56Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Obfuscated JS with huge amounts of function creation performs poorly."
-      },
-      {
-        "component": "Data Sanitization",
-        "creation_time": "2023-08-14T07:08:31Z",
-        "id": 1848585,
-        "keywords": [],
-        "last_change_time": "2025-02-20T14:10:18Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "delete cookies on shutdown is very slow"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2023-09-03T19:45:09Z",
-        "id": 1851386,
-        "keywords": [],
-        "last_change_time": "2025-05-23T13:44:26Z",
-        "op_sys": "Linux",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Regression in 117 release"
-      },
-      {
-        "component": "Security: Process Sandboxing",
-        "creation_time": "2023-09-13T10:48:40Z",
-        "id": 1852930,
+        "creation_time": "2026-10-07T11:56:52Z",
+        "id": 2079240,
         "keywords": [
           "perf:resource-use",
           "regression"
         ],
-        "last_change_time": "2023-12-04T12:42:13Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Runaway process \"plugin-container.app\" is usurping system resources"
-      },
-      {
-        "component": "Graphics: CanvasWebGL",
-        "creation_time": "2023-09-22T13:40:44Z",
-        "id": 1854628,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2025-12-01T12:16:45Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Huge memory leak, possibly in WebGL (Windows and Linux)"
-      },
-      {
-        "component": "Performance: Startup",
-        "creation_time": "2023-10-29T10:19:06Z",
-        "id": 1861856,
-        "keywords": [
-          "perf:startup"
-        ],
-        "last_change_time": "2025-03-20T23:08:20Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "[Linux] Native Wayland loads the DOM A LOT slower than XWayland?"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2023-10-29T15:50:14Z",
-        "id": 1861870,
-        "keywords": [
-          "memory-footprint",
-          "perf:resource-use"
-        ],
-        "last_change_time": "2025-05-23T13:32:16Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Memory leak in firefox"
-      },
-      {
-        "component": "Widget: Gtk",
-        "creation_time": "2023-12-06T16:58:13Z",
-        "id": 1868609,
-        "keywords": [
-          "perf:startup"
-        ],
-        "last_change_time": "2026-10-17T01:02:21Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "while gtk3 dev is installed, and exists libgail.so, firefox cannot find it."
-      },
-      {
-        "component": "PDF Viewer",
-        "creation_time": "2023-12-19T05:55:02Z",
-        "id": 1870778,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2024-02-09T14:45:57Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Potential Memory Leak When accessing PDF with User Agent Spoof"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2024-01-24T13:28:27Z",
-        "id": 1876284,
-        "keywords": [],
-        "last_change_time": "2024-03-17T20:17:44Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox \"crash\" after a while PC locked"
-      },
-      {
-        "component": "Graphics: Canvas2D",
-        "creation_time": "2024-02-29T15:28:41Z",
-        "id": 1882804,
-        "keywords": [
-          "perf:resource-use",
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2024-03-12T15:29:31Z",
-        "op_sys": "macOS",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "[GPU-canvas] Viewing webcam is slow (due to filters and gpu-canvas not falling back to skia-canvas)"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2024-04-16T00:46:27Z",
-        "id": 1891632,
-        "keywords": [],
-        "last_change_time": "2024-12-02T12:33:24Z",
-        "op_sys": "Windows",
-        "priority": "--",
-        "severity": "S4",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox is using significantly more memory than usual."
-      },
-      {
-        "component": "Graphics",
-        "creation_time": "2024-04-30T06:15:07Z",
-        "id": 1894163,
-        "keywords": [],
-        "last_change_time": "2024-06-07T16:45:16Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox takes up more than 1 GB of RAM even with only 7 tabs open"
-      },
-      {
-        "component": "Graphics",
-        "creation_time": "2024-09-14T17:04:25Z",
-        "id": 1918876,
-        "keywords": [
-          "perf:responsiveness"
-        ],
-        "last_change_time": "2024-12-18T16:56:29Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S4",
-        "status": "UNCONFIRMED",
-        "summary": "Stuttering when using multiple windows"
-      },
-      {
-        "component": "Widget: Gtk",
-        "creation_time": "2024-09-28T06:28:31Z",
-        "id": 1921589,
-        "keywords": [],
-        "last_change_time": "2026-10-17T01:11:19Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "BHR-detected hang"
-      },
-      {
-        "component": "Storage: Quota Manager",
-        "creation_time": "2024-11-27T19:17:17Z",
-        "id": 1933799,
-        "keywords": [],
-        "last_change_time": "2025-03-09T17:13:42Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "QuotaManager IO is consuming all CPU, causing websites to not load"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2025-01-12T22:22:15Z",
-        "id": 1941238,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2025-05-08T13:24:57Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Constant CPU usage while idling on an ElevenLabs.io page with no animations"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2025-01-23T18:28:55Z",
-        "id": 1943419,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2026-12-04T06:45:07Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Fluidd memory leak"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2025-01-24T01:48:26Z",
-        "id": 1943503,
-        "keywords": [],
-        "last_change_time": "2026-01-07T18:43:11Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "High CPU usage on Debian x64 bookworm (VMware player guest)"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2025-02-06T14:14:45Z",
-        "id": 1946434,
-        "keywords": [],
-        "last_change_time": "2025-05-23T13:44:25Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox 115.20.0 Firefox ESR  freezes"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2025-02-13T11:30:05Z",
-        "id": 1947991,
-        "keywords": [],
-        "last_change_time": "2025-05-23T13:44:26Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "PDF opening sometimes freezes"
-      },
-      {
-        "component": "JavaScript Engine",
-        "creation_time": "2025-03-04T17:22:13Z",
-        "id": 1951721,
-        "keywords": [
-          "perf:resource-use"
-        ],
-        "last_change_time": "2025-03-31T12:07:27Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "N/A",
-        "status": "UNCONFIRMED",
-        "summary": "Massively duplicated strings take up unnecessary memory"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2025-03-21T04:36:35Z",
-        "id": 1955509,
-        "keywords": [],
-        "last_change_time": "2026-01-07T19:43:11Z",
+        "last_change_time": "2026-12-09T21:02:38Z",
         "op_sys": "Linux",
         "priority": "--",
-        "severity": "S4",
-        "status": "UNCONFIRMED",
-        "summary": "Constant CPU usage while idle on the Tiki.org website front page"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2025-04-20T11:59:18Z",
-        "id": 1961523,
-        "keywords": [],
-        "last_change_time": "2026-09-24T11:06:16Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox constantly freezes"
-      },
-      {
-        "component": "Graphics",
-        "creation_time": "2025-05-20T20:46:05Z",
-        "id": 1967585,
-        "keywords": [],
-        "last_change_time": "2026-01-09T11:44:07Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
         "severity": "--",
         "status": "UNCONFIRMED",
-        "summary": "Excessive memory allocation when toolbar icons are updated (e.g., during downloads or extension changes) — sometimes triggers OOM killer"
-      },
-      {
-        "component": "JavaScript Engine",
-        "creation_time": "2025-06-05T16:09:00Z",
-        "id": 1970681,
-        "keywords": [],
-        "last_change_time": "2025-06-24T16:32:55Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S4",
-        "status": "UNCONFIRMED",
-        "summary": "Stutter and lag on graphical heavy websites"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2025-10-11T05:46:40Z",
-        "id": 1993778,
-        "keywords": [
-          "power"
-        ],
-        "last_change_time": "2026-08-10T15:22:13Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox causes MacBook battery to drain fast"
-      },
-      {
-        "component": "Audio/Video",
-        "creation_time": "2025-11-12T03:03:36Z",
-        "id": 1999598,
-        "keywords": [
-          "power"
-        ],
-        "last_change_time": "2026-03-14T22:36:48Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox for macOS is using a lot of battery"
-      },
-      {
-        "component": "Graphics: WebGPU",
-        "creation_time": "2025-11-24T07:12:42Z",
-        "id": 2001924,
-        "keywords": [],
-        "last_change_time": "2025-12-22T17:33:52Z",
-        "op_sys": "Linux",
-        "priority": "P5",
-        "severity": "S4",
-        "status": "UNCONFIRMED",
-        "summary": "sometimes opening a new tab freezes firefox for a little bit"
-      },
-      {
-        "component": "Networking",
-        "creation_time": "2025-12-28T00:30:32Z",
-        "id": 2007827,
-        "keywords": [],
-        "last_change_time": "2026-02-03T20:48:58Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Slow upload speed in Firefox 146.0.1 compared to Microsoft Edge"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2026-03-09T14:11:27Z",
-        "id": 2021898,
-        "keywords": [],
-        "last_change_time": "2026-12-06T04:20:05Z",
-        "op_sys": "Linux",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Resizing the vertical tabs sidebar is extremely slow and laggy"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2026-03-30T07:24:36Z",
-        "id": 2027619,
-        "keywords": [],
-        "last_change_time": "2026-04-24T14:02:11Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox 140.9.0esr randomly freezes"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2026-03-31T18:44:18Z",
-        "id": 2028232,
-        "keywords": [],
-        "last_change_time": "2026-10-02T16:48:34Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "Recent versions of Firefox pigging CPU and memory"
+        "summary": "meet.google.com - With \"Framing\" enabled, the camera is processed through a 2D canvas and captureStream() at display rate: ~1.25 extra CPU cores and fans at maximum on Firefox"
       }
     ]
   },
@@ -13369,7 +13326,7 @@
           "memory-footprint",
           "perf"
         ],
-        "last_change_time": "2026-11-26T23:28:05Z",
+        "last_change_time": "2026-12-09T17:07:09Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -13459,18 +13416,6 @@
   "needinfo": {
     "bugs": [
       {
-        "component": "General",
-        "creation_time": "2025-05-25T08:19:42Z",
-        "id": 1968418,
-        "keywords": [],
-        "last_change_time": "2025-12-01T12:17:20Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "Closing a long-running twitch tab hangs browser for minute(s) (GC in recvConduitClosed of Conduit)"
-      },
-      {
         "component": "Performance: Memory",
         "creation_time": "2025-01-07T05:08:26Z",
         "id": 1940206,
@@ -13505,6 +13450,18 @@
         "severity": "S3",
         "status": "UNCONFIRMED",
         "summary": "high cpu memory youtube"
+      },
+      {
+        "component": "General",
+        "creation_time": "2025-05-25T08:19:42Z",
+        "id": 1968418,
+        "keywords": [],
+        "last_change_time": "2025-12-01T12:17:20Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "Closing a long-running twitch tab hangs browser for minute(s) (GC in recvConduitClosed of Conduit)"
       },
       {
         "component": "Graphics",
@@ -15030,11 +14987,12 @@
         "creation_time": "2026-10-28T10:06:37Z",
         "id": 2086522,
         "keywords": [
+          "backlog-deferred",
           "perf",
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-06T21:19:46Z",
+        "last_change_time": "2026-12-09T09:58:57Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "S3",
@@ -15173,23 +15131,6 @@
         "summary": "2% Base Content Heap Unclassified (OSX) regression on Wed November 25 2026"
       },
       {
-        "component": "Toolchains",
-        "creation_time": "2026-12-03T06:29:35Z",
-        "id": 2100842,
-        "keywords": [
-          "devtools-perf-regression",
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-05T01:16:00Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "ASSIGNED",
-        "summary": "27.75% damp console.log-in-loop-content-process-promise (Windows) regression on Thu November 26 2026"
-      },
-      {
         "component": "Performance",
         "creation_time": "2026-12-03T16:12:33Z",
         "id": 2101104,
@@ -15214,7 +15155,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-08T23:05:03Z",
+        "last_change_time": "2026-12-09T12:02:53Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15246,7 +15187,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-04T18:57:57Z",
+        "last_change_time": "2026-12-09T22:34:20Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15279,7 +15220,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-08T21:57:21Z",
+        "last_change_time": "2026-12-09T01:12:23Z",
         "op_sys": "Unspecified",
         "priority": "P2",
         "severity": "S4",
@@ -15312,7 +15253,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-08T17:47:03Z",
+        "last_change_time": "2026-12-09T11:22:17Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15345,7 +15286,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-08T08:41:14Z",
+        "last_change_time": "2026-12-09T14:43:20Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15362,12 +15303,77 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-08T16:49:45Z",
+        "last_change_time": "2026-12-09T18:54:58Z",
         "op_sys": "Unspecified",
         "priority": "--",
-        "severity": "S2",
-        "status": "NEW",
+        "severity": "S3",
+        "status": "ASSIGNED",
         "summary": "74% tsvgx regression on 4 December 2026"
+      },
+      {
+        "component": "Widget: Gtk",
+        "creation_time": "2026-12-09T08:32:28Z",
+        "id": 2103219,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-09T23:25:25Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S4",
+        "status": "NEW",
+        "summary": "14% microsoft regression on 3 December 2026"
+      },
+      {
+        "component": "Glean: SDK",
+        "creation_time": "2026-12-09T14:58:01Z",
+        "id": 2103360,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-09T22:04:36Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "39% homeview_startup_submetrics regression on 8 December 2026"
+      },
+      {
+        "component": "Debugger",
+        "creation_time": "2026-12-09T15:42:58Z",
+        "id": 2103385,
+        "keywords": [
+          "devtools-perf-regression",
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-09T17:40:39Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "5% damp regression on 26 November 2026"
+      },
+      {
+        "component": "WebRTC: Audio/Video",
+        "creation_time": "2026-12-09T16:49:27Z",
+        "id": 2103421,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-09T17:04:27Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "7% ve-vp9-rt-cam regression on 20 November 2026"
       }
     ]
   },
@@ -16020,18 +16026,6 @@
       },
       {
         "component": "Performance: General",
-        "creation_time": "2026-10-07T11:56:52Z",
-        "id": 2079240,
-        "keywords": [],
-        "last_change_time": "2026-10-20T14:29:42Z",
-        "op_sys": "Linux",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "meet.google.com - With \"Framing\" enabled, the camera is processed through a 2D canvas and captureStream() at display rate: ~1.25 extra CPU cores and fans at maximum on Firefox"
-      },
-      {
-        "component": "Performance: General",
         "creation_time": "2026-10-08T18:24:59Z",
         "id": 2079867,
         "keywords": [],
@@ -16149,7 +16143,7 @@
           "memory-footprint",
           "perf"
         ],
-        "last_change_time": "2026-11-26T23:28:05Z",
+        "last_change_time": "2026-12-09T17:07:09Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -16205,21 +16199,6 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "www.projectnomad.us - Scrolling causes the page content to disappear on Android"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2026-11-06T14:17:44Z",
-        "id": 2090083,
-        "keywords": [
-          "webcompat:needs-diagnosis",
-          "webcompat:site-report"
-        ],
-        "last_change_time": "2026-12-06T15:04:31Z",
-        "op_sys": "macOS",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "store.google.com - Unresponsive or very slow when browsing the page"
       },
       {
         "component": "Performance: General",
@@ -16372,7 +16351,7 @@
         "creation_time": "2026-11-18T14:56:30Z",
         "id": 2094650,
         "keywords": [],
-        "last_change_time": "2026-11-25T12:21:21Z",
+        "last_change_time": "2026-12-09T07:39:39Z",
         "op_sys": "Linux",
         "priority": "--",
         "severity": "--",
@@ -16446,7 +16425,7 @@
         "creation_time": "2026-12-07T08:08:31Z",
         "id": 2102168,
         "keywords": [],
-        "last_change_time": "2026-12-07T16:11:31Z",
+        "last_change_time": "2026-12-09T12:19:11Z",
         "op_sys": "Windows 10",
         "priority": "--",
         "severity": "--",
@@ -16614,18 +16593,6 @@
         "severity": "--",
         "status": "NEW",
         "summary": "Firefox uses ~8GB (or more) to load https://www.w3schools.com/html/html_favicon.asp, Chrome tops out at 2GB"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2024-11-18T17:21:42Z",
-        "id": 1931914,
-        "keywords": [],
-        "last_change_time": "2026-02-09T17:21:14Z",
-        "op_sys": "macOS",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "Firefox 133 and 134 betas repeatedly use excessive memory and hang when releasing"
       },
       {
         "component": "Performance: Memory",
@@ -17942,7 +17909,7 @@
         "creation_time": "2026-12-07T23:14:17Z",
         "id": 2102566,
         "keywords": [],
-        "last_change_time": "2026-12-08T00:03:46Z",
+        "last_change_time": "2026-12-09T12:19:13Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
