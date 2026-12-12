@@ -191,7 +191,7 @@
           "perf:responsiveness",
           "top50"
         ],
-        "last_change_time": "2026-12-10T12:26:40Z",
+        "last_change_time": "2026-12-11T12:27:11Z",
         "op_sys": "Android",
         "priority": "--",
         "severity": "--",
@@ -3741,18 +3741,6 @@
         "summary": "economia.gov.br - Page takes very long to load"
       },
       {
-        "component": "XML",
-        "creation_time": "2024-10-01T10:22:36Z",
-        "id": 1921956,
-        "keywords": [],
-        "last_change_time": "2026-12-10T21:41:04Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "Loading big XML file makes Firefox and even the windows system unusable"
-      },
-      {
         "component": "JavaScript Engine: JIT",
         "creation_time": "2024-10-01T18:43:40Z",
         "id": 1922073,
@@ -4272,7 +4260,7 @@
           "hang",
           "perf"
         ],
-        "last_change_time": "2026-11-16T14:29:42Z",
+        "last_change_time": "2026-12-11T14:27:16Z",
         "op_sys": "Unspecified",
         "priority": "P2",
         "severity": "S2",
@@ -4290,6 +4278,30 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "www.askpython.com - The page starts stuttering when scrolling past the \"What is a variable?\" section"
+      },
+      {
+        "component": "Graphics: Skia",
+        "creation_time": "2026-11-19T11:37:39Z",
+        "id": 2095054,
+        "keywords": [],
+        "last_change_time": "2026-12-11T13:48:33Z",
+        "op_sys": "Windows 10",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "www.ticketmaster.nl - Laggy when trying to navigate/zoom the seat map"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2026-11-27T09:33:07Z",
+        "id": 2098485,
+        "keywords": [],
+        "last_change_time": "2026-12-11T12:24:55Z",
+        "op_sys": "Windows 10",
+        "priority": "--",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "managementdapodikdiy.taplink.id - The background animation is not smooth"
       }
     ]
   },
@@ -9701,7 +9713,7 @@
           "perf:resource-use",
           "power"
         ],
-        "last_change_time": "2026-12-10T21:15:36Z",
+        "last_change_time": "2026-12-11T14:23:36Z",
         "op_sys": "macOS",
         "priority": "P2",
         "severity": "S3",
@@ -12776,7 +12788,7 @@
           "perf:resource-use",
           "regressionwindow-wanted"
         ],
-        "last_change_time": "2026-12-10T22:12:45Z",
+        "last_change_time": "2026-12-11T08:27:18Z",
         "op_sys": "Windows",
         "priority": "P3",
         "severity": "S3",
@@ -13026,6 +13038,18 @@
         "summary": "meet.google.com - With \"Framing\" enabled, the camera is processed through a 2D canvas and captureStream() at display rate: ~1.25 extra CPU cores and fans at maximum on Firefox"
       },
       {
+        "component": "Layout",
+        "creation_time": "2026-11-25T15:22:17Z",
+        "id": 2097713,
+        "keywords": [],
+        "last_change_time": "2026-12-11T14:09:31Z",
+        "op_sys": "All",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "ccd.gdgcloudkochi.com - Scrolling performance is noticeably slower when using a laptop touchpad compared"
+      },
+      {
         "component": "Performance: General",
         "creation_time": "2026-12-07T08:08:31Z",
         "id": 2102168,
@@ -13090,7 +13114,7 @@
         "creation_time": "2025-04-30T12:23:32Z",
         "id": 1963578,
         "keywords": [],
-        "last_change_time": "2026-12-07T12:29:01Z",
+        "last_change_time": "2026-12-11T14:11:41Z",
         "op_sys": "Unspecified",
         "priority": "P1",
         "severity": "S2",
@@ -13380,18 +13404,6 @@
         "severity": "S3",
         "status": "UNCONFIRMED",
         "summary": "Quota Manager performance degradation after clicking shield icon in the address bar"
-      },
-      {
-        "component": "Reader Mode",
-        "creation_time": "2026-10-31T10:00:36Z",
-        "id": 2087757,
-        "keywords": [],
-        "last_change_time": "2026-12-10T22:08:25Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "ASSIGNED",
-        "summary": "Reader View detection stalls on nested closed details"
       },
       {
         "component": "Top Sites",
@@ -15091,7 +15103,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-07T11:19:08Z",
+        "last_change_time": "2026-12-11T08:02:23Z",
         "op_sys": "Unspecified",
         "priority": "P2",
         "severity": "S3",
@@ -15124,7 +15136,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-05T11:49:39Z",
+        "last_change_time": "2026-12-11T08:02:25Z",
         "op_sys": "Unspecified",
         "priority": "P1",
         "severity": "S4",
@@ -15165,38 +15177,6 @@
         "summary": "5.69% perf_reftest_singletons thai-reflow.html (OSX) regression on Thu November 26 2026"
       },
       {
-        "component": "Widget: Gtk",
-        "creation_time": "2026-12-04T08:28:00Z",
-        "id": 2101373,
-        "keywords": [
-          "devtools-perf-regression",
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-10T23:56:00Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "301.01% damp browser-toolbox.close-process.DAMP (Linux) regression on Fri November 27 2026"
-      },
-      {
-        "component": "New Tab Page",
-        "creation_time": "2026-12-04T08:47:30Z",
-        "id": 2101377,
-        "keywords": [
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-10T21:55:15Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "0.16 - 0.12% installer size + 1 more (Linux, OSX) regression on Wed December 2 2026"
-      },
-      {
         "component": "Graphics: WebGPU",
         "creation_time": "2026-12-04T08:56:10Z",
         "id": 2101382,
@@ -15230,23 +15210,6 @@
         "summary": "0.61% Base Content JS + 1 more (Linux, Windows) regression on Thu December 3 2026"
       },
       {
-        "component": "PDF Viewer",
-        "creation_time": "2026-12-04T20:55:28Z",
-        "id": 2101690,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-12-05T17:40:23Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "10.13% pdfpaint_main_hwa perf_shadings_mesh_triangles.pdf (Windows) regression on Wed December 2 2026"
-      },
-      {
         "component": "Remote Settings Client",
         "creation_time": "2026-12-07T09:03:33Z",
         "id": 2102179,
@@ -15272,7 +15235,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-09T00:15:22Z",
+        "last_change_time": "2026-12-11T15:21:34Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15395,21 +15358,6 @@
         "summary": "16% tp5n regression on 1 December 2026"
       },
       {
-        "component": "Task Configuration",
-        "creation_time": "2026-12-10T10:41:26Z",
-        "id": 2103855,
-        "keywords": [
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-10T11:20:30Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "ASSIGNED",
-        "summary": "1455900% sccache cache_write_errors regression on 9 December 2026"
-      },
-      {
         "component": "Toolchains",
         "creation_time": "2026-12-10T13:44:47Z",
         "id": 2103909,
@@ -15435,10 +15383,10 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-10T20:11:57Z",
+        "last_change_time": "2026-12-11T15:53:46Z",
         "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
+        "priority": "P3",
+        "severity": "S3",
         "status": "NEW",
         "summary": "4% ve-vp9-q-cam regression on 9 December 2026"
       },
@@ -15458,6 +15406,37 @@
         "severity": "--",
         "status": "NEW",
         "summary": "8% damp regression on 9 December 2026"
+      },
+      {
+        "component": "General",
+        "creation_time": "2026-12-11T10:04:45Z",
+        "id": 2104378,
+        "keywords": [
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-11T10:20:59Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "16% build times regression on 9 December 2026"
+      },
+      {
+        "component": "General",
+        "creation_time": "2026-12-11T13:54:01Z",
+        "id": 2104452,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-11T14:08:13Z",
+        "op_sys": "Android",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "29% vpl-av1 regression on 8 December 2026"
       }
     ]
   },
@@ -15533,7 +15512,7 @@
         "creation_time": "2025-04-30T12:23:32Z",
         "id": 1963578,
         "keywords": [],
-        "last_change_time": "2026-12-07T12:29:01Z",
+        "last_change_time": "2026-12-11T14:11:41Z",
         "op_sys": "Unspecified",
         "priority": "P1",
         "severity": "S2",
@@ -16237,18 +16216,6 @@
         "summary": "Quota Manager performance degradation after clicking shield icon in the address bar"
       },
       {
-        "component": "Reader Mode",
-        "creation_time": "2026-10-31T10:00:36Z",
-        "id": 2087757,
-        "keywords": [],
-        "last_change_time": "2026-12-10T22:08:25Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "ASSIGNED",
-        "summary": "Reader View detection stalls on nested closed details"
-      },
-      {
         "component": "Performance: General",
         "creation_time": "2026-11-04T08:22:54Z",
         "id": 2088781,
@@ -16271,18 +16238,6 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "www.projectnomad.us - Scrolling causes the page content to disappear on Android"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2026-11-06T18:41:24Z",
-        "id": 2090267,
-        "keywords": [],
-        "last_change_time": "2026-12-10T02:17:57Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "Perma RuntimeError: profiler-edit exited with status 2147483651."
       },
       {
         "component": "Performance: General",
@@ -16391,20 +16346,6 @@
         "summary": "Toggling a class matched inside :has() costs time proportional to the number of descendants (~55x slower than Chrome at 40k)"
       },
       {
-        "component": "Performance: General",
-        "creation_time": "2026-11-13T00:27:55Z",
-        "id": 2092370,
-        "keywords": [
-          "perf"
-        ],
-        "last_change_time": "2026-12-10T02:19:32Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "setTimeout gets slower with each pending timer when delays are not increasing (Chrome: constant)"
-      },
-      {
         "component": "Widget: Gtk",
         "creation_time": "2026-11-13T04:07:12Z",
         "id": 2092413,
@@ -16432,18 +16373,6 @@
       },
       {
         "component": "Performance: General",
-        "creation_time": "2026-11-19T11:37:39Z",
-        "id": 2095054,
-        "keywords": [],
-        "last_change_time": "2026-12-10T02:23:47Z",
-        "op_sys": "Windows 10",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "www.ticketmaster.nl - Laggy when trying to navigate/zoom the seat map"
-      },
-      {
-        "component": "Performance: General",
         "creation_time": "2026-11-20T23:12:47Z",
         "id": 2095813,
         "keywords": [
@@ -16467,30 +16396,6 @@
         "severity": "--",
         "status": "NEW",
         "summary": "Provide a responsive preview for large XML documents"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2026-11-25T15:22:17Z",
-        "id": 2097713,
-        "keywords": [],
-        "last_change_time": "2026-12-10T02:22:48Z",
-        "op_sys": "Linux",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "ccd.gdgcloudkochi.com - Scrolling performance is noticeably slower when using a laptop touchpad compared"
-      },
-      {
-        "component": "Performance: General",
-        "creation_time": "2026-11-27T09:33:07Z",
-        "id": 2098485,
-        "keywords": [],
-        "last_change_time": "2026-12-04T12:50:16Z",
-        "op_sys": "Windows 10",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "managementdapodikdiy.taplink.id - The background animation is not smooth"
       },
       {
         "component": "Performance: General",
@@ -17961,6 +17866,18 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "memory leak and high cpu usage"
+      },
+      {
+        "component": "Performance: Memory",
+        "creation_time": "2026-12-11T17:29:41Z",
+        "id": 2104557,
+        "keywords": [],
+        "last_change_time": "2026-12-11T18:05:07Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "Superhigh memory consumption in MacOS 26"
       }
     ]
   },
