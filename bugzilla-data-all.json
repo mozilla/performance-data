@@ -191,7 +191,7 @@
           "perf:responsiveness",
           "top50"
         ],
-        "last_change_time": "2026-12-11T12:27:11Z",
+        "last_change_time": "2026-12-12T02:30:12Z",
         "op_sys": "Android",
         "priority": "--",
         "severity": "--",
@@ -14887,7 +14887,7 @@
           "webcompat:site-report",
           "webcompat:sitepatch-applied"
         ],
-        "last_change_time": "2026-12-04T17:02:39Z",
+        "last_change_time": "2026-12-12T02:48:52Z",
         "op_sys": "Unspecified",
         "priority": "P1",
         "severity": "S2",
@@ -15186,7 +15186,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-08T18:12:45Z",
+        "last_change_time": "2026-12-12T08:03:10Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "S2",
@@ -15406,21 +15406,6 @@
         "severity": "--",
         "status": "NEW",
         "summary": "8% damp regression on 9 December 2026"
-      },
-      {
-        "component": "General",
-        "creation_time": "2026-12-11T10:04:45Z",
-        "id": 2104378,
-        "keywords": [
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-11T10:20:59Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "16% build times regression on 9 December 2026"
       },
       {
         "component": "General",
@@ -17878,6 +17863,18 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "Superhigh memory consumption in MacOS 26"
+      },
+      {
+        "component": "Performance: Memory",
+        "creation_time": "2026-12-12T13:10:27Z",
+        "id": 2104836,
+        "keywords": [],
+        "last_change_time": "2026-12-12T14:04:45Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "Massive memory use"
       }
     ]
   },
@@ -18042,7 +18039,7 @@
         "creation_time": "2026-06-17T11:47:47Z",
         "id": 2048221,
         "keywords": [],
-        "last_change_time": "2026-10-30T17:46:11Z",
+        "last_change_time": "2026-12-12T14:16:50Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
