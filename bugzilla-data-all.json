@@ -106,7 +106,7 @@
           "perf",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-12-03T17:35:25Z",
+        "last_change_time": "2026-12-16T22:39:36Z",
         "op_sys": "All",
         "priority": "P3",
         "severity": "S3",
@@ -168,6 +168,21 @@
         "summary": "Fenix cold start applink navigation performance ~800-1100ms slower than warm, hot scenarios, p75 (fcp, lcp)"
       },
       {
+        "component": "Media",
+        "creation_time": "2026-12-07T06:56:12Z",
+        "id": 2102128,
+        "keywords": [
+          "perf:responsiveness",
+          "top50"
+        ],
+        "last_change_time": "2026-12-16T14:41:14Z",
+        "op_sys": "Android",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "Firefox doesn't work in background"
+      },
+      {
         "component": "Crash Reporting",
         "creation_time": "2019-05-10T14:52:25Z",
         "id": 1550754,
@@ -182,21 +197,6 @@
         "severity": "S3",
         "status": "REOPENED",
         "summary": "ContentParent::KillHard janks the main thread"
-      },
-      {
-        "component": "Media",
-        "creation_time": "2026-12-07T06:56:12Z",
-        "id": 2102128,
-        "keywords": [
-          "perf:responsiveness",
-          "top50"
-        ],
-        "last_change_time": "2026-12-12T02:30:12Z",
-        "op_sys": "Android",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox doesn't work in background"
       }
     ]
   },
@@ -11792,7 +11792,7 @@
           "perf:animation",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-12-14T17:07:49Z",
+        "last_change_time": "2026-12-16T12:25:08Z",
         "op_sys": "All",
         "priority": "--",
         "severity": "--",
@@ -11813,6 +11813,20 @@
         "severity": "--",
         "status": "NEW",
         "summary": "[meta] Zoom web client uses over one CPU core during a video call on macOS"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2026-12-15T10:12:24Z",
+        "id": 2105769,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2026-12-16T14:10:51Z",
+        "op_sys": "Windows 10",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "new.life.com - Scrolling is laggy and not smooth"
       },
       {
         "component": "JavaScript: GC",
@@ -12622,21 +12636,6 @@
         "summary": "High CPU use when browser is idle"
       },
       {
-        "component": "Performance: Navigation",
-        "creation_time": "2023-06-24T21:08:25Z",
-        "id": 1840252,
-        "keywords": [
-          "perf:pageload",
-          "top50"
-        ],
-        "last_change_time": "2026-12-15T21:24:55Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "UNCONFIRMED",
-        "summary": "YouTube takes 7 s to show cookie banner"
-      },
-      {
         "component": "Graphics: ImageLib",
         "creation_time": "2023-07-08T16:57:29Z",
         "id": 1842382,
@@ -13087,7 +13086,7 @@
           "perf:resource-use",
           "regression"
         ],
-        "last_change_time": "2026-12-09T21:02:38Z",
+        "last_change_time": "2026-12-16T16:30:04Z",
         "op_sys": "Linux",
         "priority": "--",
         "severity": "--",
@@ -13108,7 +13107,7 @@
           "perf:resource-use",
           "webcompat:platform-bug"
         ],
-        "last_change_time": "2026-12-15T21:24:55Z",
+        "last_change_time": "2026-12-16T04:37:16Z",
         "op_sys": "All",
         "priority": "--",
         "severity": "--",
@@ -15126,21 +15125,6 @@
         "summary": "11.02 - 2.16% damp custom.jsdebugger.stepOut.DAMP + 6 more (OSX) regression on Wed November 4 2026"
       },
       {
-        "component": "Networking",
-        "creation_time": "2026-11-23T13:28:11Z",
-        "id": 2096496,
-        "keywords": [
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-11T08:02:23Z",
-        "op_sys": "Unspecified",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "0.2 - 0.14% installer size + 1 more (Linux) regression on Tue November 17 2026"
-      },
-      {
         "component": "Graphics: Canvas2D",
         "creation_time": "2026-11-23T16:12:00Z",
         "id": 2096586,
@@ -15166,29 +15150,12 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-02T21:57:50Z",
+        "last_change_time": "2026-12-16T20:45:31Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "2% Base Content Heap Unclassified (OSX) regression on Wed November 25 2026"
-      },
-      {
-        "component": "Form Autofill",
-        "creation_time": "2026-12-03T16:48:01Z",
-        "id": 2101127,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-12-09T12:02:53Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "ASSIGNED",
-        "summary": "5.69% perf_reftest_singletons thai-reflow.html (OSX) regression on Thu November 26 2026"
       },
       {
         "component": "Graphics: WebGPU",
@@ -15216,28 +15183,12 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-15T13:12:26Z",
+        "last_change_time": "2026-12-17T00:02:50Z",
         "op_sys": "Unspecified",
         "priority": "P2",
         "severity": "S4",
         "status": "NEW",
         "summary": "0.61% Base Content JS + 1 more (Linux, Windows) regression on Thu December 3 2026"
-      },
-      {
-        "component": "Remote Settings Client",
-        "creation_time": "2026-12-07T09:03:33Z",
-        "id": 2102179,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-10T14:46:24Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "29.44 - 10.93% newssite_applink_startup_submetrics org.mozilla.fenix-cpu-time + 3 more (Android) regression on Wed December 2 2026"
       },
       {
         "component": "Graphics: WebRender",
@@ -15249,29 +15200,12 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-15T09:23:55Z",
+        "last_change_time": "2026-12-16T20:32:00Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "36.01 - 0.76% twitter FirstVisualChange + 42 more (Linux, OSX, Windows) regression on Fri December 4 2026"
-      },
-      {
-        "component": "General",
-        "creation_time": "2026-12-10T08:48:53Z",
-        "id": 2103820,
-        "keywords": [
-          "devtools-perf-regression",
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-10T09:05:45Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "27% damp regression on 8 December 2026"
       },
       {
         "component": "Storage: Quota Manager",
@@ -15283,7 +15217,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-14T17:11:16Z",
+        "last_change_time": "2026-12-16T20:03:57Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -15300,7 +15234,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-10T14:08:01Z",
+        "last_change_time": "2026-12-16T08:05:34Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15316,7 +15250,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-15T13:20:43Z",
+        "last_change_time": "2026-12-16T19:12:37Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -15348,7 +15282,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-15T03:03:28Z",
+        "last_change_time": "2026-12-16T19:14:22Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S4",
@@ -15382,7 +15316,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-14T16:05:36Z",
+        "last_change_time": "2026-12-16T19:15:02Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15399,7 +15333,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-15T11:41:54Z",
+        "last_change_time": "2026-12-16T19:16:42Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "S3",
@@ -15415,7 +15349,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-15T04:40:51Z",
+        "last_change_time": "2026-12-16T19:17:01Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15431,7 +15365,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-15T02:33:04Z",
+        "last_change_time": "2026-12-16T19:17:38Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15447,7 +15381,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-15T13:02:53Z",
+        "last_change_time": "2026-12-16T20:50:09Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15462,7 +15396,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-15T14:51:33Z",
+        "last_change_time": "2026-12-16T10:57:58Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15500,7 +15434,7 @@
           "perf:resource-use",
           "webcompat:platform-bug"
         ],
-        "last_change_time": "2026-12-15T21:24:55Z",
+        "last_change_time": "2026-12-16T04:37:16Z",
         "op_sys": "All",
         "priority": "--",
         "severity": "--",
@@ -16398,7 +16332,7 @@
         "creation_time": "2026-11-18T14:56:30Z",
         "id": 2094650,
         "keywords": [],
-        "last_change_time": "2026-12-09T07:39:39Z",
+        "last_change_time": "2026-12-16T12:10:04Z",
         "op_sys": "Linux",
         "priority": "--",
         "severity": "--",
@@ -16482,20 +16416,6 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "ASan Nightly memory leak on certain webpages"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2024-07-13T12:18:30Z",
-        "id": 1907716,
-        "keywords": [
-          "memory-footprint"
-        ],
-        "last_change_time": "2025-04-15T12:10:38Z",
-        "op_sys": "Windows 11",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "Firefox used up most of my system RAM"
       },
       {
         "component": "Performance: Memory",
@@ -17204,18 +17124,6 @@
         "severity": "--",
         "status": "NEW",
         "summary": "Large Heap followed by Streams use causing crash"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2025-11-09T11:00:17Z",
-        "id": 1999129,
-        "keywords": [],
-        "last_change_time": "2026-12-16T00:00:57Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "High memory usage of FF 144.0.2"
       },
       {
         "component": "Performance: Memory",
@@ -18082,18 +17990,6 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "[Windows 10/11] Firefox on the store takes a good few minutes to autostart"
-      },
-      {
-        "component": "Performance: Startup",
-        "creation_time": "2026-06-17T11:47:47Z",
-        "id": 2048221,
-        "keywords": [],
-        "last_change_time": "2026-12-15T21:02:28Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "ASSIGNED",
-        "summary": "StartupCache::WriteToDisk optimization"
       },
       {
         "component": "Performance: Startup",
