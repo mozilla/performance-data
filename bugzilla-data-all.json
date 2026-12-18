@@ -106,7 +106,7 @@
           "perf",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-12-16T22:39:36Z",
+        "last_change_time": "2026-12-18T00:16:44Z",
         "op_sys": "All",
         "priority": "P3",
         "severity": "S3",
@@ -124,6 +124,18 @@
         "severity": "S2",
         "status": "NEW",
         "summary": "Frequent long janks on Android on loading certain pages"
+      },
+      {
+        "component": "Performance: Responsiveness",
+        "creation_time": "2025-04-30T12:23:32Z",
+        "id": 1963578,
+        "keywords": [],
+        "last_change_time": "2026-12-17T20:42:36Z",
+        "op_sys": "Unspecified",
+        "priority": "P1",
+        "severity": "S2",
+        "status": "NEW",
+        "summary": "ChatGPT on clean Firefox install - \"This page is slowing down Firefox.\""
       },
       {
         "component": "JavaScript: GC",
@@ -379,7 +391,7 @@
           "perf:responsiveness",
           "reproducible"
         ],
-        "last_change_time": "2026-05-07T03:45:56Z",
+        "last_change_time": "2026-12-18T00:16:44Z",
         "op_sys": "All",
         "priority": "--",
         "severity": "S3",
@@ -3383,6 +3395,21 @@
         "summary": "High CPU usage and mouse cursor lag when moving cursor rapidly over YouTube video player area in Firefox"
       },
       {
+        "component": "DOM: Bindings (WebIDL)",
+        "creation_time": "2024-11-15T22:23:54Z",
+        "id": 1931634,
+        "keywords": [
+          "perf:resource-use",
+          "reproducible"
+        ],
+        "last_change_time": "2026-12-18T00:06:56Z",
+        "op_sys": "Windows 10",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "Firefox uses ~8GB (or more) to load https://www.w3schools.com/html/html_favicon.asp, Chrome tops out at 2GB"
+      },
+      {
         "component": "Graphics: CanvasWebGL",
         "creation_time": "2024-11-18T15:53:49Z",
         "id": 1931896,
@@ -3897,7 +3924,7 @@
           "perf:responsiveness",
           "regression"
         ],
-        "last_change_time": "2023-11-20T22:31:47Z",
+        "last_change_time": "2026-12-17T23:46:41Z",
         "op_sys": "Windows 10",
         "priority": "P2",
         "severity": "S3",
@@ -4302,6 +4329,21 @@
         "severity": "S2",
         "status": "UNCONFIRMED",
         "summary": "Firefox 151 hangs regularly on Windows 11 x64"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2026-12-11T16:44:52Z",
+        "id": 2104531,
+        "keywords": [
+          "perf:animation",
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2026-12-17T10:06:45Z",
+        "op_sys": "Android",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "Severe rendering performance degradation from ~60 FPS to below 1 FPS when SVG filters and animated gradients are visible on artificialanalysis.ai"
       }
     ]
   },
@@ -8153,7 +8195,7 @@
         "keywords": [
           "perf:frontend"
         ],
-        "last_change_time": "2025-09-16T17:03:47Z",
+        "last_change_time": "2026-12-18T00:16:44Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -11758,6 +11800,21 @@
         "summary": "rathodmax.com - Scrolling is slow and laggy on Android"
       },
       {
+        "component": "Graphics: CanvasWebGL",
+        "creation_time": "2026-10-07T11:56:52Z",
+        "id": 2079240,
+        "keywords": [
+          "perf:resource-use",
+          "regression"
+        ],
+        "last_change_time": "2026-12-17T12:18:44Z",
+        "op_sys": "Linux",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "meet.google.com - With \"Framing\" enabled, the camera is processed through a 2D canvas and captureStream() at display rate: ~1.25 extra CPU cores and fans at maximum on Firefox"
+      },
+      {
         "component": "Layout",
         "creation_time": "2026-11-25T15:22:17Z",
         "id": 2097713,
@@ -11770,14 +11827,14 @@
         "summary": "ccd.gdgcloudkochi.com - Scrolling performance is noticeably slower when using a laptop touchpad compared"
       },
       {
-        "component": "Performance: General",
+        "component": "Performance: Responsiveness",
         "creation_time": "2026-12-07T08:08:31Z",
         "id": 2102168,
         "keywords": [
           "perf:animation",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-12-10T13:44:27Z",
+        "last_change_time": "2026-12-17T18:53:20Z",
         "op_sys": "Windows 10",
         "priority": "--",
         "severity": "--",
@@ -11798,6 +11855,20 @@
         "severity": "--",
         "status": "NEW",
         "summary": "points.pundi.ai - Laggy animations and scroll"
+      },
+      {
+        "component": "Graphics",
+        "creation_time": "2026-12-14T17:56:43Z",
+        "id": 2105474,
+        "keywords": [
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2026-12-17T21:07:49Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "FF is very sluggish - www.lhv.ai"
       },
       {
         "component": "Performance: General",
@@ -13077,21 +13148,6 @@
         "severity": "S3",
         "status": "UNCONFIRMED",
         "summary": "Recent versions of Firefox pigging CPU and memory"
-      },
-      {
-        "component": "Graphics: CanvasWebGL",
-        "creation_time": "2026-10-07T11:56:52Z",
-        "id": 2079240,
-        "keywords": [
-          "perf:resource-use",
-          "regression"
-        ],
-        "last_change_time": "2026-12-16T16:30:04Z",
-        "op_sys": "Linux",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "meet.google.com - With \"Framing\" enabled, the camera is processed through a 2D canvas and captureStream() at display rate: ~1.25 extra CPU cores and fans at maximum on Firefox"
       }
     ]
   },
@@ -13137,18 +13193,6 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "openstreetmap iD editor - slow zooming"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2025-04-30T12:23:32Z",
-        "id": 1963578,
-        "keywords": [],
-        "last_change_time": "2026-12-11T14:11:41Z",
-        "op_sys": "Unspecified",
-        "priority": "P1",
-        "severity": "S2",
-        "status": "NEW",
-        "summary": "ChatGPT on clean Firefox install - \"This page is slowing down Firefox.\""
       },
       {
         "component": "Performance: Memory",
@@ -13398,7 +13442,7 @@
         "creation_time": "2026-10-18T10:02:48Z",
         "id": 2083441,
         "keywords": [],
-        "last_change_time": "2026-12-10T11:40:47Z",
+        "last_change_time": "2026-12-17T12:11:18Z",
         "op_sys": "Android",
         "priority": "--",
         "severity": "--",
@@ -13467,7 +13511,7 @@
         "keywords": [
           "wayland"
         ],
-        "last_change_time": "2026-11-27T21:57:47Z",
+        "last_change_time": "2026-12-17T10:28:12Z",
         "op_sys": "Linux",
         "priority": "--",
         "severity": "S3",
@@ -13485,6 +13529,20 @@
         "severity": "--",
         "status": "NEW",
         "summary": "Provide a responsive preview for large XML documents"
+      },
+      {
+        "component": "Security: Process Sandboxing",
+        "creation_time": "2026-12-16T20:34:12Z",
+        "id": 2106589,
+        "keywords": [
+          "perf"
+        ],
+        "last_change_time": "2026-12-17T15:01:15Z",
+        "op_sys": "Windows",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "ASSIGNED",
+        "summary": "Shader recompilation on every startup with Intel GPUs when Firefox is started from a directory the GPU process cannot query"
       }
     ]
   },
@@ -15150,7 +15208,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-16T20:45:31Z",
+        "last_change_time": "2026-12-17T22:15:41Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15162,12 +15220,13 @@
         "creation_time": "2026-12-04T08:56:10Z",
         "id": 2101382,
         "keywords": [
+          "leave-open",
           "perf",
           "perf-alert",
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-15T19:05:29Z",
+        "last_change_time": "2026-12-17T23:16:54Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "S2",
@@ -15200,7 +15259,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-16T20:32:00Z",
+        "last_change_time": "2026-12-17T16:26:55Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15234,7 +15293,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-16T08:05:34Z",
+        "last_change_time": "2026-12-17T10:29:21Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15373,22 +15432,6 @@
         "summary": "34% nav-bench-overall regression on 4 December 2026"
       },
       {
-        "component": "App Links",
-        "creation_time": "2026-12-15T08:48:58Z",
-        "id": 2105735,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-16T20:50:09Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "142% allrecipes regression on 11 December 2026"
-      },
-      {
         "component": "Layout: Scrolling and Overflow",
         "creation_time": "2026-12-15T14:16:22Z",
         "id": 2105882,
@@ -15413,12 +15456,45 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-15T17:28:59Z",
+        "last_change_time": "2026-12-17T17:11:14Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "ASSIGNED",
+        "summary": "6% tsvgx regression on 9 December 2026"
+      },
+      {
+        "component": "Memory Allocator",
+        "creation_time": "2026-12-17T17:39:58Z",
+        "id": 2107004,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-17T18:09:30Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
-        "summary": "6% tsvgx regression on 9 December 2026"
+        "summary": "15% browser_translations_perf_tiny.js regression on 16 December 2026"
+      },
+      {
+        "component": "CSS Parsing and Computation",
+        "creation_time": "2026-12-17T17:41:34Z",
+        "id": 2107007,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression",
+          "talos-regression"
+        ],
+        "last_change_time": "2026-12-17T18:06:06Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "18% perf_reftest_singletons regression on 15 December 2026"
       }
     ]
   },
@@ -15488,18 +15564,6 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "openstreetmap iD editor - slow zooming"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2025-04-30T12:23:32Z",
-        "id": 1963578,
-        "keywords": [],
-        "last_change_time": "2026-12-11T14:11:41Z",
-        "op_sys": "Unspecified",
-        "priority": "P1",
-        "severity": "S2",
-        "status": "NEW",
-        "summary": "ChatGPT on clean Firefox install - \"This page is slowing down Firefox.\""
       },
       {
         "component": "Performance: General",
@@ -16113,7 +16177,7 @@
         "creation_time": "2026-10-18T10:02:48Z",
         "id": 2083441,
         "keywords": [],
-        "last_change_time": "2026-12-10T11:40:47Z",
+        "last_change_time": "2026-12-17T12:11:18Z",
         "op_sys": "Android",
         "priority": "--",
         "severity": "--",
@@ -16320,7 +16384,7 @@
         "keywords": [
           "wayland"
         ],
-        "last_change_time": "2026-11-27T21:57:47Z",
+        "last_change_time": "2026-12-17T10:28:12Z",
         "op_sys": "Linux",
         "priority": "--",
         "severity": "S3",
@@ -16376,6 +16440,20 @@
         "severity": "--",
         "status": "NEW",
         "summary": "Update perfetto to new version v59.2 from 2026-12-07 15:51:37 UTC"
+      },
+      {
+        "component": "Security: Process Sandboxing",
+        "creation_time": "2026-12-16T20:34:12Z",
+        "id": 2106589,
+        "keywords": [
+          "perf"
+        ],
+        "last_change_time": "2026-12-17T15:01:15Z",
+        "op_sys": "Windows",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "ASSIGNED",
+        "summary": "Shader recompilation on every startup with Intel GPUs when Firefox is started from a directory the GPU process cannot query"
       }
     ]
   },
@@ -16500,18 +16578,6 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "Firefox working-set size increases over time -- Fail to release pages?"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2024-11-15T22:23:54Z",
-        "id": 1931634,
-        "keywords": [],
-        "last_change_time": "2025-04-15T12:10:52Z",
-        "op_sys": "Windows 10",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "Firefox uses ~8GB (or more) to load https://www.w3schools.com/html/html_favicon.asp, Chrome tops out at 2GB"
       },
       {
         "component": "Performance: Memory",
@@ -16842,7 +16908,7 @@
         "creation_time": "2025-04-18T20:12:56Z",
         "id": 1961415,
         "keywords": [],
-        "last_change_time": "2026-12-15T21:24:55Z",
+        "last_change_time": "2026-12-17T05:46:30Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -17622,7 +17688,7 @@
         "creation_time": "2026-10-02T16:03:33Z",
         "id": 2077549,
         "keywords": [],
-        "last_change_time": "2026-10-23T09:58:47Z",
+        "last_change_time": "2026-12-17T19:28:12Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
