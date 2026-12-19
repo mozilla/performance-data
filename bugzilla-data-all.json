@@ -195,6 +195,26 @@
         "summary": "Firefox doesn't work in background"
       },
       {
+        "component": "Layout",
+        "creation_time": "2026-12-17T23:21:07Z",
+        "id": 2107148,
+        "keywords": [
+          "perf:animation",
+          "perf:responsiveness",
+          "regression",
+          "reproducible",
+          "top50",
+          "webcompat:needs-diagnosis",
+          "webcompat:site-report"
+        ],
+        "last_change_time": "2026-12-18T15:11:05Z",
+        "op_sys": "Unspecified",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "amazon.com - gift receipt animation is janky in Firefox, compared to Chrome"
+      },
+      {
         "component": "Crash Reporting",
         "creation_time": "2019-05-10T14:52:25Z",
         "id": 1550754,
@@ -228,6 +248,20 @@
         "severity": "S3",
         "status": "ASSIGNED",
         "summary": "getElevationRequired janks the parent process by doing IO on the main thread"
+      },
+      {
+        "component": "DOM: Core & HTML",
+        "creation_time": "2019-11-16T17:40:28Z",
+        "id": 1597059,
+        "keywords": [
+          "regression"
+        ],
+        "last_change_time": "2026-12-18T21:22:20Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "ASSIGNED",
+        "summary": "wowhead.com leaks ad iframes"
       },
       {
         "component": "Graphics: WebRender",
@@ -1437,7 +1471,7 @@
         "keywords": [
           "perf:pageload"
         ],
-        "last_change_time": "2025-03-21T02:42:54Z",
+        "last_change_time": "2026-12-18T19:47:20Z",
         "op_sys": "Unspecified",
         "priority": "P2",
         "severity": "S3",
@@ -1802,7 +1836,7 @@
         "keywords": [
           "perf:pageload"
         ],
-        "last_change_time": "2025-04-21T16:54:21Z",
+        "last_change_time": "2026-12-18T18:54:38Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -2589,7 +2623,7 @@
         "summary": "Firefox startup extremely slow after reboot (24 seconds wait in Web Extensions process from mozilla::dom::LSObject::EnsureDatabase)"
       },
       {
-        "component": "Performance: Navigation",
+        "component": "Performance: General",
         "creation_time": "2022-07-13T08:33:40Z",
         "id": 1779363,
         "keywords": [
@@ -2597,7 +2631,7 @@
           "perf:resource-use",
           "reproducible"
         ],
-        "last_change_time": "2025-03-21T02:42:15Z",
+        "last_change_time": "2026-12-18T21:55:11Z",
         "op_sys": "Linux",
         "priority": "--",
         "severity": "S4",
@@ -3402,10 +3436,10 @@
           "perf:resource-use",
           "reproducible"
         ],
-        "last_change_time": "2026-12-18T00:06:56Z",
+        "last_change_time": "2026-12-18T14:51:05Z",
         "op_sys": "Windows 10",
-        "priority": "--",
-        "severity": "--",
+        "priority": "P3",
+        "severity": "S3",
         "status": "NEW",
         "summary": "Firefox uses ~8GB (or more) to load https://www.w3schools.com/html/html_favicon.asp, Chrome tops out at 2GB"
       },
@@ -10496,9 +10530,9 @@
           "memory-leak",
           "perf:resource-use"
         ],
-        "last_change_time": "2026-12-15T21:24:55Z",
+        "last_change_time": "2026-12-18T15:48:18Z",
         "op_sys": "Linux",
-        "priority": "--",
+        "priority": "P3",
         "severity": "S3",
         "status": "NEW",
         "summary": "KDE X11/Mesa 23.1.1/Radeon RX 580: 5GB memory leak (heap-unclassified) in RDD process when scrolling on Youtube Shorts"
@@ -11892,12 +11926,27 @@
         "keywords": [
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-12-16T14:10:51Z",
+        "last_change_time": "2026-12-18T12:25:03Z",
         "op_sys": "Windows 10",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "new.life.com - Scrolling is laggy and not smooth"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2026-12-18T10:12:44Z",
+        "id": 2107285,
+        "keywords": [
+          "perf:responsiveness",
+          "webcompat:site-report"
+        ],
+        "last_change_time": "2026-12-18T11:11:14Z",
+        "op_sys": "Android",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "www.ohmuroke.com - Stuttering page scroll"
       },
       {
         "component": "JavaScript: GC",
@@ -13163,7 +13212,7 @@
           "perf:resource-use",
           "webcompat:platform-bug"
         ],
-        "last_change_time": "2026-12-16T04:37:16Z",
+        "last_change_time": "2026-12-18T20:51:48Z",
         "op_sys": "All",
         "priority": "--",
         "severity": "--",
@@ -13442,10 +13491,10 @@
         "creation_time": "2026-10-18T10:02:48Z",
         "id": 2083441,
         "keywords": [],
-        "last_change_time": "2026-12-17T12:11:18Z",
+        "last_change_time": "2026-12-18T13:23:15Z",
         "op_sys": "Android",
         "priority": "--",
-        "severity": "--",
+        "severity": "S2",
         "status": "UNCONFIRMED",
         "summary": "Constantly crashing after broken synchronization because of dozens of thousands bookmarks from PC."
       },
@@ -13537,7 +13586,7 @@
         "keywords": [
           "perf"
         ],
-        "last_change_time": "2026-12-17T15:01:15Z",
+        "last_change_time": "2026-12-18T20:40:00Z",
         "op_sys": "Windows",
         "priority": "P2",
         "severity": "S3",
@@ -13559,6 +13608,18 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "Closing a long-running twitch tab hangs browser for minute(s) (GC in recvConduitClosed of Conduit)"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2022-04-15T01:37:15Z",
+        "id": 1764862,
+        "keywords": [],
+        "last_change_time": "2026-12-18T16:46:14Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "YouTube avc1 video is not GPU decoded"
       },
       {
         "component": "Performance: Memory",
@@ -15226,7 +15287,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-17T23:16:54Z",
+        "last_change_time": "2026-12-18T10:02:27Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "S2",
@@ -15250,23 +15311,6 @@
         "summary": "0.61% Base Content JS + 1 more (Linux, Windows) regression on Thu December 3 2026"
       },
       {
-        "component": "Graphics: WebRender",
-        "creation_time": "2026-12-07T18:08:03Z",
-        "id": 2102440,
-        "keywords": [
-          "leave-open",
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-17T16:26:55Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "36.01 - 0.76% twitter FirstVisualChange + 42 more (Linux, OSX, Windows) regression on Fri December 4 2026"
-      },
-      {
         "component": "Storage: Quota Manager",
         "creation_time": "2026-12-10T10:12:44Z",
         "id": 2103845,
@@ -15282,23 +15326,6 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "16% tp5n regression on 1 December 2026"
-      },
-      {
-        "component": "Toolchains",
-        "creation_time": "2026-12-10T13:44:47Z",
-        "id": 2103909,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-12-17T10:29:21Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "20% perf_reftest regression on 9 December 2026"
       },
       {
         "component": "Audio/Video: Web Codecs",
@@ -15317,22 +15344,6 @@
         "summary": "4% ve-vp9-q-cam regression on 9 December 2026"
       },
       {
-        "component": "General",
-        "creation_time": "2026-12-11T13:54:01Z",
-        "id": 2104452,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-14T20:01:39Z",
-        "op_sys": "Android",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "29% vpl-av1 regression on 8 December 2026"
-      },
-      {
         "component": "Audio/Video: Playback",
         "creation_time": "2026-12-14T14:34:02Z",
         "id": 2105367,
@@ -15347,23 +15358,6 @@
         "severity": "S4",
         "status": "NEW",
         "summary": "5% media-capabilities regression on 10 December 2026"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2026-12-14T16:01:06Z",
-        "id": 2105408,
-        "keywords": [
-          "devtools-perf-regression",
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-14T19:28:15Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "7% damp regression on 11 December 2026"
       },
       {
         "component": "Tabbed Browser",
@@ -15408,7 +15402,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-16T19:17:01Z",
+        "last_change_time": "2026-12-18T15:23:48Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15424,7 +15418,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-16T19:17:38Z",
+        "last_change_time": "2026-12-18T15:31:52Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15472,7 +15466,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-17T18:09:30Z",
+        "last_change_time": "2026-12-18T15:27:16Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15489,12 +15483,111 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-17T18:06:06Z",
+        "last_change_time": "2026-12-18T15:32:00Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "18% perf_reftest_singletons regression on 15 December 2026"
+      },
+      {
+        "component": "PDF Viewer",
+        "creation_time": "2026-12-18T08:13:03Z",
+        "id": 2107257,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression",
+          "talos-regression"
+        ],
+        "last_change_time": "2026-12-18T15:32:15Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "9% pdfpaint_main_hwa regression on 16 December 2026"
+      },
+      {
+        "component": "Storage: Bucket File System",
+        "creation_time": "2026-12-18T08:39:00Z",
+        "id": 2107262,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-18T15:32:25Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "ASSIGNED",
+        "summary": "50% opfsAB regression on 16 December 2026"
+      },
+      {
+        "component": "Widget: Cocoa",
+        "creation_time": "2026-12-18T09:15:12Z",
+        "id": 2107269,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-18T09:44:55Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "59% ML Semantic History Search regression on 15 December 2026"
+      },
+      {
+        "component": "DOM: UI Events & Focus Handling",
+        "creation_time": "2026-12-18T17:16:42Z",
+        "id": 2107547,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-18T20:47:58Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "1% speedometer3 regression on 16 December 2026"
+      },
+      {
+        "component": "Places",
+        "creation_time": "2026-12-18T17:19:19Z",
+        "id": 2107549,
+        "keywords": [
+          "devtools-perf-regression",
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-18T17:46:24Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "4% damp regression on 15 December 2026"
+      },
+      {
+        "component": "Marionette Client and Harness",
+        "creation_time": "2026-12-18T17:28:13Z",
+        "id": 2107565,
+        "keywords": [
+          "devtools-perf-regression",
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-18T21:01:00Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "3% damp regression on 16 December 2026"
       }
     ]
   },
@@ -15510,7 +15603,7 @@
           "perf:resource-use",
           "webcompat:platform-bug"
         ],
-        "last_change_time": "2026-12-16T04:37:16Z",
+        "last_change_time": "2026-12-18T20:51:48Z",
         "op_sys": "All",
         "priority": "--",
         "severity": "--",
@@ -16177,10 +16270,10 @@
         "creation_time": "2026-10-18T10:02:48Z",
         "id": 2083441,
         "keywords": [],
-        "last_change_time": "2026-12-17T12:11:18Z",
+        "last_change_time": "2026-12-18T13:23:15Z",
         "op_sys": "Android",
         "priority": "--",
-        "severity": "--",
+        "severity": "S2",
         "status": "UNCONFIRMED",
         "summary": "Constantly crashing after broken synchronization because of dozens of thousands bookmarks from PC."
       },
@@ -16448,7 +16541,7 @@
         "keywords": [
           "perf"
         ],
-        "last_change_time": "2026-12-17T15:01:15Z",
+        "last_change_time": "2026-12-18T20:40:00Z",
         "op_sys": "Windows",
         "priority": "P2",
         "severity": "S3",
@@ -16554,18 +16647,6 @@
         "severity": "S3",
         "status": "UNCONFIRMED",
         "summary": "High memory usage"
-      },
-      {
-        "component": "Performance: Memory",
-        "creation_time": "2024-10-19T05:56:44Z",
-        "id": 1925736,
-        "keywords": [],
-        "last_change_time": "2026-11-01T23:15:19Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "UNCONFIRMED",
-        "summary": "12GB+ memory leak in an extension. About:memory shows tons of similar data:image /png base64 URIs  (Was: Memory leak in Ubuntu 24.04 // Firefox 131.0.2)"
       },
       {
         "component": "Performance: Memory",
@@ -17064,7 +17145,7 @@
         "creation_time": "2025-08-11T18:18:16Z",
         "id": 1982423,
         "keywords": [],
-        "last_change_time": "2026-12-10T13:45:49Z",
+        "last_change_time": "2026-12-18T18:53:10Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -17898,6 +17979,18 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "Massive memory use"
+      },
+      {
+        "component": "Performance: Memory",
+        "creation_time": "2026-12-18T11:13:39Z",
+        "id": 2107368,
+        "keywords": [],
+        "last_change_time": "2026-12-18T11:44:46Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "reCAPTCHA (Enterprise v3) frames grow to ~5 GB over days, dominated by BoundFunctionObject"
       }
     ]
   },
