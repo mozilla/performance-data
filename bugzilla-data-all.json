@@ -11949,6 +11949,21 @@
         "summary": "www.ohmuroke.com - Stuttering page scroll"
       },
       {
+        "component": "Graphics: WebRender",
+        "creation_time": "2026-12-18T12:10:17Z",
+        "id": 2107384,
+        "keywords": [
+          "perf",
+          "perf:resource-use"
+        ],
+        "last_change_time": "2026-12-19T11:12:58Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "DMABufSurface does not recycle wl_buffer s"
+      },
+      {
         "component": "JavaScript: GC",
         "creation_time": "2016-10-05T23:40:26Z",
         "id": 1308039,
@@ -13578,6 +13593,18 @@
         "severity": "--",
         "status": "NEW",
         "summary": "Provide a responsive preview for large XML documents"
+      },
+      {
+        "component": "Cycle Collector",
+        "creation_time": "2026-12-12T00:12:08Z",
+        "id": 2104708,
+        "keywords": [],
+        "last_change_time": "2026-12-19T22:07:12Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Long duration jank concurrent with CC"
       },
       {
         "component": "Security: Process Sandboxing",
@@ -15450,7 +15477,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-17T17:11:14Z",
+        "last_change_time": "2026-12-19T14:45:13Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15538,22 +15565,6 @@
         "severity": "--",
         "status": "NEW",
         "summary": "59% ML Semantic History Search regression on 15 December 2026"
-      },
-      {
-        "component": "DOM: UI Events & Focus Handling",
-        "creation_time": "2026-12-18T17:16:42Z",
-        "id": 2107547,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-18T20:47:58Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "1% speedometer3 regression on 16 December 2026"
       },
       {
         "component": "Places",
@@ -16533,6 +16544,18 @@
         "severity": "--",
         "status": "NEW",
         "summary": "Update perfetto to new version v59.2 from 2026-12-07 15:51:37 UTC"
+      },
+      {
+        "component": "Cycle Collector",
+        "creation_time": "2026-12-12T00:12:08Z",
+        "id": 2104708,
+        "keywords": [],
+        "last_change_time": "2026-12-19T22:07:12Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Long duration jank concurrent with CC"
       },
       {
         "component": "Security: Process Sandboxing",
