@@ -256,7 +256,7 @@
         "keywords": [
           "regression"
         ],
-        "last_change_time": "2026-12-18T21:22:20Z",
+        "last_change_time": "2026-12-20T15:25:29Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -11567,7 +11567,7 @@
         "keywords": [
           "webcompat:site-report"
         ],
-        "last_change_time": "2026-09-13T03:07:15Z",
+        "last_change_time": "2026-12-20T17:34:45Z",
         "op_sys": "Android",
         "priority": "--",
         "severity": "S4",
@@ -13535,7 +13535,7 @@
         "keywords": [
           "regression"
         ],
-        "last_change_time": "2026-11-19T08:17:25Z",
+        "last_change_time": "2026-12-20T05:34:29Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -15567,6 +15567,22 @@
         "summary": "59% ML Semantic History Search regression on 15 December 2026"
       },
       {
+        "component": "DOM: UI Events & Focus Handling",
+        "creation_time": "2026-12-18T17:16:42Z",
+        "id": 2107547,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-20T00:23:34Z",
+        "op_sys": "macOS",
+        "priority": "--",
+        "severity": "--",
+        "status": "REOPENED",
+        "summary": "1% speedometer3 regression on 16 December 2026"
+      },
+      {
         "component": "Places",
         "creation_time": "2026-12-18T17:19:19Z",
         "id": 2107549,
@@ -15729,7 +15745,7 @@
           "webcompat:needs-diagnosis",
           "webcompat:site-report"
         ],
-        "last_change_time": "2026-09-13T02:33:49Z",
+        "last_change_time": "2026-12-20T18:05:03Z",
         "op_sys": "Android",
         "priority": "P2",
         "severity": "S2",
@@ -16358,7 +16374,7 @@
         "keywords": [
           "regression"
         ],
-        "last_change_time": "2026-11-19T08:17:25Z",
+        "last_change_time": "2026-12-20T05:34:29Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
