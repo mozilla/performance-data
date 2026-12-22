@@ -207,7 +207,7 @@
           "webcompat:needs-diagnosis",
           "webcompat:site-report"
         ],
-        "last_change_time": "2026-12-18T15:11:05Z",
+        "last_change_time": "2026-12-21T10:30:34Z",
         "op_sys": "Unspecified",
         "priority": "P2",
         "severity": "S3",
@@ -2631,7 +2631,7 @@
           "perf:resource-use",
           "reproducible"
         ],
-        "last_change_time": "2026-12-18T21:55:11Z",
+        "last_change_time": "2026-12-21T12:27:18Z",
         "op_sys": "Linux",
         "priority": "--",
         "severity": "S4",
@@ -3812,6 +3812,18 @@
         "summary": "https://wisprflow.ai is not fully responsive on 4k full screen"
       },
       {
+        "component": "XML",
+        "creation_time": "2026-08-10T09:08:38Z",
+        "id": 2062165,
+        "keywords": [],
+        "last_change_time": "2026-12-21T14:02:15Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S2",
+        "status": "NEW",
+        "summary": "It takes a long time to render a 3d map canvas in three.js in https://foldingglobes.com/"
+      },
+      {
         "component": "CSS Transitions and Animations",
         "creation_time": "2026-09-01T13:28:30Z",
         "id": 2068096,
@@ -4372,8 +4384,8 @@
           "perf:animation",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-12-17T10:06:45Z",
-        "op_sys": "Android",
+        "last_change_time": "2026-12-21T14:29:06Z",
+        "op_sys": "All",
         "priority": "--",
         "severity": "--",
         "status": "UNCONFIRMED",
@@ -11853,7 +11865,7 @@
         "creation_time": "2026-11-25T15:22:17Z",
         "id": 2097713,
         "keywords": [],
-        "last_change_time": "2026-12-11T14:09:31Z",
+        "last_change_time": "2026-12-21T20:31:07Z",
         "op_sys": "All",
         "priority": "--",
         "severity": "--",
@@ -11956,7 +11968,7 @@
           "perf",
           "perf:resource-use"
         ],
-        "last_change_time": "2026-12-19T11:12:58Z",
+        "last_change_time": "2026-12-21T10:34:51Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -13444,18 +13456,6 @@
         "summary": "Infinite scroll websites begin stuttering frequently"
       },
       {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2026-08-10T09:08:38Z",
-        "id": 2062165,
-        "keywords": [],
-        "last_change_time": "2026-08-25T13:08:38Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "It takes a long time to render a 3d map canvas in three.js in https://foldingglobes.com/"
-      },
-      {
         "component": "Disability Access APIs",
         "creation_time": "2026-08-21T11:53:54Z",
         "id": 2065457,
@@ -13641,7 +13641,7 @@
         "creation_time": "2022-04-15T01:37:15Z",
         "id": 1764862,
         "keywords": [],
-        "last_change_time": "2026-12-18T16:46:14Z",
+        "last_change_time": "2026-12-21T12:27:17Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "S3",
@@ -15330,7 +15330,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-17T00:02:50Z",
+        "last_change_time": "2026-12-21T16:04:37Z",
         "op_sys": "Unspecified",
         "priority": "P2",
         "severity": "S4",
@@ -15347,7 +15347,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-16T20:03:57Z",
+        "last_change_time": "2026-12-21T16:07:56Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -15437,37 +15437,6 @@
         "summary": "9% twitter regression on 10 December 2026"
       },
       {
-        "component": "Widgets",
-        "creation_time": "2026-12-14T16:30:47Z",
-        "id": 2105424,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-18T15:31:52Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "34% nav-bench-overall regression on 4 December 2026"
-      },
-      {
-        "component": "Layout: Scrolling and Overflow",
-        "creation_time": "2026-12-15T14:16:22Z",
-        "id": 2105882,
-        "keywords": [
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-16T10:57:58Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "594% sccache cache_write_errors regression on 10 December 2026"
-      },
-      {
         "component": "Graphics: WebRender",
         "creation_time": "2026-12-15T14:59:16Z",
         "id": 2105904,
@@ -15493,7 +15462,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-18T15:27:16Z",
+        "last_change_time": "2026-12-21T07:37:37Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15510,7 +15479,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-18T15:32:00Z",
+        "last_change_time": "2026-12-21T20:16:18Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15527,10 +15496,10 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-18T15:32:15Z",
+        "last_change_time": "2026-12-21T12:41:13Z",
         "op_sys": "Unspecified",
         "priority": "--",
-        "severity": "--",
+        "severity": "S3",
         "status": "NEW",
         "summary": "9% pdfpaint_main_hwa regression on 16 December 2026"
       },
@@ -15543,28 +15512,12 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-18T15:32:25Z",
+        "last_change_time": "2026-12-21T21:50:55Z",
         "op_sys": "Unspecified",
         "priority": "--",
-        "severity": "--",
+        "severity": "S3",
         "status": "ASSIGNED",
         "summary": "50% opfsAB regression on 16 December 2026"
-      },
-      {
-        "component": "Widget: Cocoa",
-        "creation_time": "2026-12-18T09:15:12Z",
-        "id": 2107269,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-18T09:44:55Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "59% ML Semantic History Search regression on 15 December 2026"
       },
       {
         "component": "DOM: UI Events & Focus Handling",
@@ -15575,12 +15528,12 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-20T00:23:34Z",
+        "last_change_time": "2026-12-21T15:12:21Z",
         "op_sys": "macOS",
         "priority": "--",
-        "severity": "--",
+        "severity": "S3",
         "status": "REOPENED",
-        "summary": "1% speedometer3 regression on 16 December 2026"
+        "summary": "1% SP3 TodoMVC-Preact-Complex-DOM regression on 16 December 2026"
       },
       {
         "component": "Places",
@@ -15592,29 +15545,60 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-18T17:46:24Z",
+        "last_change_time": "2026-12-21T21:58:12Z",
         "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
+        "priority": "P1",
+        "severity": "S4",
         "status": "NEW",
         "summary": "4% damp regression on 15 December 2026"
       },
       {
-        "component": "Marionette Client and Harness",
-        "creation_time": "2026-12-18T17:28:13Z",
-        "id": 2107565,
+        "component": "Privacy: Anti-Tracking",
+        "creation_time": "2026-12-21T14:26:56Z",
+        "id": 2108321,
         "keywords": [
-          "devtools-perf-regression",
           "perf",
           "perf-alert",
-          "regression"
+          "regression",
+          "talos-regression"
         ],
-        "last_change_time": "2026-12-18T21:01:00Z",
+        "last_change_time": "2026-12-21T20:26:45Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
-        "summary": "3% damp regression on 16 December 2026"
+        "summary": "14% perf_reftest_singletons regression on 18 December 2026"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2026-12-21T17:29:36Z",
+        "id": 2108387,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-21T19:09:15Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "1% speedometer3 regression on 17 December 2026"
+      },
+      {
+        "component": "Security: PSM",
+        "creation_time": "2026-12-21T18:11:30Z",
+        "id": 2108396,
+        "keywords": [
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-21T21:34:24Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "4% build times regression on 3 December 2026"
       }
     ]
   },
@@ -16077,18 +16061,6 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "Infinite scroll websites begin stuttering frequently"
-      },
-      {
-        "component": "Performance: Responsiveness",
-        "creation_time": "2026-08-10T09:08:38Z",
-        "id": 2062165,
-        "keywords": [],
-        "last_change_time": "2026-08-25T13:08:38Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "It takes a long time to render a 3d map canvas in three.js in https://foldingglobes.com/"
       },
       {
         "component": "Performance: General",
