@@ -250,20 +250,6 @@
         "summary": "getElevationRequired janks the parent process by doing IO on the main thread"
       },
       {
-        "component": "DOM: Core & HTML",
-        "creation_time": "2019-11-16T17:40:28Z",
-        "id": 1597059,
-        "keywords": [
-          "regression"
-        ],
-        "last_change_time": "2026-12-20T15:25:29Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "wowhead.com leaks ad iframes"
-      },
-      {
         "component": "Graphics: WebRender",
         "creation_time": "2020-04-02T00:26:08Z",
         "id": 1626816,
@@ -3840,7 +3826,7 @@
         "creation_time": "2026-11-19T11:37:39Z",
         "id": 2095054,
         "keywords": [],
-        "last_change_time": "2026-12-11T13:48:33Z",
+        "last_change_time": "2026-12-22T19:34:09Z",
         "op_sys": "Windows 10",
         "priority": "--",
         "severity": "--",
@@ -3858,6 +3844,36 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "managementdapodikdiy.taplink.id - The background animation is not smooth"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2026-12-11T16:44:52Z",
+        "id": 2104531,
+        "keywords": [
+          "perf:animation",
+          "perf:responsiveness"
+        ],
+        "last_change_time": "2026-12-22T12:16:15Z",
+        "op_sys": "All",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "Severe rendering performance degradation from ~60 FPS to below 1 FPS when SVG filters and animated gradients are visible on artificialanalysis.ai"
+      },
+      {
+        "component": "Session Restore",
+        "creation_time": "2026-12-18T01:25:12Z",
+        "id": 2107180,
+        "keywords": [
+          "perf:responsiveness",
+          "reproducible"
+        ],
+        "last_change_time": "2026-12-22T02:47:13Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "Freezing and memory increase from JS, DOM, and GC"
       },
       {
         "component": "PDF Viewer",
@@ -4377,19 +4393,19 @@
         "summary": "Firefox 151 hangs regularly on Windows 11 x64"
       },
       {
-        "component": "Graphics: WebRender",
-        "creation_time": "2026-12-11T16:44:52Z",
-        "id": 2104531,
+        "component": "Audio/Video: Playback",
+        "creation_time": "2026-12-22T05:05:41Z",
+        "id": 2108594,
         "keywords": [
-          "perf:animation",
+          "perf:resource-use",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-12-21T14:29:06Z",
-        "op_sys": "All",
-        "priority": "--",
-        "severity": "--",
+        "last_change_time": "2026-12-22T15:51:51Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
         "status": "UNCONFIRMED",
-        "summary": "Severe rendering performance degradation from ~60 FPS to below 1 FPS when SVG filters and animated gradients are visible on artificialanalysis.ai"
+        "summary": "macOS - playing video makes the whole system lag (MediaRemoteUIService and WindowServer CPU spikes) but stops with media.hardwaremediakeys.enabled=false"
       }
     ]
   },
@@ -11895,7 +11911,7 @@
           "perf:animation",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-12-16T12:25:08Z",
+        "last_change_time": "2026-12-22T19:36:33Z",
         "op_sys": "All",
         "priority": "--",
         "severity": "--",
@@ -13605,20 +13621,6 @@
         "severity": "S3",
         "status": "UNCONFIRMED",
         "summary": "Long duration jank concurrent with CC"
-      },
-      {
-        "component": "Security: Process Sandboxing",
-        "creation_time": "2026-12-16T20:34:12Z",
-        "id": 2106589,
-        "keywords": [
-          "perf"
-        ],
-        "last_change_time": "2026-12-18T20:40:00Z",
-        "op_sys": "Windows",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "Shader recompilation on every startup with Intel GPUs when Firefox is started from a directory the GPU process cannot query"
       }
     ]
   },
@@ -15359,49 +15361,17 @@
         "creation_time": "2026-12-10T20:11:55Z",
         "id": 2104127,
         "keywords": [
+          "backlog-deferred",
           "perf",
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-16T19:12:37Z",
+        "last_change_time": "2026-12-22T20:54:52Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
         "status": "NEW",
         "summary": "4% ve-vp9-q-cam regression on 9 December 2026"
-      },
-      {
-        "component": "Audio/Video: Playback",
-        "creation_time": "2026-12-14T14:34:02Z",
-        "id": 2105367,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-16T19:14:22Z",
-        "op_sys": "Unspecified",
-        "priority": "P3",
-        "severity": "S4",
-        "status": "NEW",
-        "summary": "5% media-capabilities regression on 10 December 2026"
-      },
-      {
-        "component": "Tabbed Browser",
-        "creation_time": "2026-12-14T16:03:55Z",
-        "id": 2105412,
-        "keywords": [
-          "devtools-perf-regression",
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-16T19:15:02Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "5% damp regression on 11 December 2026"
       },
       {
         "component": "Widget: Gtk",
@@ -15413,7 +15383,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-16T19:16:42Z",
+        "last_change_time": "2026-12-22T14:22:22Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "S3",
@@ -15454,22 +15424,6 @@
         "summary": "6% tsvgx regression on 9 December 2026"
       },
       {
-        "component": "Memory Allocator",
-        "creation_time": "2026-12-17T17:39:58Z",
-        "id": 2107004,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-21T07:37:37Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "15% browser_translations_perf_tiny.js regression on 16 December 2026"
-      },
-      {
         "component": "CSS Parsing and Computation",
         "creation_time": "2026-12-17T17:41:34Z",
         "id": 2107007,
@@ -15479,7 +15433,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-21T20:16:18Z",
+        "last_change_time": "2026-12-22T02:31:51Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15496,7 +15450,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-21T12:41:13Z",
+        "last_change_time": "2026-12-22T19:54:57Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "S3",
@@ -15528,7 +15482,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-21T15:12:21Z",
+        "last_change_time": "2026-12-22T19:54:34Z",
         "op_sys": "macOS",
         "priority": "--",
         "severity": "S3",
@@ -15545,45 +15499,12 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-21T21:58:12Z",
+        "last_change_time": "2026-12-22T19:50:00Z",
         "op_sys": "Unspecified",
         "priority": "P1",
         "severity": "S4",
         "status": "NEW",
         "summary": "4% damp regression on 15 December 2026"
-      },
-      {
-        "component": "Privacy: Anti-Tracking",
-        "creation_time": "2026-12-21T14:26:56Z",
-        "id": 2108321,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-12-21T20:26:45Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "14% perf_reftest_singletons regression on 18 December 2026"
-      },
-      {
-        "component": "Graphics: WebRender",
-        "creation_time": "2026-12-21T17:29:36Z",
-        "id": 2108387,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-21T19:09:15Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "1% speedometer3 regression on 17 December 2026"
       },
       {
         "component": "Security: PSM",
@@ -15593,12 +15514,174 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-21T21:34:24Z",
+        "last_change_time": "2026-12-22T13:59:45Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "4% build times regression on 3 December 2026"
+      },
+      {
+        "component": "Performance",
+        "creation_time": "2026-12-22T11:35:23Z",
+        "id": 2108807,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression",
+          "talos-regression"
+        ],
+        "last_change_time": "2026-12-22T13:48:27Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "11% tp5n improvement on 8 December 2026"
+      },
+      {
+        "component": "Layout: Grid",
+        "creation_time": "2026-12-22T11:39:20Z",
+        "id": 2108810,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-22T15:42:04Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "23% buzzfeed regression on 18 December 2026"
+      },
+      {
+        "component": "Privacy: Anti-Tracking",
+        "creation_time": "2026-12-22T11:54:45Z",
+        "id": 2108818,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-22T20:07:29Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "24% wikipedia regression on 18 December 2026"
+      },
+      {
+        "component": "General",
+        "creation_time": "2026-12-22T13:14:07Z",
+        "id": 2108861,
+        "keywords": [
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-22T19:52:24Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "0.38% installer size regression on 21 December 2026"
+      },
+      {
+        "component": "Privacy: Anti-Tracking",
+        "creation_time": "2026-12-22T13:36:09Z",
+        "id": 2108873,
+        "keywords": [
+          "devtools-perf-regression",
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-22T19:52:01Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "2% damp regression on 18 December 2026"
+      },
+      {
+        "component": "CSS Parsing and Computation",
+        "creation_time": "2026-12-22T14:16:58Z",
+        "id": 2108892,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-22T21:35:22Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "3% wikipedia regression on 16 December 2026"
+      },
+      {
+        "component": "CSS Parsing and Computation",
+        "creation_time": "2026-12-22T14:39:57Z",
+        "id": 2108905,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression",
+          "talos-regression"
+        ],
+        "last_change_time": "2026-12-22T21:59:24Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "ASSIGNED",
+        "summary": "11% perf_reftest_singletons regression on 17 December 2026"
+      },
+      {
+        "component": "JavaScript Engine: JIT",
+        "creation_time": "2026-12-22T15:59:01Z",
+        "id": 2108955,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-22T16:46:19Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "7% six-speed-sm regression on 18 December 2026"
+      },
+      {
+        "component": "DOM: Performance APIs",
+        "creation_time": "2026-12-22T16:06:14Z",
+        "id": 2108959,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-22T19:10:43Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "119% bing regression on 17 December 2026"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2026-12-22T17:31:11Z",
+        "id": 2109002,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-22T19:18:16Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "7% newssite_applink_startup_submetrics regression on 17 December 2026"
       }
     ]
   },
@@ -16544,20 +16627,6 @@
         "severity": "S3",
         "status": "UNCONFIRMED",
         "summary": "Long duration jank concurrent with CC"
-      },
-      {
-        "component": "Security: Process Sandboxing",
-        "creation_time": "2026-12-16T20:34:12Z",
-        "id": 2106589,
-        "keywords": [
-          "perf"
-        ],
-        "last_change_time": "2026-12-18T20:40:00Z",
-        "op_sys": "Windows",
-        "priority": "P2",
-        "severity": "S3",
-        "status": "ASSIGNED",
-        "summary": "Shader recompilation on every startup with Intel GPUs when Firefox is started from a directory the GPU process cannot query"
       }
     ]
   },
@@ -17960,7 +18029,7 @@
         "creation_time": "2026-12-07T23:14:17Z",
         "id": 2102566,
         "keywords": [],
-        "last_change_time": "2026-12-13T21:01:51Z",
+        "last_change_time": "2026-12-22T23:28:01Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
