@@ -118,7 +118,7 @@
         "creation_time": "2024-06-19T11:50:31Z",
         "id": 1903530,
         "keywords": [],
-        "last_change_time": "2026-12-08T19:44:55Z",
+        "last_change_time": "2026-12-23T06:29:56Z",
         "op_sys": "Unspecified",
         "priority": "P2",
         "severity": "S2",
@@ -187,7 +187,7 @@
           "perf:responsiveness",
           "top50"
         ],
-        "last_change_time": "2026-12-16T14:41:14Z",
+        "last_change_time": "2026-12-23T12:12:11Z",
         "op_sys": "Android",
         "priority": "--",
         "severity": "--",
@@ -3101,22 +3101,6 @@
         "summary": "Stuck at tabswitch spinner when opening a new tab"
       },
       {
-        "component": "Performance: Navigation",
-        "creation_time": "2024-01-18T15:40:58Z",
-        "id": 1875307,
-        "keywords": [
-          "perf:pageload",
-          "reproducible",
-          "webcompat:needs-diagnosis"
-        ],
-        "last_change_time": "2025-03-21T02:41:54Z",
-        "op_sys": "Windows 10",
-        "priority": "P3",
-        "severity": "S4",
-        "status": "NEW",
-        "summary": "The \"View in map\" image place holder loads slower compared to Chrome at expedia.com"
-      },
-      {
         "component": "Performance: Startup",
         "creation_time": "2024-02-04T05:28:04Z",
         "id": 1878531,
@@ -3868,7 +3852,7 @@
           "perf:responsiveness",
           "reproducible"
         ],
-        "last_change_time": "2026-12-22T02:47:13Z",
+        "last_change_time": "2026-12-23T08:50:22Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -13621,6 +13605,33 @@
         "severity": "S3",
         "status": "UNCONFIRMED",
         "summary": "Long duration jank concurrent with CC"
+      },
+      {
+        "component": "DOM: Content Processes",
+        "creation_time": "2026-12-22T10:40:25Z",
+        "id": 2108760,
+        "keywords": [],
+        "last_change_time": "2026-12-23T08:03:11Z",
+        "op_sys": "All",
+        "priority": "--",
+        "severity": "--",
+        "status": "ASSIGNED",
+        "summary": "Quitting or restarting Firefox takes 50 seconds when a page runs an endless script"
+      },
+      {
+        "component": "Data Sanitization",
+        "creation_time": "2026-12-22T12:55:42Z",
+        "id": 2108853,
+        "keywords": [
+          "perf",
+          "regression"
+        ],
+        "last_change_time": "2026-12-23T08:03:12Z",
+        "op_sys": "Unspecified",
+        "priority": "P1",
+        "severity": "S2",
+        "status": "ASSIGNED",
+        "summary": "Clearing the thumbnails container reads all the history visits at every shutdown"
       }
     ]
   },
@@ -15482,29 +15493,12 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-22T19:54:34Z",
+        "last_change_time": "2026-12-23T00:38:21Z",
         "op_sys": "macOS",
         "priority": "--",
         "severity": "S3",
         "status": "REOPENED",
         "summary": "1% SP3 TodoMVC-Preact-Complex-DOM regression on 16 December 2026"
-      },
-      {
-        "component": "Places",
-        "creation_time": "2026-12-18T17:19:19Z",
-        "id": 2107549,
-        "keywords": [
-          "devtools-perf-regression",
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-22T19:50:00Z",
-        "op_sys": "Unspecified",
-        "priority": "P1",
-        "severity": "S4",
-        "status": "NEW",
-        "summary": "4% damp regression on 15 December 2026"
       },
       {
         "component": "Security: PSM",
@@ -15555,22 +15549,6 @@
         "summary": "23% buzzfeed regression on 18 December 2026"
       },
       {
-        "component": "Privacy: Anti-Tracking",
-        "creation_time": "2026-12-22T11:54:45Z",
-        "id": 2108818,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-22T20:07:29Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "24% wikipedia regression on 18 December 2026"
-      },
-      {
         "component": "General",
         "creation_time": "2026-12-22T13:14:07Z",
         "id": 2108861,
@@ -15584,23 +15562,6 @@
         "severity": "--",
         "status": "NEW",
         "summary": "0.38% installer size regression on 21 December 2026"
-      },
-      {
-        "component": "Privacy: Anti-Tracking",
-        "creation_time": "2026-12-22T13:36:09Z",
-        "id": 2108873,
-        "keywords": [
-          "devtools-perf-regression",
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-22T19:52:01Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "2% damp regression on 18 December 2026"
       },
       {
         "component": "CSS Parsing and Computation",
@@ -15619,55 +15580,6 @@
         "summary": "3% wikipedia regression on 16 December 2026"
       },
       {
-        "component": "CSS Parsing and Computation",
-        "creation_time": "2026-12-22T14:39:57Z",
-        "id": 2108905,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-12-22T21:59:24Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "ASSIGNED",
-        "summary": "11% perf_reftest_singletons regression on 17 December 2026"
-      },
-      {
-        "component": "JavaScript Engine: JIT",
-        "creation_time": "2026-12-22T15:59:01Z",
-        "id": 2108955,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-22T16:46:19Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "7% six-speed-sm regression on 18 December 2026"
-      },
-      {
-        "component": "DOM: Performance APIs",
-        "creation_time": "2026-12-22T16:06:14Z",
-        "id": 2108959,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-22T19:10:43Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "119% bing regression on 17 December 2026"
-      },
-      {
         "component": "Graphics: WebRender",
         "creation_time": "2026-12-22T17:31:11Z",
         "id": 2109002,
@@ -15676,12 +15588,77 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-22T19:18:16Z",
+        "last_change_time": "2026-12-23T16:04:33Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "7% newssite_applink_startup_submetrics regression on 17 December 2026"
+      },
+      {
+        "component": "General",
+        "creation_time": "2026-12-23T14:36:23Z",
+        "id": 2109381,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-23T15:32:16Z",
+        "op_sys": "Android",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "5% background-resource regression on 8 December 2026"
+      },
+      {
+        "component": "PDF Viewer",
+        "creation_time": "2026-12-23T15:26:29Z",
+        "id": 2109409,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-23T16:06:31Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "1% Base Content JS regression on 21 December 2026"
+      },
+      {
+        "component": "Disability Access APIs",
+        "creation_time": "2026-12-23T15:31:20Z",
+        "id": 2109412,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-23T18:13:41Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "195% browser_panManySVGShapes.js regression on 21 December 2026"
+      },
+      {
+        "component": "Graphics: CanvasWebGL",
+        "creation_time": "2026-12-23T15:32:16Z",
+        "id": 2109414,
+        "keywords": [
+          "devtools-perf-regression",
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-23T16:31:40Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "2% damp regression on 9 December 2026"
       }
     ]
   },
@@ -16627,6 +16604,33 @@
         "severity": "S3",
         "status": "UNCONFIRMED",
         "summary": "Long duration jank concurrent with CC"
+      },
+      {
+        "component": "DOM: Content Processes",
+        "creation_time": "2026-12-22T10:40:25Z",
+        "id": 2108760,
+        "keywords": [],
+        "last_change_time": "2026-12-23T08:03:11Z",
+        "op_sys": "All",
+        "priority": "--",
+        "severity": "--",
+        "status": "ASSIGNED",
+        "summary": "Quitting or restarting Firefox takes 50 seconds when a page runs an endless script"
+      },
+      {
+        "component": "Data Sanitization",
+        "creation_time": "2026-12-22T12:55:42Z",
+        "id": 2108853,
+        "keywords": [
+          "perf",
+          "regression"
+        ],
+        "last_change_time": "2026-12-23T08:03:12Z",
+        "op_sys": "Unspecified",
+        "priority": "P1",
+        "severity": "S2",
+        "status": "ASSIGNED",
+        "summary": "Clearing the thumbnails container reads all the history visits at every shutdown"
       }
     ]
   },
