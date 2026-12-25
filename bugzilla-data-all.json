@@ -13611,7 +13611,7 @@
         "creation_time": "2026-12-22T10:40:25Z",
         "id": 2108760,
         "keywords": [],
-        "last_change_time": "2026-12-23T08:03:11Z",
+        "last_change_time": "2026-12-24T06:04:33Z",
         "op_sys": "All",
         "priority": "--",
         "severity": "--",
@@ -13632,6 +13632,20 @@
         "severity": "S2",
         "status": "ASSIGNED",
         "summary": "Clearing the thumbnails container reads all the history visits at every shutdown"
+      },
+      {
+        "component": "Audio/Video: Playback",
+        "creation_time": "2026-12-23T19:42:53Z",
+        "id": 2109486,
+        "keywords": [
+          "regression"
+        ],
+        "last_change_time": "2026-12-24T15:38:49Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox randomly is freezing for some seconds when playing videos"
       }
     ]
   },
@@ -15410,7 +15424,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-18T15:23:48Z",
+        "last_change_time": "2026-12-24T13:59:32Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15427,7 +15441,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-19T14:45:13Z",
+        "last_change_time": "2026-12-24T12:13:14Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15444,7 +15458,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-22T02:31:51Z",
+        "last_change_time": "2026-12-24T13:37:57Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15501,21 +15515,6 @@
         "summary": "1% SP3 TodoMVC-Preact-Complex-DOM regression on 16 December 2026"
       },
       {
-        "component": "Security: PSM",
-        "creation_time": "2026-12-21T18:11:30Z",
-        "id": 2108396,
-        "keywords": [
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-22T13:59:45Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "4% build times regression on 3 December 2026"
-      },
-      {
         "component": "Performance",
         "creation_time": "2026-12-22T11:35:23Z",
         "id": 2108807,
@@ -15547,21 +15546,6 @@
         "severity": "--",
         "status": "NEW",
         "summary": "23% buzzfeed regression on 18 December 2026"
-      },
-      {
-        "component": "General",
-        "creation_time": "2026-12-22T13:14:07Z",
-        "id": 2108861,
-        "keywords": [
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-22T19:52:24Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "0.38% installer size regression on 21 December 2026"
       },
       {
         "component": "CSS Parsing and Computation",
@@ -15659,6 +15643,118 @@
         "severity": "--",
         "status": "NEW",
         "summary": "2% damp regression on 9 December 2026"
+      },
+      {
+        "component": "General",
+        "creation_time": "2026-12-24T09:10:01Z",
+        "id": 2109701,
+        "keywords": [
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-24T14:34:44Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "90% build times regression on 19 December 2026"
+      },
+      {
+        "component": "Tooling",
+        "creation_time": "2026-12-24T10:24:08Z",
+        "id": 2109733,
+        "keywords": [
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-24T11:06:23Z",
+        "op_sys": "Android",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "4% build times regression on 3 December 2026"
+      },
+      {
+        "component": "General",
+        "creation_time": "2026-12-24T11:15:31Z",
+        "id": 2109753,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression",
+          "talos-regression"
+        ],
+        "last_change_time": "2026-12-24T12:33:39Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "13% perf_reftest_singletons regression on 21 December 2026"
+      },
+      {
+        "component": "WebDriver BiDi",
+        "creation_time": "2026-12-24T13:14:23Z",
+        "id": 2109799,
+        "keywords": [
+          "devtools-perf-regression",
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-24T14:06:34Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "45% damp regression on 22 December 2026"
+      },
+      {
+        "component": "MFBT",
+        "creation_time": "2026-12-24T13:56:30Z",
+        "id": 2109813,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-24T14:06:35Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "31% opfsAB regression on 22 December 2026"
+      },
+      {
+        "component": "Disability Access APIs",
+        "creation_time": "2026-12-24T15:28:01Z",
+        "id": 2109827,
+        "keywords": [
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-24T21:23:14Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "0.11% installer size regression on 21 December 2026"
+      },
+      {
+        "component": "web-platform-tests",
+        "creation_time": "2026-12-24T15:41:22Z",
+        "id": 2109831,
+        "keywords": [
+          "devtools-perf-regression",
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-24T16:05:47Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "5% damp regression on 21 December 2026"
       }
     ]
   },
@@ -16610,7 +16706,7 @@
         "creation_time": "2026-12-22T10:40:25Z",
         "id": 2108760,
         "keywords": [],
-        "last_change_time": "2026-12-23T08:03:11Z",
+        "last_change_time": "2026-12-24T06:04:33Z",
         "op_sys": "All",
         "priority": "--",
         "severity": "--",
@@ -16631,6 +16727,20 @@
         "severity": "S2",
         "status": "ASSIGNED",
         "summary": "Clearing the thumbnails container reads all the history visits at every shutdown"
+      },
+      {
+        "component": "Audio/Video: Playback",
+        "creation_time": "2026-12-23T19:42:53Z",
+        "id": 2109486,
+        "keywords": [
+          "regression"
+        ],
+        "last_change_time": "2026-12-24T15:38:49Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox randomly is freezing for some seconds when playing videos"
       }
     ]
   },
