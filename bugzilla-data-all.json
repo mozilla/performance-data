@@ -11880,7 +11880,7 @@
           "perf:animation",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-12-17T18:53:20Z",
+        "last_change_time": "2026-12-25T12:11:24Z",
         "op_sys": "Windows 10",
         "priority": "--",
         "severity": "--",
@@ -11909,7 +11909,7 @@
         "keywords": [
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-12-17T21:07:49Z",
+        "last_change_time": "2026-12-25T12:12:40Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -11953,7 +11953,7 @@
           "perf:responsiveness",
           "webcompat:site-report"
         ],
-        "last_change_time": "2026-12-18T11:11:14Z",
+        "last_change_time": "2026-12-25T12:14:46Z",
         "op_sys": "Android",
         "priority": "--",
         "severity": "--",
@@ -11968,7 +11968,7 @@
           "perf",
           "perf:resource-use"
         ],
-        "last_change_time": "2026-12-21T10:34:51Z",
+        "last_change_time": "2026-12-25T12:14:52Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -13646,6 +13646,18 @@
         "severity": "S3",
         "status": "UNCONFIRMED",
         "summary": "Firefox randomly is freezing for some seconds when playing videos"
+      },
+      {
+        "component": "Site Reports",
+        "creation_time": "2026-12-24T12:26:52Z",
+        "id": 2109781,
+        "keywords": [],
+        "last_change_time": "2026-12-25T08:05:15Z",
+        "op_sys": "Windows 10",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "meet.google.com - Performance drops when applying a video filter"
       }
     ]
   },
@@ -15357,7 +15369,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-21T16:04:37Z",
+        "last_change_time": "2026-12-25T08:05:20Z",
         "op_sys": "Unspecified",
         "priority": "P2",
         "severity": "S4",
@@ -15374,7 +15386,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-21T16:07:56Z",
+        "last_change_time": "2026-12-25T08:05:21Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -15458,10 +15470,10 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-24T13:37:57Z",
+        "last_change_time": "2026-12-25T17:38:43Z",
         "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
+        "priority": "P3",
+        "severity": "S3",
         "status": "NEW",
         "summary": "18% perf_reftest_singletons regression on 15 December 2026"
       },
@@ -15524,7 +15536,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-22T13:48:27Z",
+        "last_change_time": "2026-12-25T08:07:58Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15540,10 +15552,10 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-22T15:42:04Z",
+        "last_change_time": "2026-12-25T17:19:33Z",
         "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
+        "priority": "P3",
+        "severity": "S3",
         "status": "NEW",
         "summary": "23% buzzfeed regression on 18 December 2026"
       },
@@ -15556,10 +15568,10 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-22T21:35:22Z",
+        "last_change_time": "2026-12-25T17:26:22Z",
         "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
+        "priority": "P3",
+        "severity": "S3",
         "status": "NEW",
         "summary": "3% wikipedia regression on 16 December 2026"
       },
@@ -15701,7 +15713,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-24T14:06:34Z",
+        "last_change_time": "2026-12-25T03:48:31Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15717,7 +15729,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-24T14:06:35Z",
+        "last_change_time": "2026-12-25T09:56:53Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15749,7 +15761,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-24T16:05:47Z",
+        "last_change_time": "2026-12-25T03:52:23Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -16741,6 +16753,18 @@
         "severity": "S3",
         "status": "UNCONFIRMED",
         "summary": "Firefox randomly is freezing for some seconds when playing videos"
+      },
+      {
+        "component": "Site Reports",
+        "creation_time": "2026-12-24T12:26:52Z",
+        "id": 2109781,
+        "keywords": [],
+        "last_change_time": "2026-12-25T08:05:15Z",
+        "op_sys": "Windows 10",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "meet.google.com - Performance drops when applying a video filter"
       }
     ]
   },
@@ -18179,7 +18203,7 @@
         "creation_time": "2026-12-18T11:13:39Z",
         "id": 2107368,
         "keywords": [],
-        "last_change_time": "2026-12-18T11:44:46Z",
+        "last_change_time": "2026-12-25T12:14:48Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
