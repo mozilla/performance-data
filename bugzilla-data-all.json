@@ -106,7 +106,7 @@
           "perf",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-12-18T00:16:44Z",
+        "last_change_time": "2026-12-28T20:25:42Z",
         "op_sys": "All",
         "priority": "P3",
         "severity": "S3",
@@ -130,7 +130,7 @@
         "creation_time": "2025-04-30T12:23:32Z",
         "id": 1963578,
         "keywords": [],
-        "last_change_time": "2026-12-17T20:42:36Z",
+        "last_change_time": "2026-12-28T13:33:28Z",
         "op_sys": "Unspecified",
         "priority": "P1",
         "severity": "S2",
@@ -13224,6 +13224,20 @@
         "severity": "S3",
         "status": "UNCONFIRMED",
         "summary": "Recent versions of Firefox pigging CPU and memory"
+      },
+      {
+        "component": "Performance: General",
+        "creation_time": "2026-12-28T05:44:21Z",
+        "id": 2111259,
+        "keywords": [
+          "perf:resource-use"
+        ],
+        "last_change_time": "2026-12-28T10:07:49Z",
+        "op_sys": "Windows 10",
+        "priority": "--",
+        "severity": "--",
+        "status": "UNCONFIRMED",
+        "summary": "Firefox shows excessive disk write activity (up to 2.7 GB/day, 20 GB/week)."
       }
     ]
   },
@@ -13634,13 +13648,13 @@
         "summary": "Clearing the thumbnails container reads all the history visits at every shutdown"
       },
       {
-        "component": "Audio/Video: Playback",
+        "component": "Widget: Gtk",
         "creation_time": "2026-12-23T19:42:53Z",
         "id": 2109486,
         "keywords": [
           "regression"
         ],
-        "last_change_time": "2026-12-27T14:26:32Z",
+        "last_change_time": "2026-12-28T21:07:02Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -15704,7 +15718,7 @@
         "summary": "13% perf_reftest_singletons regression on 21 December 2026"
       },
       {
-        "component": "WebDriver BiDi",
+        "component": "Netmonitor",
         "creation_time": "2026-12-24T13:14:23Z",
         "id": 2109799,
         "keywords": [
@@ -15713,11 +15727,11 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-25T03:48:31Z",
+        "last_change_time": "2026-12-28T14:35:41Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
-        "status": "NEW",
+        "status": "ASSIGNED",
         "summary": "45% damp regression on 22 December 2026"
       },
       {
@@ -15761,12 +15775,93 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-25T03:52:23Z",
+        "last_change_time": "2026-12-28T11:06:30Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
         "status": "NEW",
         "summary": "5% damp regression on 21 December 2026"
+      },
+      {
+        "component": "JavaScript Engine",
+        "creation_time": "2026-12-28T06:35:52Z",
+        "id": 2111272,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-28T09:52:09Z",
+        "op_sys": "Unspecified",
+        "priority": "P3",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "7% jetstream3 regression on 22 December 2026"
+      },
+      {
+        "component": "Site Reports",
+        "creation_time": "2026-12-28T15:04:32Z",
+        "id": 2111428,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-28T15:34:11Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "3% Base Content Heap Unclassified regression on 23 December 2026"
+      },
+      {
+        "component": "Graphics",
+        "creation_time": "2026-12-28T15:34:00Z",
+        "id": 2111438,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-28T16:06:39Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "3% fandom regression on 24 December 2026"
+      },
+      {
+        "component": "CSS Parsing and Computation",
+        "creation_time": "2026-12-28T15:38:29Z",
+        "id": 2111440,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-28T16:06:42Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "2% speedometer3 regression on 26 December 2026"
+      },
+      {
+        "component": "CSS Parsing and Computation",
+        "creation_time": "2026-12-28T17:09:56Z",
+        "id": 2111466,
+        "keywords": [
+          "devtools-perf-regression",
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-28T18:05:57Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "1% damp regression on 22 December 2026"
       }
     ]
   },
@@ -16741,13 +16836,13 @@
         "summary": "Clearing the thumbnails container reads all the history visits at every shutdown"
       },
       {
-        "component": "Audio/Video: Playback",
+        "component": "Widget: Gtk",
         "creation_time": "2026-12-23T19:42:53Z",
         "id": 2109486,
         "keywords": [
           "regression"
         ],
-        "last_change_time": "2026-12-27T14:26:32Z",
+        "last_change_time": "2026-12-28T21:07:02Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
