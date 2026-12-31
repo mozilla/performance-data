@@ -130,7 +130,7 @@
         "creation_time": "2025-04-30T12:23:32Z",
         "id": 1963578,
         "keywords": [],
-        "last_change_time": "2026-12-28T13:33:28Z",
+        "last_change_time": "2026-12-30T19:46:46Z",
         "op_sys": "Unspecified",
         "priority": "P1",
         "severity": "S2",
@@ -4384,7 +4384,7 @@
           "perf:resource-use",
           "perf:responsiveness"
         ],
-        "last_change_time": "2026-12-29T15:51:54Z",
+        "last_change_time": "2026-12-30T08:26:27Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -13232,7 +13232,7 @@
         "keywords": [
           "perf:resource-use"
         ],
-        "last_change_time": "2026-12-29T12:24:18Z",
+        "last_change_time": "2026-12-30T03:13:21Z",
         "op_sys": "Windows 10",
         "priority": "--",
         "severity": "--",
@@ -15228,7 +15228,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-02T17:53:41Z",
+        "last_change_time": "2026-12-30T19:45:40Z",
         "op_sys": "Android",
         "priority": "--",
         "severity": "S2",
@@ -15387,22 +15387,6 @@
         "summary": "19.14 - 6.08% pdfpaint_main_hwa perf_shadings_function_based.pdf + 6 more (Linux) regression on Wed December 2 2026"
       },
       {
-        "component": "General",
-        "creation_time": "2026-12-04T14:43:02Z",
-        "id": 2101525,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-25T08:05:20Z",
-        "op_sys": "Unspecified",
-        "priority": "P2",
-        "severity": "S4",
-        "status": "NEW",
-        "summary": "0.61% Base Content JS + 1 more (Linux, Windows) regression on Thu December 3 2026"
-      },
-      {
         "component": "Storage: Quota Manager",
         "creation_time": "2026-12-10T10:12:44Z",
         "id": 2103845,
@@ -15436,23 +15420,6 @@
         "severity": "S3",
         "status": "NEW",
         "summary": "4% ve-vp9-q-cam regression on 9 December 2026"
-      },
-      {
-        "component": "Widget: Gtk",
-        "creation_time": "2026-12-14T16:16:48Z",
-        "id": 2105419,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-12-26T08:05:24Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "S3",
-        "status": "NEW",
-        "summary": "6% ts_paint regression on 3 December 2026"
       },
       {
         "component": "Graphics: ImageLib",
@@ -15529,7 +15496,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-29T08:05:23Z",
+        "last_change_time": "2026-12-30T07:11:28Z",
         "op_sys": "macOS",
         "priority": "--",
         "severity": "S3",
@@ -15651,23 +15618,6 @@
         "summary": "195% browser_panManySVGShapes.js regression on 21 December 2026"
       },
       {
-        "component": "Graphics: CanvasWebGL",
-        "creation_time": "2026-12-23T15:32:16Z",
-        "id": 2109414,
-        "keywords": [
-          "devtools-perf-regression",
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-29T08:05:32Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "2% damp regression on 9 December 2026"
-      },
-      {
         "component": "General",
         "creation_time": "2026-12-24T09:10:01Z",
         "id": 2109701,
@@ -15675,7 +15625,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-24T14:34:44Z",
+        "last_change_time": "2026-12-30T15:26:00Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15696,23 +15646,6 @@
         "severity": "--",
         "status": "NEW",
         "summary": "4% build times regression on 3 December 2026"
-      },
-      {
-        "component": "General",
-        "creation_time": "2026-12-24T11:15:31Z",
-        "id": 2109753,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression",
-          "talos-regression"
-        ],
-        "last_change_time": "2026-12-24T12:33:39Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "13% perf_reftest_singletons regression on 21 December 2026"
       },
       {
         "component": "Netmonitor",
@@ -15755,7 +15688,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-24T21:23:14Z",
+        "last_change_time": "2026-12-30T08:05:13Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15772,11 +15705,11 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-28T11:06:30Z",
+        "last_change_time": "2026-12-30T13:51:23Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
-        "status": "NEW",
+        "status": "ASSIGNED",
         "summary": "5% damp regression on 21 December 2026"
       },
       {
@@ -15843,6 +15776,21 @@
         "severity": "--",
         "status": "NEW",
         "summary": "1% damp regression on 22 December 2026"
+      },
+      {
+        "component": "General",
+        "creation_time": "2026-12-30T07:18:54Z",
+        "id": 2112118,
+        "keywords": [
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-30T08:05:26Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "0.10% installer size regression on 29 December 2026"
       }
     ]
   },
