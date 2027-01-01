@@ -15529,7 +15529,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-25T17:19:33Z",
+        "last_change_time": "2026-12-31T08:04:39Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -15545,7 +15545,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-25T17:26:22Z",
+        "last_change_time": "2026-12-31T08:04:41Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -15669,11 +15669,12 @@
         "creation_time": "2026-12-24T13:56:30Z",
         "id": 2109813,
         "keywords": [
+          "backlog-deferred",
           "perf",
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-25T09:56:53Z",
+        "last_change_time": "2026-12-31T15:00:51Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15705,7 +15706,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-30T13:51:23Z",
+        "last_change_time": "2026-12-31T15:28:30Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15721,7 +15722,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-29T04:08:55Z",
+        "last_change_time": "2026-12-31T15:01:13Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -15791,6 +15792,22 @@
         "severity": "--",
         "status": "NEW",
         "summary": "0.10% installer size regression on 29 December 2026"
+      },
+      {
+        "component": "JavaScript Engine",
+        "creation_time": "2026-12-31T09:03:55Z",
+        "id": 2112705,
+        "keywords": [
+          "perf",
+          "perf-alert",
+          "regression"
+        ],
+        "last_change_time": "2026-12-31T09:07:00Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "--",
+        "status": "NEW",
+        "summary": "10% six-speed-sm regression on 29 December 2026"
       }
     ]
   },
@@ -18409,19 +18426,7 @@
         "creation_time": "2026-09-10T04:52:01Z",
         "id": 2070782,
         "keywords": [],
-        "last_change_time": "2026-09-21T16:00:05Z",
-        "op_sys": "macOS",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "optimize font loading during startup on macOS"
-      },
-      {
-        "component": "Performance: Startup",
-        "creation_time": "2026-09-10T04:54:21Z",
-        "id": 2070784,
-        "keywords": [],
-        "last_change_time": "2026-09-11T02:21:41Z",
+        "last_change_time": "2026-12-31T12:42:33Z",
         "op_sys": "macOS",
         "priority": "--",
         "severity": "--",
