@@ -13684,6 +13684,30 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "GPU process memory grows ~5.7 MB/s with Google Minesweeper (Hard) on macOS, jumps to ~20 GB on minimize"
+      },
+      {
+        "component": "Audio/Video: MediaStreamGraph",
+        "creation_time": "2026-12-31T08:09:05Z",
+        "id": 2112655,
+        "keywords": [],
+        "last_change_time": "2027-01-01T11:15:21Z",
+        "op_sys": "Linux",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "WebRTC call keeps every video frame in memory while the audio output is stalled"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2026-12-31T13:19:33Z",
+        "id": 2112785,
+        "keywords": [],
+        "last_change_time": "2027-01-01T16:47:52Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "WebRender frame building stalls for hundreds of milliseconds during idle memory cleanup"
       }
     ]
   },
@@ -15430,7 +15454,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-27T19:59:05Z",
+        "last_change_time": "2027-01-01T10:33:25Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15464,7 +15488,7 @@
           "regression",
           "talos-regression"
         ],
-        "last_change_time": "2026-12-26T14:17:53Z",
+        "last_change_time": "2027-01-01T08:06:23Z",
         "op_sys": "Unspecified",
         "priority": "P3",
         "severity": "S3",
@@ -15738,7 +15762,7 @@
           "perf-alert",
           "regression"
         ],
-        "last_change_time": "2026-12-28T15:34:11Z",
+        "last_change_time": "2027-01-01T08:06:25Z",
         "op_sys": "Unspecified",
         "priority": "--",
         "severity": "--",
@@ -15792,22 +15816,6 @@
         "severity": "--",
         "status": "NEW",
         "summary": "0.10% installer size regression on 29 December 2026"
-      },
-      {
-        "component": "JavaScript Engine",
-        "creation_time": "2026-12-31T09:03:55Z",
-        "id": 2112705,
-        "keywords": [
-          "perf",
-          "perf-alert",
-          "regression"
-        ],
-        "last_change_time": "2026-12-31T09:07:00Z",
-        "op_sys": "Unspecified",
-        "priority": "--",
-        "severity": "--",
-        "status": "NEW",
-        "summary": "10% six-speed-sm regression on 29 December 2026"
       }
     ]
   },
@@ -16818,6 +16826,30 @@
         "severity": "--",
         "status": "UNCONFIRMED",
         "summary": "GPU process memory grows ~5.7 MB/s with Google Minesweeper (Hard) on macOS, jumps to ~20 GB on minimize"
+      },
+      {
+        "component": "Audio/Video: MediaStreamGraph",
+        "creation_time": "2026-12-31T08:09:05Z",
+        "id": 2112655,
+        "keywords": [],
+        "last_change_time": "2027-01-01T11:15:21Z",
+        "op_sys": "Linux",
+        "priority": "P2",
+        "severity": "S3",
+        "status": "UNCONFIRMED",
+        "summary": "WebRTC call keeps every video frame in memory while the audio output is stalled"
+      },
+      {
+        "component": "Graphics: WebRender",
+        "creation_time": "2026-12-31T13:19:33Z",
+        "id": 2112785,
+        "keywords": [],
+        "last_change_time": "2027-01-01T16:47:52Z",
+        "op_sys": "Unspecified",
+        "priority": "--",
+        "severity": "S3",
+        "status": "NEW",
+        "summary": "WebRender frame building stalls for hundreds of milliseconds during idle memory cleanup"
       }
     ]
   },
